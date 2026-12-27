@@ -1,6 +1,6 @@
 # ML Reproducibility Checklist（DMLR / NeurIPS 风格草稿）
 
-> 填表人：主 Agent 草稿，2026-12-27。状态列：✅ 已满足 / 🟡 发布前需补 / ⬜ 写稿阶段补；当前清单项全部 ✅；GitHub Release `v1.0.0`、Zenodo DOI `10.5281/zenodo.25683211` 已归档并回写；DMLR 已于 2026-12-27 提交（OpenReview Paper #371，https://openreview.net/forum?id=SZsX2Ftqvr）；arXiv 待登录后提交。
+> 填表人：主 Agent 草稿，2026-12-27。状态列：✅ 已满足 / 🟡 发布前需补 / ⬜ 写稿阶段补；当前清单项全部 ✅；GitHub Release `v1.0.0`、Zenodo DOI `10.5281/zenodo.25683211` 已归档并回写；DMLR 已于 2026-12-27 提交（OpenReview Paper #371，https://openreview.net/forum?id=SZsX2Ftqvr）；arXiv 待注册（`afewmoon@163.com` 未注册；注册页临时 410 至 Dec 28）后提交。
 > 对应证据文件（数字逐项可追）：`experiments/*/results/*.json|csv`、`docs/datacards/*.md`、`docs/reproducibility.md`、`requirements-lock.txt`。
 
 ## 1. General

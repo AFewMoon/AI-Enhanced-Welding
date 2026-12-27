@@ -40,7 +40,7 @@
 - [x] 发 arXiv：已确认发预印本；`paper/arxiv_submission/`（干净源码，29 页验证无警告）、`paper/arxiv_submission_source.zip`、`paper/arxiv_submission_metadata.md` 已备
 - [x] 摘要首段写明 "data-centric evaluation"，关键词含 dataset audit / data leakage / benchmark evaluation
 - [x] DMLR / OpenReview 投稿已提交（2026-12-27 19:00 CST）：Paper #371，https://openreview.net/forum?id=SZsX2Ftqvr ；Author Console 已显示投稿，0 reviews / No Recommendation
-- [ ] arXiv 上传/提交：账号 afewmoon@163.com 已存在（2026-12-27 已发送密码重置邮件），arXiv 注册页当前提示 “410 Registration is blocked temporarily until Dec 28th”；待登录后上传 `paper/arxiv_submission_source.zip`
+- [ ] arXiv 上传/提交：`afewmoon@163.com` 尚未注册 arXiv（arXiv 邮件确认该地址不在注册用户中）；arXiv 注册页当前提示 “410 Registration is blocked temporarily until Dec 28th”；待注册开放后通过 https://arxiv.org/user/edit 注册并登录，再上传 `paper/arxiv_submission_source.zip`
 
 ## 5. 待用户确认（不阻塞实验与初稿）
 

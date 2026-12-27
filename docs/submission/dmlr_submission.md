@@ -62,5 +62,5 @@ Public welding and non-destructive-testing (NDT) datasets are increasingly used 
 - [x] GitHub repository pushed, tag `v1.0.0`, GitHub Release created
 - [x] Zenodo DOI archived and written back: https://doi.org/10.5281/zenodo.25683211 (concept DOI https://doi.org/10.5281/zenodo.25683210; GPL-3.0-only; ORCID verified on record)
 - [x] arXiv source package built and verified (29 pages, no warnings)
-- [ ] arXiv upload/submission: arXiv account exists for afewmoon@163.com; password-reset e-mail sent 2026-12-27; account registration is blocked temporarily ("410 Registration is blocked temporarily until Dec 28th"); upload pending login/reset
+- [ ] arXiv upload/submission: `afewmoon@163.com` is not registered with arXiv (reset e-mail invalid); registration page currently returns “410 Registration is blocked temporarily until Dec 28th”; create account via https://arxiv.org/user/edit after Dec 28, then upload `paper/arxiv_submission_source.zip`
 - [x] DMLR OpenReview form filled and submitted (2026-12-27; Paper #371, https://openreview.net/forum?id=SZsX2Ftqvr)
