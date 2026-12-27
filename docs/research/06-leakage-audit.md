@@ -59,10 +59,10 @@ macro-F1（均值±sd；A 官方为 deep 模型 5 seed 均值 / logreg、HGB 单
 
 ## 4. E6 — 暴露量与分数虚高（最终 12 点版）
 
-`dose_response.json` / `fig9_dose_response.png`（新图在论文中为 `paper/figures/fig6_exposure_inflation.png`）：横轴=泄漏暴露量（测试集中与训练同主家族的样本占比；HF-OD 0.4524，RIAWELC 与 MAW 随机 cycle 为 1.0），纵轴=原始相对虚高 Δ% 与天花板校正的 headroom recovery = (leaky−clean)/(100−clean)（由未舍入分数计算）。最终 n=12 个点（Δ% / headroom）：HF-OD YOLO11n 80.2/14.6、YOLOv8n 68.7/15.5、YOLO11s 97.4/17.2、YOLOv8s 145.7/24.6；RIAWELC acc/F1 +10.4/85.6、+11.1/85.9；MAW LogReg/HistGBDT/CNN-1D/TCN/Transformer/ResNet-1D +11.4/25.7、+37.6/58.8、+38.4/57.9、+40.1/60.2、+35.8/56.9、+43.4/64.6。Spearman：headroom ρ=0.819（p≈0.0011），raw Δ% ρ=−0.819（同样 p，天花板效应）；但注意暴露量只有两个取值且同数据集点不独立，**这是两水平之间的排序关联而非剂量-反应斜率**；同一暴露量 1.0 下 headroom 从 25.7% 到 85.9% 不等，说明暴露量不能单独决定虚高幅度。论文按"量级与异质性 + 描述性 rank association"写，因果证据依赖 §5 的协议干预。
+`dose_response.json` / `fig9_dose_response.png`（新图在论文中为 `paper/figures/fig6_exposure_inflation.png`）：横轴=泄漏暴露量（测试集中与训练同主家族的样本占比；HF-OD 0.4524，RIAWELC 与 MAW 随机 cycle 为 1.0），纵轴=原始相对虚高 Δ% 与天花板校正的 headroom recovery = (leaky−clean)/(100−clean)（由未舍入分数计算）。最终 n=12 个点（Δ% / headroom）：HF-OD YOLO11n 80.2/14.6、YOLOv8n 68.7/15.5、YOLO11s 97.4/17.2、YOLOv8s 145.7/24.6；RIAWELC acc/F1 +10.4/85.6、+11.1/85.9；MAW LogReg/HistGBDT/CNN-1D/TCN/Transformer/ResNet-1D +11.4/25.7、+37.6/58.8、+38.4/57.9、+40.1/60.2、+35.8/56.9、+43.4/64.6。Spearman：headroom ρ=0.819（p≈0.0011），raw Δ% ρ=−0.819（同样 p，天花板效应）；但注意暴露量只有两个取值且同数据集点不独立，**这是两水平之间的排序关联而非剂量-反应斜率**；同一暴露量 1.0 下 headroom 从 25.7% 到 85.9% 不等，说明暴露量不能单独决定虚高幅度。论文按“量级与异质性 + 描述性 rank association”写，对协议切换实际效果的干预证据依赖 §5 的协议干预，并不单独识别泄漏的因果效应。
 
 ## 5. 当前状态（2026-12-27）
 
-- E1–E6 全部完成；E7 发布包已以 GPL-3.0-only 推送至 https://github.com/AFewMoon/AI-Enhanced-Welding （main 分支，作者署名 Zeng Zirui）；数据卡/投稿材料已按 sample SD 与最终数字同步（含 2026-12-27 第二轮勘误）。
+- E1–E6 全部完成；E7 发布包已以 GPL-3.0-only 推送至 https://github.com/AFewMoon/AI-Enhanced-Welding （main 分支，作者署名 Zeng Zirui）；数据卡/投稿材料已按 sample SD 与最终数字同步（含 2026-12-27 第二轮与第三轮勘误；详细修正记录见 `paper/paper_self_review_round3.md` 与 `paper/submission_todo.md`）。
 - 论文：`paper/main.pdf`（英文，29 页，DMLR preprint 模板，正文 pp. 1–21 + 参考文献 pp. 22–24 + 附录 A–D pp. 25–29；中文翻译版 25 页），源文件 `paper/main.tex`、`paper/main_zh.tex`、`paper/references.bib`、`paper/figures/`；未决项见 `paper/submission_todo.md`。
 - 当前状态（2026-12-27）：DMLR 投稿已于 2026-12-27 19:00 CST 提交（OpenReview Paper #371，https://openreview.net/forum?id=SZsX2Ftqvr）；GitHub `v1.0.0` Release 与 Zenodo DOI `10.5281/zenodo.25683211` 已发布；arXiv 待注册（`afewmoon@163.com` 未注册，注册页临时 410 至 Dec 28）后提交；可选加强（E4 端到端微调、E2 第二标注者、合成 dose–response 沙盘）尚未做。

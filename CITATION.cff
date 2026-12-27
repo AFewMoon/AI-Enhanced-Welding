@@ -29,4 +29,5 @@ abstract: >-
   (leakbench), audits of four public datasets across three modalities,
   counterfactual re-splitting benchmarks on detection, radiographic
   classification and process-quality time series, a blind-annotation validation
-  of the audit instrument, and an exposure-inflation dose-response analysis.
+  of the audit instrument, and a rank-association analysis of leakage exposure
+  and score inflation.

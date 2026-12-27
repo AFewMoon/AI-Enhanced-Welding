@@ -13,10 +13,10 @@
 
 ## 2. 组成与预处理
 
-- 632 个训练/验证/测试图像与标签一一对应（已核验）；COCO 标注与 README 声明的 4,583 / 802 / 301 一致。
+- 2,028 个训练/验证/测试图像与标签一一对应（train/valid/test = 1,619/283/126；标签 2,028；快照共 4,066 个文件）；COCO 标注与 README 声明的 4,583 / 802 / 301 一致。
 - 预处理脚本与划分生成：`experiments/detbench/src/prepare_data.py`；划分审计 `data/processed/weld-od/split_audit.json`。
 
-## 3. 审计结果（leakbench, E1；见 `experiments/leakbench/results/leak-card/hf-od.md`）
+## 3. 审计结果（leakbench, E1；见 `experiments/leakbench/results/leak_cards/hf-od.md`）
 
 | 口径 | valid | test |
 |---|---:|---:|

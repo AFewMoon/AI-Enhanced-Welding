@@ -96,11 +96,17 @@ python experiments/leakbench/src/make_fig_matrix.py
 python experiments/leakbench/src/score_annotation.py
 python experiments/leakbench/src/annot_breakdown.py
 
-# E3 — HF-OD multi-seed detection benchmark (results already in detbench/results/deep.csv)
+# E3 — HF-OD multi-seed detection benchmark
+# deep.csv (52 rows) is shipped for inspection; do NOT rerun in place without care:
+# deep.py appends rows, while --resume skips all 52 shipped rows. For a clean rerun,
+# write to a fresh --rows file with all seeds, verify 52 unique rows, then back up
+# deep.csv and replace it (analyze_seeds.py reads deep.csv).
 python experiments/detbench/src/deep.py --models yolo11n yolov8n yolo11s yolov8s \
-       --protocol both --seeds 1,2,3,4 --epochs 30
+       --protocol both --seeds 0,1,2,3,4 --epochs 30 \
+       --rows experiments/detbench/results/deep_rerun.csv
 python experiments/detbench/src/deep.py --models yolo11n yolov8n yolo11s yolov8s \
-       --protocol random_item --seeds 0,1,2 --epochs 30
+       --protocol random_item --seeds 0,1,2 --epochs 30 \
+       --rows experiments/detbench/results/deep_rerun.csv
 python experiments/detbench/src/analyze_seeds.py
 
 # E4 — RIAWELC frozen-feature probe (official vs radiograph-/plate-grouped 5-fold)

@@ -27,14 +27,14 @@
 
 ## 4. 基准协议矩阵（E5；`experiments/arcweld/results/protocol_matrix.json`、`fig8_protocol_forest.png`）
 
-- **A 官方 run 划分（单次，52/8/8）** test macro-F1：LogReg 0.713、HistGBDT 0.697、CNN-1D 0.729、TCN 0.729、Transformer 0.730、ResNet-1D 0.747。
+- **A 官方 run 级划分（一次划分，52/8/8；深度模型取 5-seed 均值，LogReg/HistGBDT 单次拟合）** test macro-F1：LogReg 0.713、HistGBDT 0.697、CNN-1D 0.729、TCN 0.729、Transformer 0.730、ResNet-1D 0.747。
 - **5 折 run-level CV（同折同种子）**：LogReg 0.743±0.044、HistGBDT 0.683±0.081、CNN-1D 0.663±0.060、TCN 0.694±0.086、Transformer 0.676±0.101、ResNet-1D 0.682±0.078。
 - **5 次替代 run 级划分（seed 100–104，8/8 run、run 泄漏 0、1 seed/划分）**：
   - LogReg 0.694±0.135（0.553–0.918）、HistGBDT 0.610±0.170（0.410–0.859）；
-  - CNN-1D 0.601±0.164、TCN 0.600±0.163、Transformer 0.614±0.175、ResNet-1D 0.598±0.161（20 个 run 全网格 0.399–0.872）。
+  - CNN-1D 0.601±0.164、TCN 0.600±0.163、Transformer 0.614±0.175、ResNet-1D 0.598±0.161（4 模型 × 5 划分 = 20 个结果，全网格 0.398–0.872）。
 - **B 随机 cycle 划分（100% run 泄漏）**：LogReg 0.773、HistGBDT 0.839、CNN-1D 0.832、TCN 0.841、Transformer 0.834、ResNet-1D 0.858。
 - **排序翻转**：A vs 替代 run 划分 Kendall τ = −0.467（15 对中 11 对翻转）；A vs run CV5 τ = −0.20（9/15）；A vs 随机 cycle τ = +0.467（4/15 翻转）；随机 cycle vs 替代 run 划分 τ = −0.733（13/15 翻转）。
-- **结论**：单一官方 run 划分同样有 ±0.135–0.175 的划分抽样方差（不亚于"泄漏虚高"）；报告 MAW 结果应给 5 次替代 run 划分或 5 折 CV 的均值±sd，而不是单次 A 的数字。
+- **结论**：5 次替代 run 划分的样本 SD 为 0.135–0.175 macro-F1（不亚于“泄漏虚高”），因此单次官方 run 划分也可能有同量级偏差；报告 MAW 结果应给 5 次替代 run 划分或 5 折 CV 的均值±sd，而不是单次 A 的数字。
 
 ## 5. 已知问题 / 建议
 
