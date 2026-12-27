@@ -15,7 +15,7 @@ This repository is the code-and-evidence package for a data-centric measurement 
 
 **E2 instrument validity (400-pair blind annotation, author-labelled):** on HF-OD the human “same-source” rate is monotone in dHash distance (100% at ≤4 → 79.5% at 5–8 → 33.3% at >16); dHash≤8 is a high-precision / low-recall near-duplicate detector (P=0.90, R=0.55 on 186 effective answers). On RIAWELC, 76% of pairs were marked “uncertain” — a finding in itself: visual dHash calibration is only valid for the photographic HF-OD domain; RIAWELC leakage is established via filename/metadata families instead.
 
-**E6 exposure–inflation (12 dataset×model–metric points):** leakage exposure and ceiling-corrected score inflation are positively rank-associated (Spearman ρ = 0.82, p ≈ 0.001; raw relative inflation ρ = −0.82, confounded by a ceiling effect on already-high clean baselines). The 12 points occupy only two exposure levels (0.452 for HF-OD and 1.0 for MAW/RIAWELC), so this is a descriptive rank association, not an estimated dose–response slope; exposure alone does not pin down inflation (25.8–86.3% headroom recovery at full exposure).
+**E6 exposure–inflation (12 dataset×model–metric points):** leakage exposure and ceiling-corrected score inflation are positively rank-associated (Spearman ρ = 0.82, p ≈ 0.001; raw relative inflation ρ = −0.82, confounded by a ceiling effect on already-high clean baselines). The 12 points occupy only two exposure levels (0.452 for HF-OD and 1.0 for MAW/RIAWELC), so this is a descriptive rank association, not an estimated dose–response slope; exposure alone does not pin down inflation (25.7–85.9% headroom recovery at full exposure).
 
 ## Repository layout
 

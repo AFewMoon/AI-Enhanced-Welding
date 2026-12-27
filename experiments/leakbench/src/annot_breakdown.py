@@ -91,17 +91,24 @@ def main():
          "## 1. 作答概况", "",
          "| 数据集 | 对数 | 有效（0/1） | 不确定（?） | 不确定率 | 有效中判“同源”比例 |", "|---|---:|---:|---:|---:|---:|"]
     for ds in ["hf-od", "riawelc"]:
-        b = out["by_dataset"][ds]
-        L.append(f"| {ds} | {b['n_pairs']} | {b['n_effective']} | {b['n_uncertain']} | {b['uncertain_rate']*100:.1f}% | {b['effective_positive_rate']*100:.1f}% |")
-    L += ["| 合计 | 400 | 234 | 166 | 41.5% | 64.1% |", "",
+        sub = [m for m in man if m["dataset"] == ds]
+        vals = [raw.get(m["pair_id"], "") for m in sub]
+        na = sum(x in ("0", "1") for x in vals)
+        nq = sum(x == "?" for x in vals)
+        pos = sum(x == "1" for x in vals)
+        L.append(f"| {ds} | {len(sub)} | {na} | {nq} | {100.0 * nq / len(sub):.1f}% | {100.0 * pos / na:.1f}% |")
+    n_eff_all = sum(x in ("0", "1") for x in raw.values())
+    n_unc_all = sum(x == "?" for x in raw.values())
+    n_pos_all = sum(x == "1" for x in raw.values())
+    L += [f"| 合计 | {len(man)} | {n_eff_all} | {n_unc_all} | {100.0 * n_unc_all / len(man):.1f}% | {100.0 * n_pos_all / n_eff_all:.1f}% |", "",
           "## 2. 按 dHash 距离箱（有效答案中的“同源”比例 / 不确定率）", "",
           "| 距离箱 | HF n | HF 同源率 | HF 不确定率 | RIAWELC n | RIAWELC 同源率 | RIAWELC 不确定率 |", "|---|---:|---:|---:|---:|---:|---:|"]
     hb = {x["bin"]: x for x in out["uncertainty_by_bin"]["hf-od"]}
     rb = {x["bin"]: x for x in out["uncertainty_by_bin"]["riawelc"]}
     for lo, hi in BINS:
         k = f"{lo}-{hi}"; h, r = hb[k], rb[k]
-        L.append(f"| {k} | {h['n']} | {h['positive_rate_valid']*100 if h['positive_rate_valid'] is not None else float('nan'):.1f}% | {h['uncertain_rate']*100:.0f}% | "
-                 f"{r['n']} | {r['positive_rate_valid']*100 if r['positive_rate_valid'] is not None else float('nan'):.1f}% | {r['uncertain_rate']*100:.0f}% |")
+        L.append(f"| {k} | {h['n']} | {h['positive_rate_valid']*100 if h['positive_rate_valid'] is not None else float('nan'):.1f}% | {h['uncertain_rate']*100:.1f}% | "
+                 f"{r['n']} | {r['positive_rate_valid']*100 if r['positive_rate_valid'] is not None else float('nan'):.1f}% | {r['uncertain_rate']*100:.1f}% |")
     L += ["", "## 3. 阈值敏感性（有效答案，排除 ?）", "",
           "| 阈值 T | HF P / R / F1 | RIAWELC P / R / F1 | 合并 P / R / F1 |", "|---:|---|---|---|"]
     allrows = [(int(m["dist"]), int(raw[m["pair_id"]])) for m in man if raw.get(m["pair_id"]) in ("0", "1")]
@@ -121,7 +128,7 @@ def main():
             L.append(f"| {t} | {nm} | {b['precision']:.2f} | {b['recall']:.2f} | {b['f1']:.2f} |")
     L += ["", "## 5. 怎么读", "",
           "- **HF-OD 有效作答 186 对，距离箱单调**：0–4 箱 100% 判同源，5–8 箱 79.5%，13–16 箱 61.1%，>16 箱 33.3%。dHash≤8 在 HF 上是**高精度、低召回**的保守近重复判据（T8：P 0.90 / R 0.55 / F1 0.68；T12：P 0.82 / R 0.74 / F1 0.78；T16：P 0.77 / R 0.91 / F1 0.84）。",
-          "- **RIAWELC 的 200 对里 65–88% 被判“不确定”**（仅 48 对有效），距离箱不再单调（0–4 箱 72.7%、5–8 箱 28.6%、9–12 箱 80.0%，每格仅 11–12 个有效答案）。说明对 X 射线小裁剪图，人眼几乎无法从两张 227×227 局部图判断“是否同一张底片”——这本身是效度结论：**dHash 阈值校准只在 HF 上成立；RIAWELC 的底片级泄漏证据应以文件名/元数据家族（E1）为主，dHash 仅作辅助**。",
+          "- **RIAWELC 的 200 对里 65–88% 被判“不确定”**（仅 48 对有效），距离箱不再单调（0–4 箱 72.7%、5–8 箱 28.6%、9–12 箱 80.0%，每格 5–14 个有效答案）。说明对 X 射线小裁剪图，人眼几乎无法从两张 227×227 局部图判断“是否同一张底片”——这本身是效度结论：**dHash 阈值校准只在 HF 上成立；RIAWELC 的底片级泄漏证据应以文件名/元数据家族（E1）为主，dHash 仅作辅助**。",
           "- 因此 E2 主阈值维持 **T=8**（保守：不把难判对人判为重复），并在论文中同时报告 T=4/8/12/16 的敏感性曲线与“？”占比；RIAWELC 的尺度校准留作 limitation（可以后补：改成“是否来自同一张底片编号/同一试板”的元信息辅助判定，或由 2 位标注者复核）。",
           ""]
     (RES / "E2_SUMMARY.md").write_text("\n".join(L), encoding="utf-8")

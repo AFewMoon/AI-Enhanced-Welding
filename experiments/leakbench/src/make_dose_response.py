@@ -64,7 +64,7 @@ def main():
             "leaky_n": int(len(o)),
             "clean_score": round(float(f.mean()), 4), "clean_sd": round(float(f.std(ddof=1)), 4) if len(f) > 1 else None,
             "clean_n": int(len(f)),
-            "delta_pp": round(float(o.mean() - f.mean()) * 100, 1),
+            "delta_pp": round(float(o.mean() - f.mean()) * 100, 2),
             "delta_pct": round((float(o.mean()) - float(f.mean())) / max(1e-9, float(f.mean())) * 100, 1),
             "exposure_group": round(exp_fam, 4), "exposure_near_dup": round(exp_near, 4),
             "exposure_exact": round(exp_exact, 4), "complete": bool(len(o) >= 5 and len(f) >= 5),
@@ -83,7 +83,7 @@ def main():
             "leaky_protocol": "official", "clean_protocol": "radiograph_grouped5",
             "leaky_score": off[key], "leaky_sd": None, "leaky_n": 1,
             "clean_score": rg[key]["mean"], "clean_sd": rg[key]["std"], "clean_n": 3,
-            "delta_pp": round((off[key] - rg[key]["mean"]) * 100, 1),
+            "delta_pp": round((off[key] - rg[key]["mean"]) * 100, 2),
             "delta_pct": round((off[key] - rg[key]["mean"]) / max(1e-9, rg[key]["mean"]) * 100, 1),
             "exposure_group": round(exp_fam_r, 4), "exposure_near_dup": 1.0,
             "exposure_exact": round(exp_exact_r, 4), "complete": True,
@@ -103,7 +103,7 @@ def main():
                 "leaky_protocol": "B_random_cycle", "clean_protocol": "repeated_run5",
                 "leaky_score": b, "leaky_sd": None, "leaky_n": 1,
                 "clean_score": c, "clean_sd": csd, "clean_n": 5,
-                "delta_pp": round((b - c) * 100, 1),
+                "delta_pp": round((b - c) * 100, 2),
                 "delta_pct": round((b - c) / max(1e-9, c) * 100, 1),
                 "exposure_group": round(exp_b, 4), "exposure_near_dup": None,
                 "exposure_exact": None, "complete": True,
@@ -111,15 +111,17 @@ def main():
 
     valid = [p for p in pts if p.get("complete")]
     for p in pts:
-        # 天花板校正：泄漏填补了 clean 基线与 100 分之间多少 "剩余空间"
-        p["headroom_recovery_pct"] = round(p["delta_pp"] / max(1e-9, 100.0 - p["clean_score"] * 100.0) * 100.0, 1)
+        # 天花板校正：泄漏填补了 clean 基线与 100 分之间多少 "剩余空间"；
+        # 用未舍入的 leaky/clean 原始分计算，避免 delta_pp 的显示舍入被二次放大
+        raw_delta_pp = (p["leaky_score"] - p["clean_score"]) * 100.0
+        p["headroom_recovery_pct"] = round(raw_delta_pp / max(1e-9, 100.0 - p["clean_score"] * 100.0) * 100.0, 1)
     xs = [p["exposure_group"] for p in valid]
     ys = [p["delta_pct"] for p in valid]
     ys2 = [p["headroom_recovery_pct"] for p in valid]
     rho, pval = spearman(xs, ys) if len(valid) >= 3 else (None, None)
     rho2, pval2 = spearman(xs, ys2) if len(valid) >= 3 else (None, None)
     out = {
-        "description": "Real-data leakage exposure vs normalized inflation: Δ% = (leaky − clean)/clean×100, and ceiling-corrected headroom recovery = Δpp/(100 − clean)×100",
+        "description": "Real-data leakage exposure vs normalized inflation: Δ% = (leaky − clean)/clean×100, and ceiling-corrected headroom recovery = (leaky − clean)/(100 − clean)×100. All derived quantities are computed from unrounded scores.",
         "exposure_definition": "share of evaluation items sharing the main group with train in the leaky protocol",
         "spearman_delta_pct": {"rho": None if rho is None else round(rho, 3),
                                "p_approx": None if pval is None or np.isnan(pval) else round(pval, 4),
@@ -133,7 +135,7 @@ def main():
                      "note": "primary = headroom-corrected (ceiling-aware) correlation"},
         "caveats": [
             "各数据集指标不同（HF AP50 / RIAWELC accuracy、macro-F1 / MAW macro-F1），Δ% 做尺度归一后跨任务比较。",
-            "RIAWELC 清洁基线已达 ~89% accuracy，存在天花板压缩；其原始 Δpp 与 HF 同量级（+9.2pp vs +11~20pp）。",
+            "RIAWELC 清洁基线已达 ~89% accuracy，存在天花板压缩；其原始 Δpp 与 HF 同量级（+9.3pp vs +12.3~21.1pp）。",
             "MAW 的清洁基线取 5 次替代 run 级划分均值（单次官方 A 本身偏高 +0.03~+0.13，未计入虚高）。",
             "真实数据为观察性关联（n 小），因果结论需合成沙盘（E6 可选，待补）。",
         ],

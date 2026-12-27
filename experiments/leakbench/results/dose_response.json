@@ -1,5 +1,5 @@
 {
-  "description": "Real-data leakage exposure vs normalized inflation: Δ% = (leaky − clean)/clean×100, and ceiling-corrected headroom recovery = Δpp/(100 − clean)×100",
+  "description": "Real-data leakage exposure vs normalized inflation: Δ% = (leaky − clean)/clean×100, and ceiling-corrected headroom recovery = (leaky − clean)/(100 − clean)×100. All derived quantities are computed from unrounded scores.",
   "exposure_definition": "share of evaluation items sharing the main group with train in the leaky protocol",
   "spearman_delta_pct": {
     "rho": -0.819,
@@ -19,7 +19,7 @@
   },
   "caveats": [
     "各数据集指标不同（HF AP50 / RIAWELC accuracy、macro-F1 / MAW macro-F1），Δ% 做尺度归一后跨任务比较。",
-    "RIAWELC 清洁基线已达 ~89% accuracy，存在天花板压缩；其原始 Δpp 与 HF 同量级（+9.2pp vs +11~20pp）。",
+    "RIAWELC 清洁基线已达 ~89% accuracy，存在天花板压缩；其原始 Δpp 与 HF 同量级（+9.3pp vs +12.3~21.1pp）。",
     "MAW 的清洁基线取 5 次替代 run 级划分均值（单次官方 A 本身偏高 +0.03~+0.13，未计入虚高）。",
     "真实数据为观察性关联（n 小），因果结论需合成沙盘（E6 可选，待补）。"
   ],
@@ -36,13 +36,13 @@
       "clean_score": 0.1536,
       "clean_sd": 0.0349,
       "clean_n": 5,
-      "delta_pp": 12.3,
+      "delta_pp": 12.32,
       "delta_pct": 80.2,
       "exposure_group": 0.4524,
       "exposure_near_dup": 0.5714,
       "exposure_exact": 0.0079,
       "complete": true,
-      "headroom_recovery_pct": 14.5
+      "headroom_recovery_pct": 14.6
     },
     {
       "dataset": "HF-OD",
@@ -56,7 +56,7 @@
       "clean_score": 0.1499,
       "clean_sd": 0.0266,
       "clean_n": 5,
-      "delta_pp": 14.6,
+      "delta_pp": 14.59,
       "delta_pct": 97.4,
       "exposure_group": 0.4524,
       "exposure_near_dup": 0.5714,
@@ -76,13 +76,13 @@
       "clean_score": 0.1844,
       "clean_sd": 0.0407,
       "clean_n": 5,
-      "delta_pp": 12.7,
+      "delta_pp": 12.66,
       "delta_pct": 68.7,
       "exposure_group": 0.4524,
       "exposure_near_dup": 0.5714,
       "exposure_exact": 0.0079,
       "complete": true,
-      "headroom_recovery_pct": 15.6
+      "headroom_recovery_pct": 15.5
     },
     {
       "dataset": "HF-OD",
@@ -96,13 +96,13 @@
       "clean_score": 0.1445,
       "clean_sd": 0.0341,
       "clean_n": 5,
-      "delta_pp": 21.1,
+      "delta_pp": 21.05,
       "delta_pct": 145.7,
       "exposure_group": 0.4524,
       "exposure_near_dup": 0.5714,
       "exposure_exact": 0.0079,
       "complete": true,
-      "headroom_recovery_pct": 24.7
+      "headroom_recovery_pct": 24.6
     },
     {
       "dataset": "RIAWELC",
@@ -114,7 +114,7 @@
       "leaky_sd": null,
       "leaky_n": 1,
       "clean_score": 0.8914,
-      "clean_sd": 0.001,
+      "clean_sd": 0.0013,
       "clean_n": 3,
       "delta_pp": 9.3,
       "delta_pct": 10.4,
@@ -134,15 +134,15 @@
       "leaky_sd": null,
       "leaky_n": 1,
       "clean_score": 0.8853,
-      "clean_sd": 0.001,
+      "clean_sd": 0.0012,
       "clean_n": 3,
-      "delta_pp": 9.9,
+      "delta_pp": 9.85,
       "delta_pct": 11.1,
       "exposure_group": 1.0,
       "exposure_near_dup": 1.0,
       "exposure_exact": 1.0,
       "complete": true,
-      "headroom_recovery_pct": 86.3
+      "headroom_recovery_pct": 85.9
     },
     {
       "dataset": "MAW",
@@ -154,15 +154,15 @@
       "leaky_sd": null,
       "leaky_n": 1,
       "clean_score": 0.6938,
-      "clean_sd": 0.12066,
+      "clean_sd": 0.13491,
       "clean_n": 5,
-      "delta_pp": 7.9,
+      "delta_pp": 7.88,
       "delta_pct": 11.4,
       "exposure_group": 1.0,
       "exposure_near_dup": null,
       "exposure_exact": null,
       "complete": true,
-      "headroom_recovery_pct": 25.8
+      "headroom_recovery_pct": 25.7
     },
     {
       "dataset": "MAW",
@@ -174,15 +174,15 @@
       "leaky_sd": null,
       "leaky_n": 1,
       "clean_score": 0.60989,
-      "clean_sd": 0.15195,
+      "clean_sd": 0.16988,
       "clean_n": 5,
-      "delta_pp": 22.9,
+      "delta_pp": 22.94,
       "delta_pct": 37.6,
       "exposure_group": 1.0,
       "exposure_near_dup": null,
       "exposure_exact": null,
       "complete": true,
-      "headroom_recovery_pct": 58.7
+      "headroom_recovery_pct": 58.8
     },
     {
       "dataset": "MAW",
@@ -194,9 +194,9 @@
       "leaky_sd": null,
       "leaky_n": 1,
       "clean_score": 0.60124,
-      "clean_sd": 0.14675,
+      "clean_sd": 0.16408,
       "clean_n": 5,
-      "delta_pp": 23.1,
+      "delta_pp": 23.08,
       "delta_pct": 38.4,
       "exposure_group": 1.0,
       "exposure_near_dup": null,
@@ -214,15 +214,15 @@
       "leaky_sd": null,
       "leaky_n": 1,
       "clean_score": 0.60022,
-      "clean_sd": 0.14572,
+      "clean_sd": 0.16292,
       "clean_n": 5,
-      "delta_pp": 24.1,
+      "delta_pp": 24.06,
       "delta_pct": 40.1,
       "exposure_group": 1.0,
       "exposure_near_dup": null,
       "exposure_exact": null,
       "complete": true,
-      "headroom_recovery_pct": 60.3
+      "headroom_recovery_pct": 60.2
     },
     {
       "dataset": "MAW",
@@ -234,15 +234,15 @@
       "leaky_sd": null,
       "leaky_n": 1,
       "clean_score": 0.61396,
-      "clean_sd": 0.15636,
+      "clean_sd": 0.17481,
       "clean_n": 5,
-      "delta_pp": 22.0,
+      "delta_pp": 21.98,
       "delta_pct": 35.8,
       "exposure_group": 1.0,
       "exposure_near_dup": null,
       "exposure_exact": null,
       "complete": true,
-      "headroom_recovery_pct": 57.0
+      "headroom_recovery_pct": 56.9
     },
     {
       "dataset": "MAW",
@@ -254,15 +254,15 @@
       "leaky_sd": null,
       "leaky_n": 1,
       "clean_score": 0.59813,
-      "clean_sd": 0.14376,
+      "clean_sd": 0.16072,
       "clean_n": 5,
-      "delta_pp": 26.0,
+      "delta_pp": 25.98,
       "delta_pct": 43.4,
       "exposure_group": 1.0,
       "exposure_near_dup": null,
       "exposure_exact": null,
       "complete": true,
-      "headroom_recovery_pct": 64.7
+      "headroom_recovery_pct": 64.6
     }
   ]
 }
