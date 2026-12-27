@@ -1,26 +1,26 @@
-# 作者信息、利益冲突与致谢（投稿前定稿；❓ 待用户/导师确认）
+# 作者信息、利益冲突与致谢（独立发表；作者声明已确认）
 
-> 状态：草稿。单位与公开邮箱已由用户提供并写入中英文稿与 CITATION.cff；剩余需确认的信息用 ❓ 标出。DMLR 为 single-blind（审稿人看不到作者身份，但公开后署名），OpenReview 需每位作者 profile。
+> 状态：已确认。作者以独立研究者身份发表，公开署名 Zeng Zirui、邮箱 AFewMoon@163.com、ORCID `https://orcid.org/0009-0000-8803-9345`，已写入中英文稿与 CITATION.cff；OpenReview profile：`Zeng_Zirui1`；作者确认无外部资助、无竞争利益，并与 4 个被审计数据集作者/维护者无合作、资助或竞争关系（2026-12-27）；确认投递 arXiv。DMLR 为 single-blind（审稿人看不到作者身份，但公开后署名）。
 
 ## 作者与贡献（CRediT）
 
 | 作者 | 单位 | 贡献 | OpenReview profile |
 |---|---|---|---|
-| **Zeng Zirui**（第一作者，用户） | College of Electrical and Information Engineering, Hunan University（公开邮箱：AFewMoon@hnu.edu.cn） | 构思、软件、审计与实验、数据分析、可视化、英文写作、中文翻译、开源发布 | ❓（待用户建/确认） |
-| ❓ 导师/合作者（是否列入待定） | ❓ | 指导、审阅、经费（如适用） | ❓ |
+| **Zeng Zirui**（单一作者，独立研究者；ORCID `0009-0000-8803-9345`） | Independent Researcher（中国长沙；公开邮箱：AFewMoon@163.com） | 构思、软件、审计与实验、数据分析、可视化、英文写作、中文翻译、开源发布 | `Zeng_Zirui1` |
 
 ## 利益冲突（COI）
 
-- 作者与 4 个被审计数据集的作者/维护者是否存在合作、资助或竞争关系：❓ 待确认（默认：无）。
-- 作者是否受焊接/NDT 相关企业资助：❓ 待确认（默认：无）。
+- 作者与 4 个被审计数据集的作者/维护者无合作、资助或竞争关系（2026-12-27 作者确认）。
+- 作者未受焊接/NDT 相关企业资助（2026-12-27 作者确认）。
 - 其余：无。
 
 ## 资助与致谢
 
-- ❓ 基金号/项目名（如无则写 "no external funding"）。
+- 无外部资助（2026-12-27 作者确认；论文致谢写 "no external funding"）。
+- 无竞争利益（2026-12-27 作者确认；论文致谢写 "The author declares no competing interests"）。
 - 致谢数据来源：hf-welding-defect-od（Roboflow Universe，CC0-1.0）、RIAWELC（作者公开仓库，无 LICENSE，不再分发原图）、Metal Arc Welding（Asimow 等，CC-BY-4.0）、weld-surface-defect-yolo（CC-BY-4.0）；以及 torchvision ResNet-18 ImageNet1K 权重与 Ultralytics YOLO 权重（如论文 Acknowledgments 所列）。
-- 公开署名：**Zeng Zirui**，单位 College of Electrical and Information Engineering, Hunan University，公开邮箱 AFewMoon@hnu.edu.cn（与中英文论文作者块、GitHub 仓库 CITATION.cff / LICENSE / git commit 一致）。
+- 公开署名：**Zeng Zirui**，独立研究者（Independent Researcher），公开邮箱 AFewMoon@163.com，ORCID https://orcid.org/0009-0000-8803-9345（与中英文论文作者块、GitHub 仓库 CITATION.cff / LICENSE / git commit 一致）。
 
 ## 数据/代码可用性声明（草稿）
 
-代码、审计结果、数据卡、冻结结果文件与（许可允许的）划分清单/哈希以 GPL-3.0-only 发布于 https://github.com/AFewMoon/AI-Enhanced-Welding ；Zenodo DOI `❓ 待归档`；RIAWELC 仅发布文件哈希与划分 ID；原始数据获取链接见各数据卡。论文有英文母版（`paper/main.pdf`，29 页）与同步中文翻译版（`paper/main_zh.pdf`，24 页）。
+代码、审计结果、数据卡、冻结结果文件与（许可允许的）划分清单/哈希以 GPL-3.0-only 发布于 https://github.com/AFewMoon/AI-Enhanced-Welding ；Zenodo DOI：归档后写回（待外部归档）；RIAWELC 仅发布文件哈希与划分 ID；原始数据获取链接见各数据卡。论文有英文母版（`paper/main.pdf`，29 页）与同步中文翻译版（`paper/main_zh.pdf`，25 页），另有独立数据卡 PDF 与 arXiv 源码包。

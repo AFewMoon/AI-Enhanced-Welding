@@ -6,10 +6,10 @@
 |---|---|---|
 | 全部代码（leakbench / detbench / arcweld / clsbench / weldbench） | `experiments/*/src/`、`experiments/*/README.md` | 仓库根 `LICENSE`：**GPL-3.0-only**（已定） |
 | 审计结果、汇总 JSON/CSV、图 | `experiments/*/results/`（不含权重、predictions/runs 大量中间件） | 随代码许可 |
-| 数据卡 | `docs/datacards/*.md`（可导 PDF 作为 DMLR 数据集文档） | CC-BY-4.0 |
+| 数据卡 | `docs/datacards/*.md`、`data_cards_en.tex`、`data_cards_en.pdf`（6 页独立数据卡） | CC-BY-4.0 |
 | 复现文档、锁版本 | `docs/reproducibility.md`、`requirements-lock.txt` | 随代码许可 |
 | 划分清单/哈希 | HF-OD（CC0）：可发推荐划分 ID 列表；RIAWELC：**只发文件 sha256/dHash 与划分 ID**（不发图）；MAW（CC-BY-4.0）：发 run 划分表并署名；weld-surface：发审计卡 | 见 `docs/datacards/README.md` 许可对照 |
-| 论文源文件/图表脚本 | 主项目 `paper/`（英文母版：`main.tex`/`main.pdf`，29 页；中文翻译版：`main_zh.tex`/`main_zh.pdf`，24 页；`references.bib`、`figures/`、`scripts/make_paper_figs.py`；**未纳入本发布仓库**，投稿前决定是否公开） | 随代码许可 |
+| 论文源文件/图表脚本 | 主项目 `paper/`（英文母版：`main.tex`/`main.pdf`，29 页；中文翻译版：`main_zh.tex`/`main_zh.pdf`，25 页；`references.bib`、`figures/`、`scripts/make_paper_figs.py`；以及独立数据卡与 arXiv 包；**未纳入本发布仓库**，投稿前决定是否公开） | 随代码许可 |
 
 ## 2. 禁止发布 / 不纳入 git 的
 
@@ -24,23 +24,24 @@
 - [x] 公开仓库已创建并推送 main：https://github.com/AFewMoon/AI-Enhanced-Welding （2026-12-27，SHA-256 object format）。
 - [ ] 打 tag `v1.0` 并创建 GitHub Release；关联 Zenodo → 触发归档 → 得 DOI；把 DOI 写进 `README.md`、数据卡、论文 Data/Code Availability。
 - [ ] 在干净目录按 `docs/reproducibility.md` §4 重跑主表/主图（或 `run_all --smoke`）留证据。
+- [x] 提交前许可复核（2026-12-27）：`git ls-files` 116 个跟踪文件，图像/数据文件仅为图表与 `file_hashes.json`（4.3 MB 哈希表），无原始数据集图像、无 `.pt/.pth/.onnx` 权重；新增数据卡为 PDF/TeX；`LICENSE`（GPL-3.0-only）与 `DATA_LICENSE.md` 保持一致。
 
 ## 4. DMLR / OpenReview 提交包（2027-02-05 前）
 
-- [x] 正文初稿 PDF：`paper/main.pdf`（DMLR LaTeX 模板，29 页，single-blind；署名 Zeng Zirui，单位 College of Electrical and Information Engineering, Hunan University，邮箱 AFewMoon@hnu.edu.cn）
-- [x] 中文翻译版 PDF：`paper/main_zh.pdf`（24 页，与英文母版同步；改动英文后需同步更新 `main_zh.tex` 并重编译）
-- [ ] 数据卡英文版（论文 Appendix B 已含四数据集 documentation/audit summary；独立数据卡 PDF 待整理）
+- [x] 正文初稿 PDF：`paper/main.pdf`（DMLR LaTeX 模板，29 页，single-blind；署名 Zeng Zirui，独立研究者 Independent Researcher，邮箱 AFewMoon@163.com）
+- [x] 中文翻译版 PDF：`paper/main_zh.pdf`（25 页，与英文母版同步；改动英文后需同步更新 `main_zh.tex` 并重编译）
+- [x] 数据卡英文版：`paper/data_cards_en.pdf`（6 页，源 `paper/data_cards_en.tex`；亦在 `release/AI-Enhanced-Welding/docs/datacards/`）
 - [ ] 数据/代码访问 URL（GitHub + Zenodo DOI）+ 许可 + 托管与维护计划
 - [x] 复现材料：`requirements-lock.txt`、`docs/reproducibility.md`、结果 JSON/CSV、图脚本、冻结结果文件
-- [ ] ML Reproducibility Checklist（`docs/submission/ml_reproducibility_checklist.md` 清掉剩余 🟡）
-- [ ] Broader Impact Statement（`docs/submission/broader_impact.md`，正文已有 Broader Impact 段）
-- [ ] COI / ORCID（如需）/ 导师与共作者确认 / 经费确认（`docs/submission/coi.md` 与 `paper/submission_todo.md` 填剩余 ❓；单位与邮箱已填）
-- [ ] 若发 arXiv：先导师确认；OpenReview 投稿号与 arXiv 注释互链
+- [x] ML Reproducibility Checklist（`docs/submission/ml_reproducibility_checklist.md` 全部 ✅；论文 Appendix D 已补模型参数量）
+- [x] Broader Impact Statement（`docs/submission/broader_impact.md` 已按最终数字重写并与论文 §7 对齐）
+- [x] COI / ORCID / 经费确认：作者 2026-12-27 确认无外部资助、无竞争利益、与 4 个被审计数据集作者/维护者无合作/资助/竞争关系；ORCID `0009-0000-8803-9345` 已写入论文作者块与 `CITATION.cff`（`docs/submission/coi.md` 已无 ❓）
+- [x] 发 arXiv：已确认发预印本；`paper/arxiv_submission/`（干净源码，29 页验证无警告）、`paper/arxiv_submission_source.zip`、`paper/arxiv_submission_metadata.md` 已备
 - [x] 摘要首段写明 "data-centric evaluation"，关键词含 dataset audit / data leakage / benchmark evaluation
 
 ## 5. 待用户确认（不阻塞实验与初稿）
 
-1. ~~作者单位、公开联系邮箱~~（已填：College of Electrical and Information Engineering, Hunan University；AFewMoon@hnu.edu.cn）；ORCID（如需）待定。
-2. 导师/合作者是否为共同作者、是否同意投 DMLR、是否发 arXiv。
-3. COI 与基金信息（如无则写 "no external funding" / "none"）。
-4. OpenReview 账号 profile 与最终点击提交。
+1. ~~作者单位、公开联系邮箱~~（已填：Independent Researcher；AFewMoon@163.com）；~~ORCID~~（已填：`https://orcid.org/0009-0000-8803-9345`）。
+2. ~~是否发 arXiv 及预印本安排~~（作者确认发 arXiv；arXiv 源码包与元数据已备）。
+3. ~~COI 与基金信息~~（作者 2026-12-27 确认：无外部资助、无竞争利益，与数据集作者无合作/资助/竞争关系）。
+4. OpenReview profile 已提供（`Zeng_Zirui1`）；待最终点击提交。

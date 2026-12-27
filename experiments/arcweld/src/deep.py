@@ -223,7 +223,7 @@ def aggregate(probs_list, y):
     for key in METRICS:
         vals = [m[key] for m in per_seed]
         out[key] = round(float(np.mean(vals)), 5)
-        out[key + "_std"] = round(float(np.std(vals)), 5)
+        out[key + "_std"] = round(float(np.std(vals, ddof=1)), 5) if len(vals) > 1 else 0.0
     cm = np.zeros((2, 2), dtype=np.int64)
     for m in per_seed:
         cm += np.array([[m["confusion_matrix"]["tn"], m["confusion_matrix"]["fp"]],
@@ -474,9 +474,9 @@ def main(argv=None):
             results["run_cv"]["summary"][name] = {
                 "folds": len(rows),
                 "macro_f1_mean": round(float(np.mean(f1s)), 5),
-                "macro_f1_std": round(float(np.std(f1s)), 5),
+                "macro_f1_std": round(float(np.std(f1s, ddof=1)), 5),
                 "balanced_accuracy_mean": round(float(np.mean(bas)), 5),
-                "balanced_accuracy_std": round(float(np.std(bas)), 5),
+                "balanced_accuracy_std": round(float(np.std(bas, ddof=1)), 5),
             }
         save_json(args.out, results)
 

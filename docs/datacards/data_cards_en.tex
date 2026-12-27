@@ -1,0 +1,166 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+\setlength{\parskip}{0.45em}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{3em}
+\sloppy
+\setlist[itemize]{leftmargin=1.4em,itemsep=0.2em,topsep=0.3em}
+\hypersetup{
+  pdftitle={Data Cards for Four Public Welding and NDT Datasets},
+  pdfauthor={Zeng Zirui},
+  pdfsubject={Split-leakage audit documentation and dataset cards}
+}
+
+\newcommand{\dataset}[1]{\textsc{#1}}
+
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries Data Cards for Four Public Welding and NDT Datasets}\\[0.4em]
+{\large Split-Leakage Audit, Documentation and Recommended Protocols}\\[1.2em]
+{\large Zeng Zirui}\\
+Independent Researcher, Changsha, China\\
+\href{mailto:AFewMoon@163.com}{AFewMoon@163.com}\\
+ORCID: \href{https://orcid.org/0009-0000-8803-9345}{0009-0000-8803-9345}\\[0.6em]
+{\small Version 1.0 \quad 27 December 2026}
+\end{center}
+
+\vspace{0.5em}
+
+\section*{Scope and Companion Resources}
+This document provides standalone DMLR-style data cards for the four public welding and non-destructive-testing (NDT) datasets audited in the companion manuscript \emph{Split-Leakage Audits and Counterfactual Benchmarks for Welding ML Datasets} (Zeng, 2026). It summarises dataset provenance, composition, licence and redistribution constraints, known split-leakage issues, and recommended protocols. The full machine-readable audit outputs, split-definition hashes and reproduction scripts are maintained at
+\url{https://github.com/AFewMoon/AI-Enhanced-Welding}
+under GPL-3.0-only. No third-party images or raw datasets are redistributed by that repository or by this document.
+
+\begin{table}[htbp]
+\centering
+\caption{Overview of the four audited datasets. Counts are as released upstream and verified by the audit scripts.}
+\footnotesize
+\begin{tabular}{@{}p{1.25in}p{1.1in}p{1.2in}p{0.95in}>{\raggedright\arraybackslash}p{0.9in}@{}}
+\toprule
+Dataset & Task / modality & Scale & Licence & Role in audit \\
+\midrule
+HF-OD (Hugging Face welding-defect-object-detection) & Object detection / optical images & 2,028 images; 1,619 / 283 / 126 train / valid / test & CC0-1.0 & Main study (E1--E3) \\
+RIAWELC & 4-class classification / radiographic images & 24,407 images; 15,863 / 6,101 / 2,443 & Freely released per README; no LICENSE file & Main study (E1, E2, E4) \\
+Metal Arc Welding (MAW) & Process quality / tabular time series & 209,185 cycles $\times$ 403 columns; 68 runs; 3 experiments & CC-BY-4.0 & Main study (E1, E5) \\
+weld-surface (Zenodo) & Object detection / surface images & 90 test images in a single split & CC-BY-4.0 & Audit-only (single split) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{Cross-Cutting Redistribution Rules and Limitations}
+\begin{itemize}
+\item \textbf{RIAWELC images are not redistributed.} Because the upstream repository states that the data are freely released but contains no LICENSE file, we publish only per-file SHA-256, dHash, source-group labels and recommended split identifiers (\url{experiments/leakbench/results/riawelc/file_hashes.json}). Readers should obtain the original archive from \url{https://github.com/stefyste/RIAWELC}.
+\item \textbf{GDXray is not included.} Its licence forbids redistribution and requires citation of the 2015 JNDE paper; it was not downloaded or audited in this study.
+\item \textbf{Attribution and licence preservation.} HF-OD is CC0-1.0. MAW and weld-surface are CC-BY-4.0 and require attribution and licence preservation; MAW should be cited via Zenodo record \url{https://zenodo.org/records/10017718} (the README also lists the earlier DOI \url{10.5281/zenodo.7023253}).
+\item \textbf{No restricted images in figures.} The manuscript and this document use only aggregate audit statistics and hashes for RIAWELC; no raw images from restricted or unlicensed sources are reproduced.
+\item \textbf{Instrument limitation.} dHash $\leq 8$ is a pixel-level near-duplicate proxy. It is high-precision but low-recall on optical images and uninformative on radiographs in our blind validation study; metadata-first auditing is required before relying on recommended groupings.
+\end{itemize}
+
+\clearpage
+
+\section*{Data Card 1: HF-OD (Hugging Face Welding-Defect Object Detection)}
+
+\subsection*{Source and licence}
+The dataset is the Hugging Face snapshot \texttt{rikkarth/welding-defect-object-detection}
+(\url{https://huggingface.co/datasets/rikkarth/welding-defect-object-detection}), released under CC0-1.0. The audit used a full snapshot of 4,066 files (104,134,178 bytes) with no LFS pointers.
+
+\subsection*{Composition}
+The release contains 2,028 images in YOLO/COCO-style detection format with 4,583 / 802 / 301 bounding boxes in the train / valid / test splits. The three classes are \emph{Bad Weld}, \emph{Good Weld} and \emph{Defect}. Filenames retain Roboflow \texttt{.rf.<hash>} suffixes, which expose shared provenance families.
+
+\subsection*{Known issues and audit results}
+\begin{itemize}
+\item 45.2\% of test images share a fine-grained source family with training data.
+\item 57.1\% of test images are linked to a training image within dHash distance 8.
+\item Byte-exact duplicates affect 0.79\% of the test split and 0.71\% of the valid split.
+\item Union-find over near-duplicate links gives 684 recommended union groups; 179 groups span the official splits, and the largest group contains 125 images.
+\end{itemize}
+
+\subsection*{Recommended protocol and intended use}
+Use the dataset for leakage auditing and for counterfactual object-detection benchmarks comparing the official split, family-disjoint splits and random-item splits. Report all seeds and use the released group assignments when constructing leakage-free splits. Do not interpret the official test score as generalisation to new workpieces without the audit adjustments.
+
+\subsection*{Maintenance}
+No upstream maintenance plan is known. Our adapter, hashes, recommended groups and counterfactual results are maintained in the companion repository and can be re-run if the upstream snapshot changes.
+
+\clearpage
+
+\section*{Data Card 2: RIAWELC (Radiographic Weld-Defect Classification)}
+
+\subsection*{Source and licence}
+The dataset is distributed at \url{https://github.com/stefyste/RIAWELC} as a 19-part RAR archive (467.9 MiB) and was introduced by Totino et al. (2023). The README states that the data are freely released, but the repository contains no LICENSE file. We therefore redistribute no images and release only per-file hashes, dHash values and source-group/split identifiers (\url{experiments/leakbench/results/riawelc/file_hashes.json}).
+
+\subsection*{Composition}
+The archive contains 24,407 grayscale $227\times227$ PNG images (the README states $224\times224$). Class counts are CR 7,635, PO 6,320, LP 4,452 and ND 6,000. The released split contains 15,863 train, 6,101 valid and 2,443 test images.
+
+\subsection*{Known issues and audit results}
+\begin{itemize}
+\item 100\% of test files are byte-identical to training files (2,443 / 2,443).
+\item 100\% of valid and test images overlap training radiographs at the source level (109 radiographs across 29 plates).
+\item 71 of the 109 radiographs contain more than one class.
+\item Random window-level splits always leak because crops from one radiograph or plate can occur on both sides of the split.
+\end{itemize}
+
+\subsection*{Recommended protocol and intended use}
+Use radiograph-grouped or plate-grouped 5-fold splits, report pooled out-of-fold metrics, and attach group-level bootstrap confidence intervals. Use the dataset for leakage auditing and protocol comparison; the official test split should not be used for generalisation claims.
+
+\subsection*{Maintenance}
+No upstream maintenance plan is known. The hash file and group assignments are maintained in the companion repository; because no images are redistributed, the audit is reproducible after users obtain the original archive.
+
+\clearpage
+
+\section*{Data Card 3: MAW (Metal Arc Welding Process Quality)}
+
+\subsection*{Source and licence}
+The dataset is archived on Zenodo at \url{https://zenodo.org/records/10017718} (Hahn et al., 2023) under CC-BY-4.0.
+
+The audited file is \url{processed_asimow_dataset.csv}: 1.32 GB, 209,185 cycles and 403 columns. Its MD5 checksum is \url{8245bfaa33d432341a2a9e7d4b4082b5}.
+
+\subsection*{Composition}
+The data cover 68 welding runs in three experiments. There are 96,408 labelled cycles (49,742 bad and 46,666 good) and 112,777 unlabelled cycles encoded as $-1$; unlabelled cycles must not be treated as a negative class.
+
+\subsection*{Known issues and audit results}
+\begin{itemize}
+\item All three experiments appear in every official split by design, because the welding run is the intended split unit.
+\item The official run-level split has 0\% run leakage, whereas a naive random cycle split produces 100\% run overlap.
+\item Single-run-split variance is large: five repeated run-level splits have macro-F1 standard deviations of 0.135--0.175.
+\item Split choice reorders model rankings relative to the official split (Kendall $\tau=-0.47$ for official vs.\ repeated run-level splits).
+\end{itemize}
+
+\subsection*{Recommended protocol and intended use}
+Use repeated run-level splits or run-level cross-validation, and report mean $\pm$ standard deviation over splits and training seeds. The dataset is suitable for leakage auditing and for process-quality protocol benchmarks comparing linear, boosting, convolutional, recurrent, transformer and residual models.
+
+\subsection*{Maintenance}
+No upstream maintenance plan is known. Audit scripts and frozen protocol outputs are maintained in the companion repository; the upstream CSV is identified by size and MD5 so that re-downloads can be verified.
+
+\clearpage
+
+\section*{Data Card 4: Weld-Surface Defect Detection (Zenodo)}
+
+\subsection*{Source and licence}
+The dataset is archived on Zenodo at \url{https://zenodo.org/records/17402019} (Wahyuningrum et al., 2025) under CC-BY-4.0. The audited archive is \texttt{Final\_Dataset\_YOLO\_Test.zip} (5,936,906 bytes; MD5 \texttt{d38507e847924cbda9fb007d89a6643e}).
+
+\subsection*{Composition}
+The archive contains a single test split of 90 images across 53 fine-grained families (two coarse date-prefixed families) and three surface-defect classes. The Zenodo description mentions 71 source images, whereas the export contains 90 augmented or cropped images.
+
+\subsection*{Known issues and audit results}
+\begin{itemize}
+\item No train or valid split is released, so cross-split leakage cannot be computed.
+\item Within the released split, exact duplicates: 0; cross-group links at dHash $\leq 8$: 0.
+\item The release is not usable as a train/evaluation benchmark in its current form.
+\end{itemize}
+
+\subsection*{Recommended use and maintenance}
+Use this dataset for auditing and documentation only. If train and valid splits are released upstream, our adapter can re-audit the dataset and produce updated split-leakage statistics and group assignments.
+
+\section*{Contact and Citation}
+Questions about the data cards, audit outputs or recommended protocols should be directed to Zeng Zirui at \href{mailto:AFewMoon@163.com}{AFewMoon@163.com}. When using these data cards, please cite the companion manuscript and the original dataset references listed in each card. The code, hashes and frozen results are available at \url{https://github.com/AFewMoon/AI-Enhanced-Welding}.
+
+\end{document}

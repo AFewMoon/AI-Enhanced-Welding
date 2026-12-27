@@ -8,8 +8,8 @@ This repository is the code-and-evidence package for a data-centric measurement 
 
 | Dataset | Task / modality | Main leakage evidence | Counterfactual score drop when leakage is removed |
 |---|---|---|---|
-| **HF-OD** (`hf-welding-defect-od`) | 3-class detection, 2,028 images | family-fine item leak: 38.9% valid / 45.2% test; dHash≤8 nearest-train: 53.7% / 57.1% | YOLO11n/8n/11s/8s, 5 seeds: official − families = **+0.123 / +0.127 / +0.146 / +0.211 AP50** (20/20 seeds positive; relative inflation 79–157%); default random 80/10/10 split is even worse (0.447–0.521 AP50 vs 0.144–0.184 clean) |
-| **RIAWELC** | 4-class X-ray classification, 24,407 images | **all 2,443 official test PNGs are byte-identical to training files**; only 109 source radiographs / 29 plates exist — 100% radiograph-level overlap across official splits | Frozen ResNet-18 + logistic probe: official test **98.4%** acc → radiograph-grouped 5-fold **89.1%** (3-seed mean; −9.3 pp) → plate-grouped 5-fold **79.6%** (−18.8 pp); macro-F1 −9.85 / −19.40 pp; CR recall 97.1% → 66.2%, LP 98.9% → 68.4% |
+| **HF-OD** (`hf-welding-defect-od`) | 3-class detection, 2,028 images | family-fine item leak: 38.9% valid / 45.2% test; dHash≤8 nearest-train: 53.7% / 57.1% | YOLO11n/8n/11s/8s, 5 seeds: official − families = **+0.123 / +0.127 / +0.146 / +0.211 AP50** (20/20 seeds positive; ratio-of-means relative inflation 68.7–145.7%; mean per-seed relative inflation 79.3–156.8%); default random split preserving the official split sizes (1,619 / 283 / 126; 79.8% / 14.0% / 6.2%) is even worse (0.447–0.521 AP50 vs 0.144–0.184 clean) |
+| **RIAWELC** | 4-class X-ray classification, 24,407 images | **all 2,443 official test PNGs are byte-identical to training files**; only 109 source radiographs / 29 plates exist — 100% radiograph-level overlap across official splits | Frozen ResNet-18 + logistic probe: official test **98.4%** acc → radiograph-grouped 5-fold **89.1%** (3-seed mean; −9.3 pp) → plate-grouped 5-fold **79.6%** (−18.8 pp); macro-F1 −9.85 / −19.40 pp; CR recall 97.1% → 87.1% (radiograph) → 66.2% (plate), LP 98.9% → 80.0% → 68.4% |
 | **MAW** (`metal-arc-welding`) | weld process quality, 209,185 cycles / 68 runs | official run split: 0% leakage; naive random cycle split: **100%** of test cycles come from runs seen in training | 6 models × 4 protocols (`protocol_matrix.json`): random-cycle split inflates macro-F1 by +5.9 to +14.3 pp relative to the official run split and +7.9 to +26.0 pp (+11.4–43.4% relative) relative to 5 repeated run-level splits; rankings flip (random-cycle vs repeated clean τ = −0.733, 13/15 pairs; official vs repeated clean τ = −0.467, 11/15 pairs) |
 | **weld-surface** | detection, 90 images, single test split | audit-only (no cross-split leakage computable) | — |
 
@@ -51,7 +51,7 @@ experiments/
 
   detbench/                   HF-OD YOLO detection benchmark (E3: multi-seed + random_item control)
     src/deep.py               training/eval driver with --seeds, --protocol, local weights
-    src/make_random_split.py  random-item 80/10/10 control split
+    src/make_random_split.py  random-item split preserving official sizes (1,619 / 283 / 126)
     src/analyze_seeds.py      mean±sd, Δ, bootstrap, Kendall τ/rank flips → seed_summary.json + figs
     results/                  deep.csv (52 runs), seed_summary.json, E3_SEED_SUMMARY.md, figs
 

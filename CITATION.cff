@@ -9,8 +9,9 @@ repository-code: "https://github.com/AFewMoon/AI-Enhanced-Welding"
 authors:
   - family-names: Zeng
     given-names: Zirui
-    email: "AFewMoon@hnu.edu.cn"
-    affiliation: "College of Electrical and Information Engineering, Hunan University"
+    email: "AFewMoon@163.com"
+    orcid: "https://orcid.org/0009-0000-8803-9345"
+    affiliation: "Independent Researcher"
 keywords:
   - dataset audit
   - data leakage

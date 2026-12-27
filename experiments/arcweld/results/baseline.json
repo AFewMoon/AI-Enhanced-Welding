@@ -201,9 +201,9 @@
             "balanced_accuracy": 0.75406,
             "macro_f1": 0.75077,
             "pr_auc": 0.87103,
-            "accuracy_std": 0.02512,
-            "balanced_accuracy_std": 0.02804,
-            "macro_f1_std": 0.03072,
+            "accuracy_std": 0.02809,
+            "balanced_accuracy_std": 0.03135,
+            "macro_f1_std": 0.03435,
             "support": {
               "bad": 5553,
               "good": 5061
@@ -221,9 +221,9 @@
             "balanced_accuracy": 0.73544,
             "macro_f1": 0.72889,
             "pr_auc": 0.78027,
-            "accuracy_std": 0.0147,
-            "balanced_accuracy_std": 0.02761,
-            "macro_f1_std": 0.02436,
+            "accuracy_std": 0.01644,
+            "balanced_accuracy_std": 0.03087,
+            "macro_f1_std": 0.02724,
             "support": {
               "bad": 4581,
               "good": 6481
@@ -433,9 +433,9 @@
             "balanced_accuracy": 0.84223,
             "macro_f1": 0.84052,
             "pr_auc": 0.93961,
-            "accuracy_std": 0.02601,
-            "balanced_accuracy_std": 0.0237,
-            "macro_f1_std": 0.02748,
+            "accuracy_std": 0.02908,
+            "balanced_accuracy_std": 0.0265,
+            "macro_f1_std": 0.03072,
             "support": {
               "bad": 4974,
               "good": 4667
@@ -453,9 +453,9 @@
             "balanced_accuracy": 0.83357,
             "macro_f1": 0.83206,
             "pr_auc": 0.93321,
-            "accuracy_std": 0.02476,
-            "balanced_accuracy_std": 0.02244,
-            "macro_f1_std": 0.02607,
+            "accuracy_std": 0.02768,
+            "balanced_accuracy_std": 0.02509,
+            "macro_f1_std": 0.02915,
             "support": {
               "bad": 4974,
               "good": 4667

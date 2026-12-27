@@ -51,10 +51,10 @@ def _patch_threadpool():
 _patch_threadpool()
 
 MODELS = {
-    "yolo11n": {"lib": "ultralytics", "weights": "yolo11n.pt", "epochs": 50, "batch": 16, "imgsz": 640},
-    "yolo11s": {"lib": "ultralytics", "weights": "yolo11s.pt", "epochs": 50, "batch": 8, "imgsz": 640},
-    "yolov8n": {"lib": "ultralytics", "weights": "yolov8n.pt", "epochs": 50, "batch": 16, "imgsz": 640},
-    "yolov8s": {"lib": "ultralytics", "weights": "yolov8s.pt", "epochs": 50, "batch": 8, "imgsz": 640},
+    "yolo11n": {"lib": "ultralytics", "weights": "yolo11n.pt", "epochs": 30, "batch": 16, "imgsz": 640},
+    "yolo11s": {"lib": "ultralytics", "weights": "yolo11s.pt", "epochs": 30, "batch": 8, "imgsz": 640},
+    "yolov8n": {"lib": "ultralytics", "weights": "yolov8n.pt", "epochs": 30, "batch": 16, "imgsz": 640},
+    "yolov8s": {"lib": "ultralytics", "weights": "yolov8s.pt", "epochs": 30, "batch": 8, "imgsz": 640},
     "rtdetr_l": {"lib": "ultralytics", "weights": "rtdetr-l.pt", "epochs": 50, "batch": 4, "imgsz": 640},
     "fasterrcnn": {"lib": "torchvision", "weights": "resnet50_fpn_v2", "epochs": 30, "batch": 4, "imgsz": 640},
 }

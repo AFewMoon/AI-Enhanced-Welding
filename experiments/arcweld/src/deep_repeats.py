@@ -134,7 +134,7 @@ def main():
                     rep["summary"][name] = {
                         "n_splits": len(rows),
                         "macro_f1_mean": round(float(np.mean([r["macro_f1"] for r in rows])), 5),
-                        "macro_f1_std": round(float(np.std([r["macro_f1"] for r in rows])), 5),
+                        "macro_f1_std": round(float(np.std([r["macro_f1"] for r in rows], ddof=1)), 5),
                         "balanced_accuracy_mean": round(float(np.mean([r["balanced_accuracy"] for r in rows])), 5),
                     }
             out["repeated_run_splits"] = rep

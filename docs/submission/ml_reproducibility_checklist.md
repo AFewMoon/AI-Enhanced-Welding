@@ -1,6 +1,6 @@
 # ML Reproducibility Checklist（DMLR / NeurIPS 风格草稿）
 
-> 填表人：主 Agent 草稿，2026-12-27。状态列：✅ 已满足 / 🟡 发布前需补 / ⬜ 写稿阶段补。
+> 填表人：主 Agent 草稿，2026-12-27。状态列：✅ 已满足 / 🟡 发布前需补 / ⬜ 写稿阶段补；当前清单项全部 ✅，仅余外部归档/提交动作。
 > 对应证据文件（数字逐项可追）：`experiments/*/results/*.json|csv`、`docs/datacards/*.md`、`docs/reproducibility.md`、`requirements-lock.txt`。
 
 ## 1. General
@@ -29,8 +29,8 @@
 | 项 | 状态 | 说明 / 证据 |
 |---|---|---|
 | 清晰描述模型与算法？ | ✅ | YOLO11n/s、YOLOv8n/s（ultralytics 8.4.231）；ResNet-18 ImageNet1K 冻结特征 + LogisticRegression(C=1, balanced)；logreg/HGB/1D-CNN/TCN/Transformer/ResNet1D |
-| 给出模型选择/超参搜索流程与范围？ | 🟡 | 沿用既有配置（`experiments/*/src/*.py` 默认超参）；E3 未做超参搜索（固定 30 epoch, 640, batch 8/16）→ 正文写"固定默认配置，不做调参，避免泄漏协议间调参不对称" |
-| 给出模型复杂度/算力/推理时间？ | 🟡 | 硬件表在 `docs/reproducibility.md` §1/§5；写稿时补参数量表（YOLO11n 2.6M / 11s 9.4M；ResNet-18 11.7M） |
+| 给出模型选择/超参搜索流程与范围？ | ✅ | 沿用既有配置（`experiments/*/src/*.py` 默认超参）；E3 未做按协议超参搜索（固定 30 epoch、640、batch 8/16）；§5.1、§7.3 与 Appendix D 均已说明"固定默认配置，不做按协议调参，避免泄漏协议间调参不对称" |
+| 给出模型复杂度/算力/推理时间？ | ✅ | 硬件与总计算量见 `docs/reproducibility.md` §1/§5 与论文 Appendix D；参数量表已补入论文 Appendix D（"Model complexity" / "模型复杂度"）：YOLO11n 2.6M、YOLOv8n 3.2M、YOLO11s 9.4M、YOLOv8s 11.2M、ResNet-18 约 11.7M |
 | 报告超参数来源代码位置？ | ✅ | 各 `src/*.py`；命令见 `docs/reproducibility.md` §4 |
 
 ## 4. Experiments
@@ -47,5 +47,5 @@
 ## 5. 待办汇总（投稿前清）
 
 1. GitHub release tag `v1.0` + Zenodo DOI，并把 DOI 写回 README/论文。
-2. 作者单位、邮箱、ORCID、导师/共作者确认、COI、基金（见 `coi.md` 与 `paper/submission_todo.md`）。
-3. 论文正文已补超参与算力说明（§5、Appendix D）；独立数据卡英文 PDF 可按需由 Appendix B 导出。
+2. 作者信息已定稿为独立研究者 Zeng Zirui（公开邮箱 AFewMoon@163.com；ORCID `0009-0000-8803-9345`；OpenReview `Zeng_Zirui1`）；COI、无外部资助、无竞争利益及与数据集作者无合作关系已于 2026-12-27 由作者确认（见 `coi.md` 与 `paper/submission_todo.md`）。
+3. 论文正文已补超参与算力/模型参数量说明（§5、Appendix D）；独立数据卡 PDF 已生成（`paper/data_cards_en.pdf`，源 `paper/data_cards_en.tex`）。

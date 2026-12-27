@@ -521,25 +521,25 @@
       "cnn_1d": {
         "n_splits": 5,
         "macro_f1_mean": 0.60124,
-        "macro_f1_std": 0.14675,
+        "macro_f1_std": 0.16408,
         "balanced_accuracy_mean": 0.64802
       },
       "tcn": {
         "n_splits": 5,
         "macro_f1_mean": 0.60022,
-        "macro_f1_std": 0.14572,
+        "macro_f1_std": 0.16292,
         "balanced_accuracy_mean": 0.63899
       },
       "transformer": {
         "n_splits": 5,
         "macro_f1_mean": 0.61396,
-        "macro_f1_std": 0.15636,
+        "macro_f1_std": 0.17481,
         "balanced_accuracy_mean": 0.6492
       },
       "resnet1d": {
         "n_splits": 5,
         "macro_f1_mean": 0.59813,
-        "macro_f1_std": 0.14376,
+        "macro_f1_std": 0.16072,
         "balanced_accuracy_mean": 0.63861
       }
     }

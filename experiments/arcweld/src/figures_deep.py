@@ -55,7 +55,7 @@ def fig_arch(deep, base):
     ax = axes[1]
     x = np.arange(len(names))
     means = [models[n]["test"]["macro_f1"] for n in names]
-    stds = [np.std(models[n]["seed_f1"]) if models[n].get("seed_f1") else 0.0
+    stds = [np.std(models[n]["seed_f1"], ddof=1) if len(models[n].get("seed_f1", [])) > 1 else 0.0
             for n in names]
     ax.bar(x, means, yerr=stds, capsize=4, color="#4C72B0", alpha=0.85,
            label="deep model (mean ± std over seeds)")

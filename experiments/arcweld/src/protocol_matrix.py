@@ -141,9 +141,9 @@ def main():
             cv["summary"][m] = {
                 "folds": len(vals),
                 "macro_f1_mean": round(float(np.mean(vals)), 5),
-                "macro_f1_std": round(float(np.std(vals)), 5),
+                "macro_f1_std": round(float(np.std(vals, ddof=1)), 5),
                 "balanced_accuracy_mean": round(float(np.mean(bas)), 5),
-                "balanced_accuracy_std": round(float(np.std(bas)), 5),
+                "balanced_accuracy_std": round(float(np.std(bas, ddof=1)), 5),
             }
         out["cv_run5"] = cv
         save(out)
@@ -178,7 +178,7 @@ def main():
             rep.setdefault("summary", {})[m] = {
                 "n_splits": len(vals),
                 "macro_f1_mean": round(float(np.mean(vals)), 5),
-                "macro_f1_std": round(float(np.std(vals)), 5),
+                "macro_f1_std": round(float(np.std(vals, ddof=1)), 5),
                 "macro_f1_min": round(float(np.min(vals)), 5),
                 "macro_f1_max": round(float(np.max(vals)), 5),
                 "balanced_accuracy_mean": round(float(np.mean(bas)), 5),

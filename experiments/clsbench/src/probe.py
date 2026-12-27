@@ -148,9 +148,9 @@ def grouped_cv(X, y, groups, n_folds=5, seed=0):
         "seed": seed,
         "pooled_oof": pooled,
         "folds": folds,
-        "fold_mean": {"accuracy": round(float(np.mean(accs)), 4), "accuracy_std": round(float(np.std(accs)), 4),
-                      "macro_f1": round(float(np.mean(f1s)), 4), "macro_f1_std": round(float(np.std(f1s)), 4),
-                      "macro_pr_auc": round(float(np.mean(aps)), 4), "macro_pr_auc_std": round(float(np.std(aps)), 4)},
+        "fold_mean": {"accuracy": round(float(np.mean(accs)), 4), "accuracy_std": round(float(np.std(accs, ddof=1)), 4),
+                      "macro_f1": round(float(np.mean(f1s)), 4), "macro_f1_std": round(float(np.std(f1s, ddof=1)), 4),
+                      "macro_pr_auc": round(float(np.mean(aps)), 4), "macro_pr_auc_std": round(float(np.std(aps, ddof=1)), 4)},
         "bootstrap_pooled_oof": cluster_bootstrap(y, oof, groups, oof_proba),
     }
 
@@ -164,7 +164,7 @@ def run_protocol(X, y, groups, n_folds=5, seeds=SPLIT_SEEDS):
     summary = {"n_seeds": len(runs), "seeds": list(seeds), "pooled_oof": {}}
     for k in keys:
         vals = [r["pooled_oof"][k] for r in runs]
-        summary["pooled_oof"][k] = {"mean": round(float(np.mean(vals)), 4), "std": round(float(np.std(vals)), 4),
+        summary["pooled_oof"][k] = {"mean": round(float(np.mean(vals)), 4), "std": round(float(np.std(vals, ddof=1)), 4),
                                     "min": round(float(np.min(vals)), 4), "max": round(float(np.max(vals)), 4)}
     return {"runs": runs, "summary": summary}
 
