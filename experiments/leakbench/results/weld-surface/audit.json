@@ -1,0 +1,122 @@
+{
+  "dataset": "weld-surface-defect-yolo",
+  "meta": {
+    "title": "Weld Surface Defect Detection Dataset (YOLO; Roboflow test export)",
+    "source": "data/raw/weld-surface-defect-yolo/Final_Dataset_YOLO_Test.zip",
+    "license": "CC-BY-4.0 (Zenodo 17402019)",
+    "official_splits": "single split only (test); no train/valid released -> no cross-split leakage computable"
+  },
+  "n_items": 90,
+  "splits": [
+    "test"
+  ],
+  "counts": {
+    "test": 90
+  },
+  "groups": {
+    "family_fine": {
+      "n_groups_total": 53,
+      "splits": {},
+      "pair_overlap": {}
+    },
+    "family_coarse": {
+      "n_groups_total": 2,
+      "splits": {},
+      "pair_overlap": {}
+    }
+  },
+  "exact_duplicates": {
+    "n_exact_dup_groups": 0,
+    "n_exact_dup_items": 0,
+    "n_cross_split_groups": 0,
+    "per_split": {
+      "test": {
+        "items": 90,
+        "items_with_cross_split_dup": 0,
+        "share": 0.0
+      }
+    }
+  },
+  "near_duplicates": {
+    "thresholds": {
+      "4": {
+        "n_components": 90,
+        "n_cross_split_components": 0,
+        "n_cross_split_items": 0,
+        "pair_counts": {},
+        "per_split": {
+          "test": {
+            "items": 90,
+            "items_in_cross_split_near_dup": 0,
+            "share": 0.0
+          }
+        },
+        "largest_component": 1
+      },
+      "6": {
+        "n_components": 90,
+        "n_cross_split_components": 0,
+        "n_cross_split_items": 0,
+        "pair_counts": {},
+        "per_split": {
+          "test": {
+            "items": 90,
+            "items_in_cross_split_near_dup": 0,
+            "share": 0.0
+          }
+        },
+        "largest_component": 1
+      },
+      "8": {
+        "n_components": 90,
+        "n_cross_split_components": 0,
+        "n_cross_split_items": 0,
+        "pair_counts": {},
+        "per_split": {
+          "test": {
+            "items": 90,
+            "items_in_cross_split_near_dup": 0,
+            "share": 0.0
+          }
+        },
+        "largest_component": 1
+      },
+      "10": {
+        "n_components": 90,
+        "n_cross_split_components": 0,
+        "n_cross_split_items": 0,
+        "pair_counts": {},
+        "per_split": {
+          "test": {
+            "items": 90,
+            "items_in_cross_split_near_dup": 0,
+            "share": 0.0
+          }
+        },
+        "largest_component": 1
+      },
+      "12": {
+        "n_components": 90,
+        "n_cross_split_components": 0,
+        "n_cross_split_items": 0,
+        "pair_counts": {},
+        "per_split": {
+          "test": {
+            "items": 90,
+            "items_in_cross_split_near_dup": 0,
+            "share": 0.0
+          }
+        },
+        "largest_component": 1
+      }
+    },
+    "reference_nearest": null,
+    "recommended_groups": {
+      "rule": "union(family_fine, sha256, dhash<=8)",
+      "n_groups": 53,
+      "largest_group": 5,
+      "n_singleton_groups": 27,
+      "n_groups_spanning_official_splits": 0
+    }
+  }
+}

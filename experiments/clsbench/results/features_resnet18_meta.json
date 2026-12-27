@@ -1,0 +1,20 @@
+{
+  "backbone": "resnet18",
+  "weights": "ResNet18_Weights.IMAGENET1K_V1",
+  "transform": "RGB, Resize(224,224) bilinear, ToTensor, ImageNet normalize",
+  "dim": 512,
+  "n": 24407,
+  "device": "cuda",
+  "seconds": 147.7,
+  "label_counts": {
+    "CR": 7635,
+    "LP": 4452,
+    "ND": 6000,
+    "PO": 6320
+  },
+  "split_counts": {
+    "train": 15863,
+    "valid": 6101,
+    "test": 2443
+  }
+}

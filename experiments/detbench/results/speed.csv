@@ -1,0 +1,11 @@
+﻿method,device,ms_median,fps
+classical:otsu,CPU float32,32.12,31.1
+classical:otsu_bg,CPU float32,49.12,20.4
+classical:sauvola,CPU float32,62.53,16.0
+classical:dog,CPU float32,131.71,7.6
+classical:tophat,CPU float32,82.47,12.1
+classical:roi_anom,CPU float32,136.47,7.3
+deep:yolo11n,cuda:NVIDIA GeForce RTX 5070 Laptop GPU,11.34,88.2
+deep:yolov8n,cuda:NVIDIA GeForce RTX 5070 Laptop GPU,9.6,104.2
+deep:yolo11s,cuda:NVIDIA GeForce RTX 5070 Laptop GPU,11.97,83.5
+deep:yolov8s,cuda:NVIDIA GeForce RTX 5070 Laptop GPU,9.24,108.2

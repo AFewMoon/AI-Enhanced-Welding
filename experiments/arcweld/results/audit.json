@@ -1,0 +1,168 @@
+{
+  "dataset": "metal-arc-welding",
+  "zenodo_record": "10017718",
+  "generated_by": "experiments/arcweld/src/audit.py",
+  "file": {
+    "path": "data\\raw\\metal-arc-welding\\processed_asimow_dataset.csv",
+    "bytes": 1315236257,
+    "md5": "8245bfaa33d432341a2a9e7d4b4082b5",
+    "sha256": "ca1a0ed9e6457489e48989032939bf3fae18f692291e70f854b7f4243e8e3db4"
+  },
+  "table": {
+    "rows": 209185,
+    "columns": 403
+  },
+  "schema": {
+    "expected_columns": 403,
+    "ok": true,
+    "extra_columns": [],
+    "missing_columns": [],
+    "first_three": [
+      "experiment",
+      "welding_run",
+      "labels"
+    ],
+    "readme_column_name": "label",
+    "actual_column_name": "labels",
+    "readme_matches_csv": false,
+    "readme_file_name": "preprocessed_data.csv",
+    "actual_file_name": "processed_asimow_dataset.csv"
+  },
+  "missingness": {
+    "nan_rows": 0,
+    "inf_rows": 0
+  },
+  "duplicates": {
+    "exact_duplicate_rows": 0
+  },
+  "labels": {
+    "counts": {
+      "-1": 112777,
+      "0": 49742,
+      "1": 46666
+    },
+    "labeled_cycles": 96408,
+    "unlabeled_cycles": 112777,
+    "bad_0": 49742,
+    "good_1": 46666,
+    "good_rate_of_labeled": 0.484047
+  },
+  "runs": {
+    "n_runs": 68,
+    "n_experiments": 3,
+    "experiment_counts": {
+      "1": 24,
+      "2": 13,
+      "3": 31
+    },
+    "cycles_per_run": {
+      "min": 1512,
+      "max": 5293,
+      "median": 3127.5,
+      "mean": 3076.25,
+      "total_cycles": 209185
+    },
+    "all_unlabeled_runs": []
+  },
+  "official_split": {
+    "validation_ids": [
+      [
+        3,
+        32
+      ],
+      [
+        3,
+        18
+      ],
+      [
+        1,
+        27
+      ],
+      [
+        3,
+        19
+      ],
+      [
+        3,
+        17
+      ],
+      [
+        2,
+        21
+      ],
+      [
+        1,
+        20
+      ],
+      [
+        1,
+        11
+      ]
+    ],
+    "test_ids": [
+      [
+        3,
+        3
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        1,
+        24
+      ],
+      [
+        3,
+        24
+      ],
+      [
+        1,
+        32
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        16
+      ]
+    ],
+    "missing_in_data": {
+      "validation": [],
+      "test": []
+    },
+    "val_test_overlap": [],
+    "train_runs": 52,
+    "train_rows": 162599,
+    "validation": {
+      "runs": 8,
+      "cycles": 22811,
+      "labeled_cycles": 10614,
+      "label_counts": {
+        "-1": 12197,
+        "0": 5553,
+        "1": 5061
+      }
+    },
+    "test": {
+      "runs": 8,
+      "cycles": 23775,
+      "labeled_cycles": 11062,
+      "label_counts": {
+        "-1": 12713,
+        "0": 4581,
+        "1": 6481
+      }
+    },
+    "leak_checks": {
+      "train_val_run_overlap": [],
+      "train_test_run_overlap": []
+    }
+  }
+}

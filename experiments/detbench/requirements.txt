@@ -1,0 +1,7 @@
+# torch 需 cu128 轮子：pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+torch>=2.11
+torchvision>=0.26
+ultralytics==8.4.231
+numpy>=2.0
+pillow>=10
+pyyaml>=6

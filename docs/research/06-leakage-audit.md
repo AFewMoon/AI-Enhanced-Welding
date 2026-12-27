@@ -1,0 +1,67 @@
+# 06 — 跨数据集划分泄漏审计（E1）、反事实基准（E3–E5）与剂量-反应（E6）
+
+> 数据来源：`experiments/leakbench/results/{cross_audit.json, hf-od/audit.json, riawelc/audit.json, maw/audit.json, weld-surface/audit.json, dose_response.json}`；
+> 图：`experiments/leakbench/results/fig10_leakage_matrix.png`、`fig9_dose_response.png`；E4：`experiments/clsbench/results/{probe.json, E4_SUMMARY.md}`；E5：`experiments/arcweld/results/protocol_matrix.json`、`fig8_protocol_forest.png`；E7：`docs/datacards/*`、`docs/reproducibility.md`、`requirements-lock.txt`。
+> 全部数字可由 `experiments/leakbench/src/run_all.py`、`experiments/clsbench/src/{features.py, probe.py}`、`experiments/arcweld/src/{protocol_matrix.py, deep_repeats.py, protocol_matrix_summary.py}`、`experiments/leakbench/src/make_dose_response.py` 重跑。
+
+## 1. E1 统一口径审计（4 个数据集、3 种模态）
+
+口径（全部在 `leakbench/src/core.py`）：sha256 精确重复；dHash 8×8 汉明距离阈值网格 ≤4/6/8/10/12（并查集连通组 + 到 train 的最近邻占比）；来源家族解析；按"最大非 train 划分"汇总。
+
+| 数据集 | 任务 / 模态 | 规模 | 精确重复（与 train 字节相同） | dHash≤8 最近邻 train | 主家族·图级泄漏 | 备注 |
+|---|---|---|---:|---:|---:|---|
+| **HF-OD** (`hf-welding-defect-od`) | 检测 / 图像 | 2,028 图（train 1,619 / valid 283 / test 126） | valid 0.71% / test 0.79% | valid 53.7% / test 57.1% | family_fine：valid 38.9% / test 45.2% | 回归复现 e1：family_coarse 组泄漏 valid 60.4% / test 57.6%，图级 81.6% / 78.6%；推荐分组 684 组、最大组 125 张 |
+| **RIAWELC** | 4 分类 / X 射线 | 24,407 图（15,863 / 6,101 / 2,443） | valid 0% / **test 100%（2,443/2,443）** | valid 37.8% / **test 100%** | radiograph（底片曝光）：valid 100% / test 100% | 全库仅 **109** 张底片曝光（29 块试板）；train–valid 共享 107、train–test 共享 108 个底片；**test 的 2,443 张 PNG 与 train 中同名同类图字节完全相同** |
+| **MAW** (`metal-arc-welding`) | 过程质量 / 时序表格 | 209,185 cycle、68 run、3 experiment | — | — | 官方 run 划分：**0%**（test 8 run 全未见） | 协议 B（随机 cycle 80/10/10）seed 0：**100%** 测试 cycle 的 run 出现在 train，run 重叠 68/68；10 seeds 均值 100% |
+| **weld-surface** | 检测 / 图像 | 90 张（仅 test 单划分） | — | — | —（单划分，无跨划分泄漏可算） | 53 个 family_fine 组（最大 5 张），exact 0，dHash≤8 无跨组近邻；仅作 audit-only |
+
+关键结论：
+
+1. **HF-OD**：家族结构在三种口径下都泄漏（family_fine/coarse、近重复、少量精确重复），家族泄漏随阈值单调；推荐分组（family_fine ∪ sha256 ∪ dHash≤8）684 组、179 组跨官方划分。
+2. **RIAWELC（本次新发现，最严重）**：官方 `testing` 的 2,443 张图 **100% 是 `training` 中同名同类文件的精确拷贝**（独立复核确认，如 `bam5_Img2_A80_S5_[3][10].png` 在 train 与 test 字节相同）；同时整个数据集只有 109 张源底片、29 块试板，官方随机 65/25/10 划分使同一底片的不同裁剪窗口同时落入 train/valid/test（底片级图泄漏 100%）。`validation` 无精确重复但底片级仍 100% 泄漏、dHash≤8 近邻 37.8%。→ **在官方 test 上报的任何 RIAWELC 精度基本是背诵训练集的结果**。
+3. **MAW**：官方 run 级划分确实干净（0 泄漏，回归一致）；默认"随机按 cycle 分"则有 100% run 级泄漏，泄漏量级取决于划分协议而非数据本身。
+4. **weld-surface**：只发布 test 划分，无法做跨划分审计，如实列为 audit-only（预注册"没泄漏也照报"）。
+
+## 2. E4 — RIAWELC 分类反事实（ResNet-18 冻结特征 + 线性探针）
+
+设置：全库 24,407 张经冻结 ImageNet-1K ResNet-18 前向（224×224，RGB）得 512 维嵌入；`LogisticRegression(class_weight='balanced', C=1)`，标准化仅用训练折。干净协议：**radiograph-grouped 5 折**（同一底片曝光家族绝不同时进 train/test，按图数贪心均衡，5 折约 4,880 张/折，组重叠 0）；更严的 **plate-grouped 5 折**（同试板也不可见）。**3 个划分种子 [0,1,2] × 5 折**；bootstrap 95% CI 按底片簇重采样（400 次，seed 0）。
+
+| 协议 | Acc | Macro-F1 | BalAcc | PR-AUC | 各类召回 CR / LP / ND / PO |
+|---|---:|---:|---:|---:|---|
+| official → test | **98.4** | 98.4 | 98.6 | 99.8 | 97.1 / 98.9 / 99.8 / 98.4 |
+| official → valid | 95.3 | 95.2 | 95.4 | 98.6 | 94.0 / 93.9 / 99.0 / 94.6 |
+| radiograph-grouped 5 折（3 seed 均值 pooled OOF） | 89.1±0.1 | 88.5±0.1 | 88.7±0.1 | 93.0±0.1 | 87.1 / 80.0 / 95.1 / 92.8（seed0） |
+| plate-grouped 5 折（3 seed 均值 pooled OOF） | 79.6±0.0 | 79.0±0.0 | 79.7±0.0 | 78.7±0.0 | 66.2 / 68.4 / 95.6 / 88.5（seed0） |
+
+- Δ（official − radiograph-grouped，3 seed 均值）：Acc **+9.3 pp**，Macro-F1 **+9.8 pp**，PR-AUC **+6.8 pp**；Δ（official − plate-grouped）：Acc **+18.8 pp** / Macro-F1 **+19.4 pp** / PR-AUC **+21.1 pp**。
+- 底片簇 bootstrap 95% CI：official test Acc [97.75, 99.02]%、Macro-F1 [97.62, 98.95]%、PR-AUC [99.57, 99.90]%；radiograph-grouped（seed0）Acc [86.92, 91.27]%、Macro-F1 [86.17, 90.43]%、PR-AUC [90.36, 94.88]%；plate-grouped（seed0）Acc [72.86, 85.36]%。
+- 划分种子稳健性：radiograph 3 seed pooled OOF 的 sd ≤0.11 pp；plate 3 seed pooled OOF 完全一致（sd=0.0，确定性 lbfgs + 全库每图恰被预测一次的 pooled 口径对折分配不敏感）。
+- 逐类看：ND 几乎不受影响（99.8→95.1→95.6），**CR（裂纹）从 97.1% 掉到 66.2%、LP 从 98.9% 掉到 68.4%** —— 泄漏掩盖的正是稀有/难类。
+- 解释：official→test 的 98.4% 主要反映"训练集里有完全相同的 2,443 张图"；official→valid（同底片不同裁剪、无精确重复）已降到 95.3%；去掉底片家族共享再降 9.3 pp；去掉试板共享再降 18.8 pp。
+- 未做：端到端微调交叉验证（按计划放 appendix/下一版，当前探针结论只依赖冻结特征）。
+
+## 3. E5 — MAW 协议矩阵（`protocol_matrix.json` / `fig8_protocol_forest.png`）
+
+macro-F1（均值±sd；A 官方为 deep 模型 5 seed 均值 / logreg、HGB 单次拟合；run_cv5 每折 1 seed；repeated_run5 为 5 次替代 run 级划分 seed 100–104，8/8 run 划分、run 泄漏 0）：
+
+| 模型 | A official | run_cv5（5 折） | repeated_run5（5 次独立划分） | B random_cycle（泄漏 100%） |
+|---|---:|---:|---:|---:|
+| logreg | 0.713 | 0.743±0.039 | 0.694±0.121 | 0.773 |
+| hist_gbdt | 0.697 | 0.683±0.072 | 0.610±0.152 | 0.839 |
+| cnn_1d | 0.729 | 0.663±0.054 | 0.601±0.147 | 0.832 |
+| tcn | 0.729 | 0.694±0.076 | 0.600±0.146 | 待补 |
+| transformer | 0.730 | 0.676±0.090 | 0.614±0.156 | 待补 |
+| resnet1d | 0.747 | 0.682±0.070 | 0.598±0.144 | 待补 |
+
+- **单一划分的抽样方差主导**：同一模型跨 5 次合法 run 划分的 sd 高达 0.12–0.16（logreg 0.553–0.918、HGB 0.410–0.859），远大于通常报告的"泄漏虚高"；官方 A 的排名（resnet1d > transformer > tcn > cnn_1d > logreg > HGB）与重复 run 划分（logreg > transformer > HGB > cnn_1d > tcn > resnet1d）几乎反转：**Kendall τ = −0.467，15 对中 11 对翻转**；A vs run_cv5 τ = −0.2（9/15 翻转）；A vs B（3 模型共有）τ = −0.333。
+- **泄漏效应（B vs clean）**：logreg 0.773 vs 0.694（+11.4%）、HGB 0.839 vs 0.610（+37.6%）、CNN 0.832 vs 0.601（+38.4%）；且 A 本身比 clean 均值高 +3%~+21%，说明官方单划分也偏乐观（未计入虚高，属保守估计）。
+- 待补：深度模型（tcn/transformer/resnet1d）在协议 B 上的验证（`deep_repeats.py --part protocol_b --b-seeds 0`，待 E3 结束后跑），跑完重跑 `protocol_matrix_summary.py` 刷新本表与图。
+
+## 4. E6 — 剂量-反应（真实数据汇总，暂定版）
+
+`dose_response.json` / `fig9_dose_response.png`：横轴=泄漏暴露量（测试集中与训练同主家族的样本占比），纵轴=归一化虚高 Δ%（以及天花板校正的 headroom recovery = Δpp/(100−clean)）。当前 HF 仅 yolo11n 一个模型达到 5+5 seeds 齐（其余 3 个模型待 E3 补齐），n=6 个点：HF yolo11n（exposure 0.452，Δ% +80.2，headroom 14.5%）、RIAWELC acc/F1（exposure 1.0，Δ% +10.4/+11.1，headroom 85.6/86.3%）、MAW logreg/HGB/CNN（exposure 1.0，Δ% +11.4/+37.6/+38.4，headroom 25.8/58.7/57.9%）。观察：不同任务/模型/指标下虚高幅度差异大，不能用单一线性关系概括——暴露量相同（1.0）时 headroom 从 26% 到 86% 不等，表观相关（headroom ρ=0.655，p≈0.16）不显著且被数据集混杂；**E6 的结论应按"量级与异质性"写，而非强因果斜率**，因果证据留给合成沙盘（可选）。E3 完成后自动重跑补齐 4 个 HF 点。
+
+## 5. 下一步（按计划）
+
+- E3：后台 `--resume` 续跑剩余 21 个 run（families 9 + random_item 12），完成后跑 `analyze_seeds.py`（多种子 mean±sd、组 bootstrap CI、排序翻转概率）。
+- E5：补协议 B 深度模型 + 重跑汇总；E6 重跑；E7 补 ML Reproducibility Checklist / Broader Impact / COI 草稿与发布清单；写稿（#5）。

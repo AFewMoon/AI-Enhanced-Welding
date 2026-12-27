@@ -1,0 +1,854 @@
+{
+  "dataset": "metal-arc-welding",
+  "generated_by": "experiments/arcweld/src/protocol_matrix.py",
+  "config": {
+    "models": [
+      "logreg",
+      "hist_gbdt"
+    ],
+    "folds": 5,
+    "n_splits": 5
+  },
+  "part": "both",
+  "cv_run5": {
+    "folds": [
+      {
+        "fold": 1,
+        "test_runs": [
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            11
+          ],
+          [
+            1,
+            16
+          ],
+          [
+            1,
+            21
+          ],
+          [
+            1,
+            24
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            2,
+            11
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            3,
+            14
+          ],
+          [
+            3,
+            24
+          ],
+          [
+            3,
+            26
+          ],
+          [
+            3,
+            30
+          ]
+        ],
+        "train_cycles": 75123,
+        "test_cycles": 21285,
+        "models": {
+          "logreg": {
+            "macro_f1": 0.68709,
+            "balanced_accuracy": 0.68668,
+            "seconds": 9.9
+          },
+          "hist_gbdt": {
+            "macro_f1": 0.66529,
+            "balanced_accuracy": 0.6663,
+            "seconds": 92.2
+          }
+        }
+      },
+      {
+        "fold": 2,
+        "test_runs": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            1,
+            13
+          ],
+          [
+            1,
+            23
+          ],
+          [
+            1,
+            26
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            10
+          ],
+          [
+            2,
+            16
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            3,
+            15
+          ],
+          [
+            3,
+            20
+          ],
+          [
+            3,
+            27
+          ],
+          [
+            3,
+            31
+          ]
+        ],
+        "train_cycles": 76584,
+        "test_cycles": 19824,
+        "models": {
+          "logreg": {
+            "macro_f1": 0.79175,
+            "balanced_accuracy": 0.79226,
+            "seconds": 10.9
+          },
+          "hist_gbdt": {
+            "macro_f1": 0.74551,
+            "balanced_accuracy": 0.74592,
+            "seconds": 93.2
+          }
+        }
+      },
+      {
+        "fold": 3,
+        "test_runs": [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            1,
+            14
+          ],
+          [
+            1,
+            27
+          ],
+          [
+            1,
+            30
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            20
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            16
+          ],
+          [
+            3,
+            18
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            3,
+            29
+          ],
+          [
+            3,
+            32
+          ]
+        ],
+        "train_cycles": 77048,
+        "test_cycles": 19360,
+        "models": {
+          "logreg": {
+            "macro_f1": 0.70995,
+            "balanced_accuracy": 0.71356,
+            "seconds": 10.2
+          },
+          "hist_gbdt": {
+            "macro_f1": 0.64769,
+            "balanced_accuracy": 0.65454,
+            "seconds": 98.6
+          }
+        }
+      },
+      {
+        "fold": 4,
+        "test_runs": [
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            1,
+            28
+          ],
+          [
+            1,
+            31
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            21
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            3,
+            17
+          ],
+          [
+            3,
+            19
+          ],
+          [
+            3,
+            25
+          ]
+        ],
+        "train_cycles": 77981,
+        "test_cycles": 18427,
+        "models": {
+          "logreg": {
+            "macro_f1": 0.77515,
+            "balanced_accuracy": 0.78312,
+            "seconds": 12.6
+          },
+          "hist_gbdt": {
+            "macro_f1": 0.77963,
+            "balanced_accuracy": 0.78393,
+            "seconds": 100.8
+          }
+        }
+      },
+      {
+        "fold": 5,
+        "test_runs": [
+          [
+            1,
+            10
+          ],
+          [
+            1,
+            20
+          ],
+          [
+            1,
+            22
+          ],
+          [
+            1,
+            32
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            15
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            3,
+            13
+          ],
+          [
+            3,
+            21
+          ],
+          [
+            3,
+            23
+          ]
+        ],
+        "train_cycles": 78896,
+        "test_cycles": 17512,
+        "models": {
+          "logreg": {
+            "macro_f1": 0.75239,
+            "balanced_accuracy": 0.7599,
+            "seconds": 11.4
+          },
+          "hist_gbdt": {
+            "macro_f1": 0.5764,
+            "balanced_accuracy": 0.57997,
+            "seconds": 102.6
+          }
+        }
+      }
+    ],
+    "summary": {
+      "logreg": {
+        "folds": 5,
+        "macro_f1_mean": 0.74327,
+        "macro_f1_std": 0.03928,
+        "balanced_accuracy_mean": 0.7471,
+        "balanced_accuracy_std": 0.04068
+      },
+      "hist_gbdt": {
+        "folds": 5,
+        "macro_f1_mean": 0.6829,
+        "macro_f1_std": 0.07234,
+        "balanced_accuracy_mean": 0.68613,
+        "balanced_accuracy_std": 0.07183
+      }
+    },
+    "elapsed_seconds": 542.8
+  },
+  "repeat_run_splits": {
+    "splits": [
+      {
+        "split_id": 100,
+        "val_runs": [
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            1,
+            22
+          ],
+          [
+            2,
+            11
+          ],
+          [
+            3,
+            14
+          ],
+          [
+            3,
+            16
+          ],
+          [
+            3,
+            17
+          ],
+          [
+            3,
+            30
+          ]
+        ],
+        "test_runs": [
+          [
+            1,
+            11
+          ],
+          [
+            1,
+            16
+          ],
+          [
+            1,
+            32
+          ],
+          [
+            2,
+            16
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            3,
+            29
+          ]
+        ],
+        "train_cycles": 73887,
+        "val_cycles": 11585,
+        "test_cycles": 10936,
+        "models": {
+          "logreg": {
+            "macro_f1": 0.55292,
+            "balanced_accuracy": 0.56492,
+            "seconds": 11.8
+          },
+          "hist_gbdt": {
+            "macro_f1": 0.40977,
+            "balanced_accuracy": 0.41527,
+            "seconds": 90.6
+          }
+        }
+      },
+      {
+        "split_id": 101,
+        "val_runs": [
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            27
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            13
+          ],
+          [
+            3,
+            17
+          ]
+        ],
+        "test_runs": [
+          [
+            1,
+            20
+          ],
+          [
+            1,
+            23
+          ],
+          [
+            1,
+            32
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            16
+          ],
+          [
+            3,
+            29
+          ],
+          [
+            3,
+            32
+          ]
+        ],
+        "train_cycles": 72635,
+        "val_cycles": 11513,
+        "test_cycles": 12260,
+        "models": {
+          "logreg": {
+            "macro_f1": 0.66922,
+            "balanced_accuracy": 0.75136,
+            "seconds": 9.0
+          },
+          "hist_gbdt": {
+            "macro_f1": 0.50912,
+            "balanced_accuracy": 0.60166,
+            "seconds": 96.0
+          }
+        }
+      },
+      {
+        "split_id": 102,
+        "val_runs": [
+          [
+            1,
+            7
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            1,
+            30
+          ],
+          [
+            2,
+            10
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            26
+          ],
+          [
+            3,
+            28
+          ]
+        ],
+        "test_runs": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            1,
+            20
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            24
+          ],
+          [
+            3,
+            25
+          ],
+          [
+            3,
+            30
+          ],
+          [
+            3,
+            31
+          ]
+        ],
+        "train_cycles": 71787,
+        "val_cycles": 11686,
+        "test_cycles": 12935,
+        "models": {
+          "logreg": {
+            "macro_f1": 0.67281,
+            "balanced_accuracy": 0.74148,
+            "seconds": 11.4
+          },
+          "hist_gbdt": {
+            "macro_f1": 0.66676,
+            "balanced_accuracy": 0.7356,
+            "seconds": 104.8
+          }
+        }
+      },
+      {
+        "split_id": 103,
+        "val_runs": [
+          [
+            1,
+            11
+          ],
+          [
+            1,
+            14
+          ],
+          [
+            1,
+            32
+          ],
+          [
+            2,
+            20
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            3,
+            18
+          ],
+          [
+            3,
+            20
+          ],
+          [
+            3,
+            24
+          ]
+        ],
+        "test_runs": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            13
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            3,
+            31
+          ]
+        ],
+        "train_cycles": 72633,
+        "val_cycles": 11398,
+        "test_cycles": 12377,
+        "models": {
+          "logreg": {
+            "macro_f1": 0.65562,
+            "balanced_accuracy": 0.66573,
+            "seconds": 12.4
+          },
+          "hist_gbdt": {
+            "macro_f1": 0.60496,
+            "balanced_accuracy": 0.62261,
+            "seconds": 101.0
+          }
+        }
+      },
+      {
+        "split_id": 104,
+        "val_runs": [
+          [
+            1,
+            28
+          ],
+          [
+            1,
+            30
+          ],
+          [
+            1,
+            31
+          ],
+          [
+            2,
+            20
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            3,
+            31
+          ],
+          [
+            3,
+            32
+          ]
+        ],
+        "test_runs": [
+          [
+            1,
+            9
+          ],
+          [
+            1,
+            20
+          ],
+          [
+            1,
+            21
+          ],
+          [
+            2,
+            11
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            3,
+            14
+          ],
+          [
+            3,
+            21
+          ],
+          [
+            3,
+            30
+          ]
+        ],
+        "train_cycles": 73134,
+        "val_cycles": 11354,
+        "test_cycles": 11920,
+        "models": {
+          "logreg": {
+            "macro_f1": 0.91841,
+            "balanced_accuracy": 0.91677,
+            "seconds": 10.2
+          },
+          "hist_gbdt": {
+            "macro_f1": 0.85885,
+            "balanced_accuracy": 0.8601,
+            "seconds": 114.1
+          }
+        }
+      }
+    ],
+    "elapsed_seconds": 564.4,
+    "summary": {
+      "logreg": {
+        "n_splits": 5,
+        "macro_f1_mean": 0.6938,
+        "macro_f1_std": 0.12066,
+        "macro_f1_min": 0.55292,
+        "macro_f1_max": 0.91841,
+        "balanced_accuracy_mean": 0.72805
+      },
+      "hist_gbdt": {
+        "n_splits": 5,
+        "macro_f1_mean": 0.60989,
+        "macro_f1_std": 0.15195,
+        "macro_f1_min": 0.40977,
+        "macro_f1_max": 0.85885,
+        "balanced_accuracy_mean": 0.64705
+      }
+    }
+  }
+}

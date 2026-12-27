@@ -1,0 +1,1049 @@
+{
+ "dataset": "metal-arc-welding",
+ "generated_by": "experiments/arcweld/src/deep.py",
+ "config": {
+  "protocol": "A_official_run_split",
+  "epochs": 12,
+  "batch_size": 256,
+  "lr": 0.001,
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "threshold": 0.5,
+  "folds": 5,
+  "quick": false,
+  "deterministic": true
+ },
+ "protocol_a": {
+  "train": {
+   "cycles": 74732,
+   "label_counts": {
+    "bad": 39608,
+    "good": 35124
+   },
+   "runs": 52
+  },
+  "val": {
+   "cycles": 10614,
+   "label_counts": {
+    "bad": 5553,
+    "good": 5061
+   },
+   "runs": 8
+  },
+  "test": {
+   "cycles": 11062,
+   "label_counts": {
+    "bad": 4581,
+    "good": 6481
+   },
+   "runs": 8
+  },
+  "leakage": {
+   "val_run_in_train_rate": 0.0,
+   "test_run_in_train_rate": 0.0
+  },
+  "models": {
+   "tcn": {
+    "params": 99650,
+    "seeds": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "fit_seconds": [
+     130.6,
+     118.5,
+     113.7,
+     108.8,
+     119.9
+    ],
+    "fit_seconds_mean": 118.3,
+    "peak_gpu_mb": 340,
+    "val": {
+     "accuracy": 0.73972,
+     "accuracy_std": 0.01053,
+     "balanced_accuracy": 0.73193,
+     "balanced_accuracy_std": 0.01105,
+     "macro_f1": 0.72852,
+     "macro_f1_std": 0.01237,
+     "pr_auc": 0.82841,
+     "pr_auc_std": 0.01729,
+     "support": {
+      "bad": 5553,
+      "good": 5061
+     },
+     "confusion_matrix": {
+      "tn": 24989,
+      "fp": 2776,
+      "fn": 11037,
+      "tp": 14268
+     },
+     "confusion_matrix_note": "summed over seeds"
+    },
+    "test": {
+     "accuracy": 0.73827,
+     "accuracy_std": 0.00464,
+     "balanced_accuracy": 0.7306,
+     "balanced_accuracy_std": 0.00912,
+     "macro_f1": 0.72946,
+     "macro_f1_std": 0.00656,
+     "pr_auc": 0.73828,
+     "pr_auc_std": 0.04055,
+     "support": {
+      "bad": 4581,
+      "good": 6481
+     },
+     "confusion_matrix": {
+      "tn": 15710,
+      "fp": 7195,
+      "fn": 7281,
+      "tp": 25124
+     },
+     "confusion_matrix_note": "summed over seeds"
+    },
+    "seed_f1": [
+     0.7371,
+     0.7342,
+     0.73,
+     0.728,
+     0.718
+    ]
+   },
+   "transformer": {
+    "params": 70978,
+    "seeds": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "fit_seconds": [
+     146.6,
+     65.8,
+     131.9,
+     139.8,
+     141.5
+    ],
+    "fit_seconds_mean": 125.1,
+    "peak_gpu_mb": 120,
+    "val": {
+     "accuracy": 0.71764,
+     "accuracy_std": 0.01149,
+     "balanced_accuracy": 0.70867,
+     "balanced_accuracy_std": 0.0118,
+     "macro_f1": 0.70224,
+     "macro_f1_std": 0.01318,
+     "pr_auc": 0.84132,
+     "pr_auc_std": 0.01981,
+     "support": {
+      "bad": 5553,
+      "good": 5061
+     },
+     "confusion_matrix": {
+      "tn": 25050,
+      "fp": 2715,
+      "fn": 12270,
+      "tp": 13035
+     },
+     "confusion_matrix_note": "summed over seeds"
+    },
+    "test": {
+     "accuracy": 0.73815,
+     "accuracy_std": 0.0117,
+     "balanced_accuracy": 0.7309,
+     "balanced_accuracy_std": 0.00884,
+     "macro_f1": 0.73007,
+     "macro_f1_std": 0.01013,
+     "pr_auc": 0.77689,
+     "pr_auc_std": 0.02053,
+     "support": {
+      "bad": 4581,
+      "good": 6481
+     },
+     "confusion_matrix": {
+      "tn": 15775,
+      "fp": 7130,
+      "fn": 7353,
+      "tp": 25052
+     },
+     "confusion_matrix_note": "summed over seeds"
+    },
+    "seed_f1": [
+     0.7383,
+     0.7437,
+     0.7177,
+     0.7309,
+     0.7198
+    ]
+   },
+   "resnet1d": {
+    "params": 79618,
+    "seeds": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "fit_seconds": [
+     120.7,
+     126.4,
+     142.9,
+     148.2,
+     171.0
+    ],
+    "fit_seconds_mean": 141.8,
+    "peak_gpu_mb": 77,
+    "val": {
+     "accuracy": 0.76582,
+     "accuracy_std": 0.02492,
+     "balanced_accuracy": 0.7592,
+     "balanced_accuracy_std": 0.02616,
+     "macro_f1": 0.75771,
+     "macro_f1_std": 0.02823,
+     "pr_auc": 0.86058,
+     "pr_auc_std": 0.01833,
+     "support": {
+      "bad": 5553,
+      "good": 5061
+     },
+     "confusion_matrix": {
+      "tn": 25044,
+      "fp": 2721,
+      "fn": 9707,
+      "tp": 15598
+     },
+     "confusion_matrix_note": "summed over seeds"
+    },
+    "test": {
+     "accuracy": 0.75135,
+     "accuracy_std": 0.0055,
+     "balanced_accuracy": 0.75067,
+     "balanced_accuracy_std": 0.00892,
+     "macro_f1": 0.74666,
+     "macro_f1_std": 0.00687,
+     "pr_auc": 0.77989,
+     "pr_auc_std": 0.0187,
+     "support": {
+      "bad": 4581,
+      "good": 6481
+     },
+     "confusion_matrix": {
+      "tn": 17104,
+      "fp": 5801,
+      "fn": 7952,
+      "tp": 24453
+     },
+     "confusion_matrix_note": "summed over seeds"
+    },
+    "seed_f1": [
+     0.7457,
+     0.7336,
+     0.751,
+     0.7519,
+     0.751
+    ]
+   }
+  },
+  "cnn_reference": {
+   "source": "results/baseline.json",
+   "params": 102114,
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "val": {
+    "accuracy": 0.7609,
+    "balanced_accuracy": 0.75406,
+    "macro_f1": 0.75077,
+    "pr_auc": 0.87103,
+    "accuracy_std": 0.02512,
+    "balanced_accuracy_std": 0.02804,
+    "macro_f1_std": 0.03072,
+    "support": {
+     "bad": 5553,
+     "good": 5061
+    },
+    "confusion_matrix": {
+     "tn": 25033,
+     "fp": 2732,
+     "fn": 9957,
+     "tp": 15348
+    },
+    "confusion_matrix_note": "summed over seeds"
+   },
+   "test": {
+    "accuracy": 0.73929,
+    "balanced_accuracy": 0.73544,
+    "macro_f1": 0.72889,
+    "pr_auc": 0.78027,
+    "accuracy_std": 0.0147,
+    "balanced_accuracy_std": 0.02761,
+    "macro_f1_std": 0.02436,
+    "support": {
+     "bad": 4581,
+     "good": 6481
+    },
+    "confusion_matrix": {
+     "tn": 16332,
+     "fp": 6573,
+     "fn": 7847,
+     "tp": 24558
+    },
+    "confusion_matrix_note": "summed over seeds"
+   }
+  }
+ },
+ "run_cv": {
+  "folds": [
+   {
+    "fold": 1,
+    "test_runs": [
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      11
+     ],
+     [
+      1,
+      16
+     ],
+     [
+      1,
+      21
+     ],
+     [
+      1,
+      24
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      2,
+      9
+     ],
+     [
+      2,
+      11
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      3,
+      10
+     ],
+     [
+      3,
+      14
+     ],
+     [
+      3,
+      24
+     ],
+     [
+      3,
+      26
+     ],
+     [
+      3,
+      30
+     ]
+    ],
+    "train_cycles": 75123,
+    "test_cycles": 21285,
+    "models": {
+     "cnn_1d": {
+      "params": 102114,
+      "fit_seconds": 57.1,
+      "n": 21285,
+      "accuracy": 0.66023,
+      "balanced_accuracy": 0.66381,
+      "macro_f1": 0.66016,
+      "support": {
+       "bad": 11319,
+       "good": 9966
+      },
+      "confusion_matrix": {
+       "tn": 6877,
+       "fp": 4442,
+       "fn": 2790,
+       "tp": 7176
+      },
+      "pr_auc": 0.73237
+     },
+     "tcn": {
+      "params": 99650,
+      "fit_seconds": 128.2,
+      "n": 21285,
+      "accuracy": 0.67578,
+      "balanced_accuracy": 0.67815,
+      "macro_f1": 0.67577,
+      "support": {
+       "bad": 11319,
+       "good": 9966
+      },
+      "confusion_matrix": {
+       "tn": 7254,
+       "fp": 4065,
+       "fn": 2836,
+       "tp": 7130
+      },
+      "pr_auc": 0.73714
+     },
+     "transformer": {
+      "params": 70978,
+      "fit_seconds": 178.5,
+      "n": 21285,
+      "accuracy": 0.66756,
+      "balanced_accuracy": 0.66966,
+      "macro_f1": 0.66753,
+      "support": {
+       "bad": 11319,
+       "good": 9966
+      },
+      "confusion_matrix": {
+       "tn": 7205,
+       "fp": 4114,
+       "fn": 2962,
+       "tp": 7004
+      },
+      "pr_auc": 0.69623
+     },
+     "resnet1d": {
+      "params": 79618,
+      "fit_seconds": 145.5,
+      "n": 21285,
+      "accuracy": 0.66,
+      "balanced_accuracy": 0.66297,
+      "macro_f1": 0.65999,
+      "support": {
+       "bad": 11319,
+       "good": 9966
+      },
+      "confusion_matrix": {
+       "tn": 6975,
+       "fp": 4344,
+       "fn": 2893,
+       "tp": 7073
+      },
+      "pr_auc": 0.67719
+     }
+    }
+   },
+   {
+    "fold": 2,
+    "test_runs": [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      1,
+      13
+     ],
+     [
+      1,
+      23
+     ],
+     [
+      1,
+      26
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      10
+     ],
+     [
+      2,
+      16
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      12
+     ],
+     [
+      3,
+      15
+     ],
+     [
+      3,
+      20
+     ],
+     [
+      3,
+      27
+     ],
+     [
+      3,
+      31
+     ]
+    ],
+    "train_cycles": 76584,
+    "test_cycles": 19824,
+    "models": {
+     "cnn_1d": {
+      "params": 102114,
+      "fit_seconds": 98.3,
+      "n": 19824,
+      "accuracy": 0.68745,
+      "balanced_accuracy": 0.68574,
+      "macro_f1": 0.67988,
+      "support": {
+       "bad": 10028,
+       "good": 9796
+      },
+      "confusion_matrix": {
+       "tn": 8338,
+       "fp": 1690,
+       "fn": 4506,
+       "tp": 5290
+      },
+      "pr_auc": 0.72429
+     },
+     "tcn": {
+      "params": 99650,
+      "fit_seconds": 165.7,
+      "n": 19824,
+      "accuracy": 0.78405,
+      "balanced_accuracy": 0.78423,
+      "macro_f1": 0.78404,
+      "support": {
+       "bad": 10028,
+       "good": 9796
+      },
+      "confusion_matrix": {
+       "tn": 7712,
+       "fp": 2316,
+       "fn": 1965,
+       "tp": 7831
+      },
+      "pr_auc": 0.75488
+     },
+     "transformer": {
+      "params": 70978,
+      "fit_seconds": 211.8,
+      "n": 19824,
+      "accuracy": 0.78758,
+      "balanced_accuracy": 0.78763,
+      "macro_f1": 0.78758,
+      "support": {
+       "bad": 10028,
+       "good": 9796
+      },
+      "confusion_matrix": {
+       "tn": 7857,
+       "fp": 2171,
+       "fn": 2040,
+       "tp": 7756
+      },
+      "pr_auc": 0.75495
+     },
+     "resnet1d": {
+      "params": 79618,
+      "fit_seconds": 178.8,
+      "n": 19824,
+      "accuracy": 0.74248,
+      "balanced_accuracy": 0.74261,
+      "macro_f1": 0.74248,
+      "support": {
+       "bad": 10028,
+       "good": 9796
+      },
+      "confusion_matrix": {
+       "tn": 7338,
+       "fp": 2690,
+       "fn": 2415,
+       "tp": 7381
+      },
+      "pr_auc": 0.73765
+     }
+    }
+   },
+   {
+    "fold": 3,
+    "test_runs": [
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      1,
+      14
+     ],
+     [
+      1,
+      27
+     ],
+     [
+      1,
+      30
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      20
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      16
+     ],
+     [
+      3,
+      18
+     ],
+     [
+      3,
+      28
+     ],
+     [
+      3,
+      29
+     ],
+     [
+      3,
+      32
+     ]
+    ],
+    "train_cycles": 77048,
+    "test_cycles": 19360,
+    "models": {
+     "cnn_1d": {
+      "params": 102114,
+      "fit_seconds": 107.2,
+      "n": 19360,
+      "accuracy": 0.63848,
+      "balanced_accuracy": 0.63861,
+      "macro_f1": 0.6259,
+      "support": {
+       "bad": 9687,
+       "good": 9673
+      },
+      "confusion_matrix": {
+       "tn": 4405,
+       "fp": 5282,
+       "fn": 1717,
+       "tp": 7956
+      },
+      "pr_auc": 0.68459
+     },
+     "tcn": {
+      "params": 99650,
+      "fit_seconds": 164.8,
+      "n": 19360,
+      "accuracy": 0.65594,
+      "balanced_accuracy": 0.65606,
+      "macro_f1": 0.64639,
+      "support": {
+       "bad": 9687,
+       "good": 9673
+      },
+      "confusion_matrix": {
+       "tn": 4759,
+       "fp": 4928,
+       "fn": 1733,
+       "tp": 7940
+      },
+      "pr_auc": 0.65875
+     },
+     "transformer": {
+      "params": 70978,
+      "fit_seconds": 184.6,
+      "n": 19360,
+      "accuracy": 0.64019,
+      "balanced_accuracy": 0.64029,
+      "macro_f1": 0.63217,
+      "support": {
+       "bad": 9687,
+       "good": 9673
+      },
+      "confusion_matrix": {
+       "tn": 4768,
+       "fp": 4919,
+       "fn": 2047,
+       "tp": 7626
+      },
+      "pr_auc": 0.63548
+     },
+     "resnet1d": {
+      "params": 79618,
+      "fit_seconds": 162.5,
+      "n": 19360,
+      "accuracy": 0.64561,
+      "balanced_accuracy": 0.64573,
+      "macro_f1": 0.63509,
+      "support": {
+       "bad": 9687,
+       "good": 9673
+      },
+      "confusion_matrix": {
+       "tn": 4606,
+       "fp": 5081,
+       "fn": 1780,
+       "tp": 7893
+      },
+      "pr_auc": 0.64546
+     }
+    }
+   },
+   {
+    "fold": 4,
+    "test_runs": [
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      15
+     ],
+     [
+      1,
+      28
+     ],
+     [
+      1,
+      31
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      21
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      11
+     ],
+     [
+      3,
+      17
+     ],
+     [
+      3,
+      19
+     ],
+     [
+      3,
+      25
+     ]
+    ],
+    "train_cycles": 77981,
+    "test_cycles": 18427,
+    "models": {
+     "cnn_1d": {
+      "params": 102114,
+      "fit_seconds": 96.0,
+      "n": 18427,
+      "accuracy": 0.75628,
+      "balanced_accuracy": 0.75477,
+      "macro_f1": 0.75472,
+      "support": {
+       "bad": 8986,
+       "good": 9441
+      },
+      "confusion_matrix": {
+       "tn": 6232,
+       "fp": 2754,
+       "fn": 1737,
+       "tp": 7704
+      },
+      "pr_auc": 0.88751
+     },
+     "tcn": {
+      "params": 99650,
+      "fit_seconds": 156.3,
+      "n": 18427,
+      "accuracy": 0.77707,
+      "balanced_accuracy": 0.77901,
+      "macro_f1": 0.77627,
+      "support": {
+       "bad": 8986,
+       "good": 9441
+      },
+      "confusion_matrix": {
+       "tn": 7709,
+       "fp": 1277,
+       "fn": 2831,
+       "tp": 6610
+      },
+      "pr_auc": 0.85433
+     },
+     "transformer": {
+      "params": 70978,
+      "fit_seconds": 184.8,
+      "n": 18427,
+      "accuracy": 0.75834,
+      "balanced_accuracy": 0.7594,
+      "macro_f1": 0.7582,
+      "support": {
+       "bad": 8986,
+       "good": 9441
+      },
+      "confusion_matrix": {
+       "tn": 7209,
+       "fp": 1777,
+       "fn": 2676,
+       "tp": 6765
+      },
+      "pr_auc": 0.82698
+     },
+     "resnet1d": {
+      "params": 79618,
+      "fit_seconds": 142.2,
+      "n": 18427,
+      "accuracy": 0.78342,
+      "balanced_accuracy": 0.7859,
+      "macro_f1": 0.78198,
+      "support": {
+       "bad": 8986,
+       "good": 9441
+      },
+      "confusion_matrix": {
+       "tn": 7965,
+       "fp": 1021,
+       "fn": 2970,
+       "tp": 6471
+      },
+      "pr_auc": 0.87639
+     }
+    }
+   },
+   {
+    "fold": 5,
+    "test_runs": [
+     [
+      1,
+      10
+     ],
+     [
+      1,
+      20
+     ],
+     [
+      1,
+      22
+     ],
+     [
+      1,
+      32
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      15
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      3,
+      9
+     ],
+     [
+      3,
+      13
+     ],
+     [
+      3,
+      21
+     ],
+     [
+      3,
+      23
+     ]
+    ],
+    "train_cycles": 78896,
+    "test_cycles": 17512,
+    "models": {
+     "cnn_1d": {
+      "params": 102114,
+      "fit_seconds": 87.6,
+      "n": 17512,
+      "accuracy": 0.5973,
+      "balanced_accuracy": 0.60021,
+      "macro_f1": 0.59666,
+      "support": {
+       "bad": 9722,
+       "good": 7790
+      },
+      "confusion_matrix": {
+       "tn": 5579,
+       "fp": 4143,
+       "fn": 2909,
+       "tp": 4881
+      },
+      "pr_auc": 0.62755
+     },
+     "tcn": {
+      "params": 99650,
+      "fit_seconds": 114.6,
+      "n": 17512,
+      "accuracy": 0.58611,
+      "balanced_accuracy": 0.5891,
+      "macro_f1": 0.58552,
+      "support": {
+       "bad": 9722,
+       "good": 7790
+      },
+      "confusion_matrix": {
+       "tn": 5464,
+       "fp": 4258,
+       "fn": 2990,
+       "tp": 4800
+      },
+      "pr_auc": 0.54866
+     },
+     "transformer": {
+      "params": 70978,
+      "fit_seconds": 27.0,
+      "n": 17512,
+      "accuracy": 0.53643,
+      "balanced_accuracy": 0.54091,
+      "macro_f1": 0.53626,
+      "support": {
+       "bad": 9722,
+       "good": 7790
+      },
+      "confusion_matrix": {
+       "tn": 4864,
+       "fp": 4858,
+       "fn": 3260,
+       "tp": 4530
+      },
+      "pr_auc": 0.63577
+     },
+     "resnet1d": {
+      "params": 79618,
+      "fit_seconds": 20.6,
+      "n": 17512,
+      "accuracy": 0.59513,
+      "balanced_accuracy": 0.59262,
+      "macro_f1": 0.59196,
+      "support": {
+       "bad": 9722,
+       "good": 7790
+      },
+      "confusion_matrix": {
+       "tn": 5983,
+       "fp": 3739,
+       "fn": 3351,
+       "tp": 4439
+      },
+      "pr_auc": 0.58947
+     }
+    }
+   }
+  ],
+  "summary": {
+   "cnn_1d": {
+    "folds": 5,
+    "macro_f1_mean": 0.66346,
+    "macro_f1_std": 0.05382,
+    "balanced_accuracy_mean": 0.66863,
+    "balanced_accuracy_std": 0.05161
+   },
+   "tcn": {
+    "folds": 5,
+    "macro_f1_mean": 0.6936,
+    "macro_f1_std": 0.07647,
+    "balanced_accuracy_mean": 0.69731,
+    "balanced_accuracy_std": 0.07484
+   },
+   "transformer": {
+    "folds": 5,
+    "macro_f1_mean": 0.67635,
+    "macro_f1_std": 0.09025,
+    "balanced_accuracy_mean": 0.67958,
+    "balanced_accuracy_std": 0.08822
+   },
+   "resnet1d": {
+    "folds": 5,
+    "macro_f1_mean": 0.6823,
+    "macro_f1_std": 0.06992,
+    "balanced_accuracy_mean": 0.68597,
+    "balanced_accuracy_std": 0.06936
+   }
+  }
+ },
+ "env": {
+  "python": "3.11.16",
+  "numpy": "2.4.6",
+  "torch": "2.11.0+cu128",
+  "cuda": true,
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "gpu_total_mb": 8123
+ },
+ "elapsed_seconds": 4578.7,
+ "seed_f1_note": "seed_f1 for the 2026-12-12 run was backfilled from .tmp/deep_full.log because deep.py only began storing it after that run started"
+}

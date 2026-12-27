@@ -1,0 +1,215 @@
+{
+  "dataset": "metal-arc-welding",
+  "meta": {
+    "title": "Metal Arc Welding (processed_asimow_dataset.csv)",
+    "source": "data/raw/metal-arc-welding/processed_asimow_dataset.csv",
+    "license": "CC-BY-4.0 (Zenodo 10017718)",
+    "official_splits": "run-level: 52 train / 8 valid / 8 test runs (from README)"
+  },
+  "n_cycles": 209185,
+  "n_labeled_cycles": 96408,
+  "n_runs": 68,
+  "n_experiments": 3,
+  "label_counts": {
+    "bad_0": 49742,
+    "good_1": 46666,
+    "unlabeled_-1": 112777
+  },
+  "protocols": {
+    "A_official_run_split": {
+      "protocol": "A_official_run_split",
+      "reference": "train",
+      "splits": {
+        "train": {
+          "cycles": 74732,
+          "labeled_cycles": 74732,
+          "runs": 52,
+          "experiments": [
+            1,
+            2,
+            3
+          ],
+          "label_counts": {
+            "bad_0": 39608,
+            "good_1": 35124,
+            "unlabeled_-1": 0
+          }
+        },
+        "valid": {
+          "cycles": 10614,
+          "labeled_cycles": 10614,
+          "runs": 8,
+          "experiments": [
+            1,
+            2,
+            3
+          ],
+          "label_counts": {
+            "bad_0": 5553,
+            "good_1": 5061,
+            "unlabeled_-1": 0
+          }
+        },
+        "test": {
+          "cycles": 11062,
+          "labeled_cycles": 11062,
+          "runs": 8,
+          "experiments": [
+            1,
+            2,
+            3
+          ],
+          "label_counts": {
+            "bad_0": 4581,
+            "good_1": 6481,
+            "unlabeled_-1": 0
+          }
+        }
+      },
+      "leak_to_train": {
+        "valid": {
+          "eval_items": 10614,
+          "items_in_ref_runs": 0,
+          "item_leak_rate": 0.0,
+          "eval_runs": 8,
+          "runs_in_ref": 0,
+          "run_leak_rate": 0.0
+        },
+        "test": {
+          "eval_items": 11062,
+          "items_in_ref_runs": 0,
+          "item_leak_rate": 0.0,
+          "eval_runs": 8,
+          "runs_in_ref": 0,
+          "run_leak_rate": 0.0
+        }
+      },
+      "run_overlap": {
+        "train&valid": 0,
+        "train&test": 0,
+        "valid&test": 0
+      },
+      "experiment_overlap": {
+        "experiments_by_split": {
+          "train": [
+            1,
+            2,
+            3
+          ],
+          "valid": [
+            1,
+            2,
+            3
+          ],
+          "test": [
+            1,
+            2,
+            3
+          ]
+        },
+        "shared_across_splits": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "B_random_cycle_split_seed0": {
+      "splits": {
+        "train": {
+          "cycles": 77126,
+          "labeled_cycles": 77126,
+          "runs": 68,
+          "experiments": [
+            1,
+            2,
+            3
+          ],
+          "label_counts": {
+            "bad_0": 39794,
+            "good_1": 37332,
+            "unlabeled_-1": 0
+          }
+        },
+        "valid": {
+          "cycles": 9641,
+          "labeled_cycles": 9641,
+          "runs": 68,
+          "experiments": [
+            1,
+            2,
+            3
+          ],
+          "label_counts": {
+            "bad_0": 4974,
+            "good_1": 4667,
+            "unlabeled_-1": 0
+          }
+        },
+        "test": {
+          "cycles": 9641,
+          "labeled_cycles": 9641,
+          "runs": 68,
+          "experiments": [
+            1,
+            2,
+            3
+          ],
+          "label_counts": {
+            "bad_0": 4974,
+            "good_1": 4667,
+            "unlabeled_-1": 0
+          }
+        }
+      },
+      "leak_to_train": {
+        "valid": {
+          "eval_items": 9641,
+          "items_in_ref_runs": 9641,
+          "item_leak_rate": 1.0,
+          "eval_runs": 68,
+          "runs_in_ref": 68,
+          "run_leak_rate": 1.0
+        },
+        "test": {
+          "eval_items": 9641,
+          "items_in_ref_runs": 9641,
+          "item_leak_rate": 1.0,
+          "eval_runs": 68,
+          "runs_in_ref": 68,
+          "run_leak_rate": 1.0
+        }
+      },
+      "run_overlap": {
+        "train&valid": 68,
+        "train&test": 68,
+        "valid&test": 68
+      }
+    },
+    "B_random_cycle_split_10seeds": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "test_item_leak_rate_mean": 1.0,
+      "test_item_leak_rate_range": [
+        1.0,
+        1.0
+      ],
+      "test_run_leak_rate_mean": 1.0,
+      "test_run_leak_rate_range": [
+        1.0,
+        1.0
+      ],
+      "valid_item_leak_rate_mean": 1.0
+    }
+  }
+}

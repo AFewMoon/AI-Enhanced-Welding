@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or the audit results, please cite this repository."
+type: software
+title: "Split-Leakage Audits and Counterfactual Benchmarks for Welding ML Datasets"
+version: 0.1.0
+date-released: "2026-12-27"
+license: GPL-3.0-only
+repository-code: "https://github.com/AFewMoon/AI-Enhanced-Welding"
+authors:
+  - family-names: Zeng
+    given-names: Zirui
+keywords:
+  - dataset audit
+  - data leakage
+  - benchmark evaluation
+  - welding
+  - non-destructive testing
+  - group-disjoint splits
+abstract: >-
+  Code and evidence package for a data-centric measurement study of split
+  leakage in public welding and NDT datasets: a dataset-agnostic audit toolkit
+  (leakbench), audits of four public datasets across three modalities,
+  counterfactual re-splitting benchmarks on detection, radiographic
+  classification and process-quality time series, a blind-annotation validation
+  of the audit instrument, and an exposure-inflation dose-response analysis.

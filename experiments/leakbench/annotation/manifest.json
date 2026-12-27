@@ -1,0 +1,2802 @@
+[
+  {
+    "pair_id": "p0001",
+    "dataset": "hf-od",
+    "dist": 4,
+    "a_id": "train/SampleV1_1_mp4-67_jpg.rf.1e810c9e6630872606b4c704a0fcd8f1.jpg",
+    "b_id": "train/SampleV1_1_mp4-67_jpg.rf.23f0c50bbecb9f426ba9278d71c90986.jpg"
+  },
+  {
+    "pair_id": "p0002",
+    "dataset": "hf-od",
+    "dist": 0,
+    "a_id": "valid/badly-welded-corner-rusty-old-metal-bad-weld-how-not-to-cook-132406262_jpeg_jpg.rf.f9547b57e86a53683e7c2b1f9bd68759.jpg",
+    "b_id": "valid/poor-Welding-Images_10_jpeg.rf.76882ad1939df69e3059e065f8e8c377.jpg"
+  },
+  {
+    "pair_id": "p0003",
+    "dataset": "hf-od",
+    "dist": 1,
+    "a_id": "train/SampleV2_1_mp4-69_jpg.rf.dda7d1a2f24500430737993b3ef8c3b0.jpg",
+    "b_id": "train/SampleV2_1_mp4-69_jpg.rf.e6d062115e9882a7b984b0f18ee7cb8a.jpg"
+  },
+  {
+    "pair_id": "p0004",
+    "dataset": "hf-od",
+    "dist": 3,
+    "a_id": "train/bad_weld_vid205_jpeg_jpg.rf.5f4f900ed3c6a70fe7dd169d73fecbea.jpg",
+    "b_id": "valid/bad_weld_vid204_jpeg_jpg.rf.45accbfbc23769c5d81d8c0dad9afc0b.jpg"
+  },
+  {
+    "pair_id": "p0005",
+    "dataset": "hf-od",
+    "dist": 2,
+    "a_id": "train/SampleV2_1_mp4-72_jpg.rf.246f679edd386212af7bec5cdab7e79b.jpg",
+    "b_id": "train/SampleV2_1_mp4-72_jpg.rf.64ebbf894d352e0b6e360f3c3beeab36.jpg"
+  },
+  {
+    "pair_id": "p0006",
+    "dataset": "hf-od",
+    "dist": 0,
+    "a_id": "train/weld-defect-work-was-carried-out-using-semi-automatic-arc-welding-mig-welding-weld-defect-work-was-carried-out-using-semi-242006161_jpeg_jpg.rf.9306bc444e09d66bca8200cc3bbf036d.jpg",
+    "b_id": "valid/weld-defect-work-was-carried-out-using-semi-automatic-arc-welding-mig-welding-weld-defect-work-was-carried-out-using-semi-242006161_jpeg.rf.abf277a0e2de19ced505d1f57f0e6011.jpg"
+  },
+  {
+    "pair_id": "p0007",
+    "dataset": "hf-od",
+    "dist": 0,
+    "a_id": "train/mig-good-welds_31_jpeg.rf.53271bcaddf396fa4b0f9c4fd8eaed8e.jpg",
+    "b_id": "valid/mig-good-welds_31_jpeg_jpg.rf.15788d80fb006bac20b18c5e25a8ab38.jpg"
+  },
+  {
+    "pair_id": "p0008",
+    "dataset": "hf-od",
+    "dist": 2,
+    "a_id": "train/SampleV1_1_mp4-55_jpg.rf.1f106d42227245f093f37f3a12a023c9.jpg",
+    "b_id": "train/SampleV1_1_mp4-55_jpg.rf.63e3a597cae63c4ee7cc7d0c745b432c.jpg"
+  },
+  {
+    "pair_id": "p0009",
+    "dataset": "hf-od",
+    "dist": 3,
+    "a_id": "train/bad_weld_vid205_jpeg_jpg.rf.5f4f900ed3c6a70fe7dd169d73fecbea.jpg",
+    "b_id": "train/bad_weld_vid207_jpeg.rf.3ab61a244d03bd99289358c54b446971.jpg"
+  },
+  {
+    "pair_id": "p0010",
+    "dataset": "hf-od",
+    "dist": 0,
+    "a_id": "train/SampleV2_2_mp4-87_jpg.rf.432e6522382e7749759a6785a1876beb.jpg",
+    "b_id": "train/SampleV2_2_mp4-87_jpg.rf.c7bcf02a086bbef65f3e4d08fcbef5fe.jpg"
+  },
+  {
+    "pair_id": "p0011",
+    "dataset": "hf-od",
+    "dist": 0,
+    "a_id": "train/Screenshot-2022-12-05-231906_jpeg.rf.1731d16c9a3a98fa1337f0fb708e3875.jpg",
+    "b_id": "train/Screenshot-2022-12-05-231906_jpeg_jpg.rf.d35c29d9bb14d7705c6277f1888a15dc.jpg"
+  },
+  {
+    "pair_id": "p0012",
+    "dataset": "hf-od",
+    "dist": 0,
+    "a_id": "train/mig-good-welds_26_jpeg.rf.4b128138f62244c66da9e239790340ee.jpg",
+    "b_id": "valid/mig-good-welds_26_jpeg_jpg.rf.d2df980ab9ff653d757151b3f09c7b60.jpg"
+  },
+  {
+    "pair_id": "p0013",
+    "dataset": "hf-od",
+    "dist": 0,
+    "a_id": "train/bad_weld_vid84_jpeg.rf.211336dd312bfb506308cfc24dfa9f2f.jpg",
+    "b_id": "test/bad_weld_vid84_jpeg_jpg.rf.f148c4898a835b73a3eb087d905ed8f3.jpg"
+  },
+  {
+    "pair_id": "p0014",
+    "dataset": "hf-od",
+    "dist": 2,
+    "a_id": "train/SampleV1_2_mp4-25_jpg.rf.46c07a369d7d13e3797faf07e9f6054c.jpg",
+    "b_id": "train/SampleV1_2_mp4-25_jpg.rf.eb31457923ee6adeba1c619aa9573390.jpg"
+  },
+  {
+    "pair_id": "p0015",
+    "dataset": "hf-od",
+    "dist": 0,
+    "a_id": "train/Screenshot-2022-12-05-231028_jpeg.rf.3639fbd75bd02774b67d12b1e93ef600.jpg",
+    "b_id": "train/Screenshot-2022-12-05-231028_jpeg.rf.ce2c8520fbf331c2093e5ee4572876ba.jpg"
+  },
+  {
+    "pair_id": "p0016",
+    "dataset": "hf-od",
+    "dist": 1,
+    "a_id": "train/SampleV2_2_mp4-50_jpg.rf.181f5e864c613e20cce4c763f5407c42.jpg",
+    "b_id": "train/SampleV2_2_mp4-50_jpg.rf.8804b1b5bfe746a8b4cf8743a6e3f5fd.jpg"
+  },
+  {
+    "pair_id": "p0017",
+    "dataset": "hf-od",
+    "dist": 0,
+    "a_id": "train/bad_weld_vid373_jpeg.rf.56f3ef5c43d852cf408563b4d86d3e57.jpg",
+    "b_id": "valid/bad_weld_vid373_jpeg_jpg.rf.36f2ede2ba2bd27f37b766a0c98c8d9b.jpg"
+  },
+  {
+    "pair_id": "p0018",
+    "dataset": "hf-od",
+    "dist": 2,
+    "a_id": "train/SampleV3_1_mp4-42_jpg.rf.6f8f122e81f83ac3f46f5afee332cea4.jpg",
+    "b_id": "train/SampleV3_1_mp4-42_jpg.rf.712c24d08581428f952bb0b38c3dbaf5.jpg"
+  },
+  {
+    "pair_id": "p0019",
+    "dataset": "hf-od",
+    "dist": 1,
+    "a_id": "train/SampleV1_2_mp4-20_jpg.rf.2a11da33621a8264c6331536a673ecd6.jpg",
+    "b_id": "train/SampleV1_2_mp4-20_jpg.rf.60de6e1e2377ac7222b02ce0a5744dc3.jpg"
+  },
+  {
+    "pair_id": "p0020",
+    "dataset": "hf-od",
+    "dist": 0,
+    "a_id": "train/SampleV2_1_mp4-81_jpg.rf.1732ea4aa9634f499edba305b456275f.jpg",
+    "b_id": "train/SampleV2_1_mp4-81_jpg.rf.4a13220bf39b585a0de8dee9ad7fa646.jpg"
+  },
+  {
+    "pair_id": "p0021",
+    "dataset": "hf-od",
+    "dist": 4,
+    "a_id": "train/SampleV2_2_mp4-87_jpg.rf.432e6522382e7749759a6785a1876beb.jpg",
+    "b_id": "valid/SampleV2_2_mp4-95_jpg.rf.86acaf1d7f3a8beaa664fbb3f99c6350.jpg"
+  },
+  {
+    "pair_id": "p0022",
+    "dataset": "hf-od",
+    "dist": 2,
+    "a_id": "train/SampleV2_1_mp4-14_jpg.rf.cbc6387698f9f53aa1df38ca3cb52d6d.jpg",
+    "b_id": "train/SampleV2_1_mp4-14_jpg.rf.dbfeb0fbb4f5ee5946654639b7458dff.jpg"
+  },
+  {
+    "pair_id": "p0023",
+    "dataset": "hf-od",
+    "dist": 0,
+    "a_id": "train/good-tig-welds_32_png.rf.12cc928d593d5adf57035f7e53801d0d.jpg",
+    "b_id": "train/good-tig-welds_32_png.rf.e51a89a9ad7679a8411f5d5d1fa16922.jpg"
+  },
+  {
+    "pair_id": "p0024",
+    "dataset": "hf-od",
+    "dist": 1,
+    "a_id": "train/bad_weld_vid281_jpeg.rf.71b71c662b346f2b2485d5258e6f836b.jpg",
+    "b_id": "train/bad_weld_vid281_jpeg_jpg.rf.5de4661335d18224ba0581eeaeec062e.jpg"
+  },
+  {
+    "pair_id": "p0025",
+    "dataset": "hf-od",
+    "dist": 0,
+    "a_id": "train/good-stick-welds_45_jpeg.rf.278d207df4a9ba8e595b864f0d0c3e1d.jpg",
+    "b_id": "train/good-stick-welds_45_jpeg_jpg.rf.c5c9ab13ee3b1e55f30d30d0be62c6a7.jpg"
+  },
+  {
+    "pair_id": "p0026",
+    "dataset": "hf-od",
+    "dist": 4,
+    "a_id": "train/bad_weld_vid376_jpeg.rf.6419781e4f736c853af9d19465b594f0.jpg",
+    "b_id": "train/bad_weld_vid377_jpeg.rf.75ba2a2a98aa7ad18e2cc92b8c75852a.jpg"
+  },
+  {
+    "pair_id": "p0027",
+    "dataset": "hf-od",
+    "dist": 1,
+    "a_id": "train/good_weld_vid1780_jpeg.rf.14f7a49342ef25ea5317bf23f78e4868.jpg",
+    "b_id": "train/good_weld_vid1780_jpeg.rf.7dc58a89a83aa588c9b78999575da030.jpg"
+  },
+  {
+    "pair_id": "p0028",
+    "dataset": "hf-od",
+    "dist": 0,
+    "a_id": "train/good-tig-welds_16_jpeg.rf.4815b62ec461327349e1bec65fc0abfc.jpg",
+    "b_id": "valid/good-tig-welds_16_jpeg_jpg.rf.1a0a82cde3f2954e721d665985ab484a.jpg"
+  },
+  {
+    "pair_id": "p0029",
+    "dataset": "hf-od",
+    "dist": 2,
+    "a_id": "train/SampleV2_1_mp4-100_jpg.rf.c4eb43868aed7721ffea0158a9bd7747.jpg",
+    "b_id": "train/SampleV2_1_mp4-100_jpg.rf.cb738ffa0f2f8503796aff8e88706da1.jpg"
+  },
+  {
+    "pair_id": "p0030",
+    "dataset": "hf-od",
+    "dist": 4,
+    "a_id": "train/SampleV1_2_mp4-38_jpg.rf.1871c033a38e90d60fe86d8bf7165bb2.jpg",
+    "b_id": "train/SampleV1_2_mp4-38_jpg.rf.d00a913da76f27edc448164171d4c730.jpg"
+  },
+  {
+    "pair_id": "p0031",
+    "dataset": "hf-od",
+    "dist": 0,
+    "a_id": "train/SampleV2_1_mp4-32_jpg.rf.886f8ca78b54e48a393d6a773c0e0e5f.jpg",
+    "b_id": "train/SampleV2_1_mp4-32_jpg.rf.d3562e09a5d82c9f5552b831a0988ffb.jpg"
+  },
+  {
+    "pair_id": "p0032",
+    "dataset": "hf-od",
+    "dist": 3,
+    "a_id": "train/e603149f-a64a58cc-download_jpeg_jpg.rf.3aeb215c311bbe137b67528ab802a5bd.jpg",
+    "b_id": "train/e603149f-a64a58cc-download_jpeg_jpg.rf.ed6a742e33542cd8dc6b53e46b2fa222.jpg"
+  },
+  {
+    "pair_id": "p0033",
+    "dataset": "hf-od",
+    "dist": 0,
+    "a_id": "train/bad_weld_vid280_jpeg_jpg.rf.5eafecafa1ea0e0517a9a9e601fc64e8.jpg",
+    "b_id": "test/bad_weld_vid280_jpeg.rf.84ae852be0cfdf652d6c54a8ea04b4f9.jpg"
+  },
+  {
+    "pair_id": "p0034",
+    "dataset": "hf-od",
+    "dist": 1,
+    "a_id": "train/SampleV2_2_mp4-13_jpg.rf.0bf23b37082218c044b7ef3036cf8903.jpg",
+    "b_id": "train/SampleV2_2_mp4-13_jpg.rf.bcd178ae946ce9618fe3814796ff530c.jpg"
+  },
+  {
+    "pair_id": "p0035",
+    "dataset": "hf-od",
+    "dist": 0,
+    "a_id": "train/SampleV2_2_mp4-35_jpg.rf.5aea8ea4576d7dd2fd6f9cc30cab9dd6.jpg",
+    "b_id": "train/SampleV2_2_mp4-35_jpg.rf.a9b93ec22b0ff30c2462fd1a4ec6e238.jpg"
+  },
+  {
+    "pair_id": "p0036",
+    "dataset": "hf-od",
+    "dist": 2,
+    "a_id": "train/poor-Welding-Images_43_jpeg_jpg.rf.3e13c598d84218c00f567e77245bd8e6.jpg",
+    "b_id": "valid/poor-Welding-Images_43_jpeg.rf.30d7319782a1a3adb6083bf57a22c151.jpg"
+  },
+  {
+    "pair_id": "p0037",
+    "dataset": "hf-od",
+    "dist": 0,
+    "a_id": "train/good-stick-welds_13_jpeg.rf.9df6a193d9d9374fe9b9f695d683bf14.jpg",
+    "b_id": "train/good-stick-welds_13_jpeg_jpg.rf.efb5720065a033ec7fd8834a970ab206.jpg"
+  },
+  {
+    "pair_id": "p0038",
+    "dataset": "hf-od",
+    "dist": 3,
+    "a_id": "train/SampleV2_1_mp4-74_jpg.rf.09e7811f873f8b01f72589b5da7e61cc.jpg",
+    "b_id": "train/SampleV2_1_mp4-74_jpg.rf.545b7d5356a156a52f68455a050da7d9.jpg"
+  },
+  {
+    "pair_id": "p0039",
+    "dataset": "hf-od",
+    "dist": 0,
+    "a_id": "train/Screenshot-2022-12-05-224230_jpeg.rf.d9a0ea92989dc6f5322458cf9377f37d.jpg",
+    "b_id": "valid/Screenshot-2022-12-05-224230_jpeg_jpg.rf.ba89bb982523710628a63e72753a082c.jpg"
+  },
+  {
+    "pair_id": "p0040",
+    "dataset": "hf-od",
+    "dist": 0,
+    "a_id": "train/mig-good-welds_12_jpeg.rf.848a04107744c342b2a55c5cf734f783.jpg",
+    "b_id": "train/mig-good-welds_12_jpeg_jpg.rf.78ea61c205d781dbb4bf27b99d26a134.jpg"
+  },
+  {
+    "pair_id": "p0041",
+    "dataset": "hf-od",
+    "dist": 5,
+    "a_id": "train/Good-Welding-images_10_jpeg_jpg.rf.01d5e76694c871526ebe4cfc9667ba5a.jpg",
+    "b_id": "train/good-stick-welds_9_jpeg.rf.eaf0687e4a7aba888b39eec7c91ed21d.jpg"
+  },
+  {
+    "pair_id": "p0042",
+    "dataset": "hf-od",
+    "dist": 6,
+    "a_id": "train/SampleV2_1_mp4-66_jpg.rf.6b14ad92bbe0481f230bc284fd071045.jpg",
+    "b_id": "train/SampleV2_2_mp4-87_jpg.rf.c7bcf02a086bbef65f3e4d08fcbef5fe.jpg"
+  },
+  {
+    "pair_id": "p0043",
+    "dataset": "hf-od",
+    "dist": 7,
+    "a_id": "train/good_weld_vid629_jpeg_jpg.rf.8cdcf21eff44b2be91532cfa2faa5325.jpg",
+    "b_id": "train/good_weld_vid631_jpeg.rf.3effa80cee010a8115d1b8896701cd97.jpg"
+  },
+  {
+    "pair_id": "p0044",
+    "dataset": "hf-od",
+    "dist": 8,
+    "a_id": "train/SampleV2_1_mp4-66_jpg.rf.0242a552dc655373ae4b4b6e2f2a7882.jpg",
+    "b_id": "train/SampleV2_2_mp4-69_jpg.rf.1b8b327d58511b246825ad6b23bb7653.jpg"
+  },
+  {
+    "pair_id": "p0045",
+    "dataset": "hf-od",
+    "dist": 5,
+    "a_id": "train/0e538f39-1d30436c-c23_jpg.rf.68d881523d9df5f75e91f0d319e2ad5c.jpg",
+    "b_id": "train/0e538f39-1d30436c-c23_jpg.rf.9af91763a613bf193d03c39400da2ec6.jpg"
+  },
+  {
+    "pair_id": "p0046",
+    "dataset": "hf-od",
+    "dist": 8,
+    "a_id": "valid/SampleV1_1_mp4-54_jpg.rf.1c796a2e06811dea4be419e80956f270.jpg",
+    "b_id": "valid/SampleV2_2_mp4-85_jpg.rf.c362dd8c973cea60f136c5996b0fd398.jpg"
+  },
+  {
+    "pair_id": "p0047",
+    "dataset": "hf-od",
+    "dist": 6,
+    "a_id": "train/SampleV2_2_mp4-68_jpg.rf.1463366b5848efd0c9449d2070692a4b.jpg",
+    "b_id": "train/SampleV2_2_mp4-77_jpg.rf.c5cca0328cf50a0b8dcf40282b9b3dcd.jpg"
+  },
+  {
+    "pair_id": "p0048",
+    "dataset": "hf-od",
+    "dist": 6,
+    "a_id": "valid/bad_weld_vid401_jpeg.rf.c8a5993aee6de81c1d3a0ddf5bf5997f.jpg",
+    "b_id": "valid/bad_weld_vid402_jpeg_jpg.rf.390693d9ec1ae40b4b54462dba48ac9f.jpg"
+  },
+  {
+    "pair_id": "p0049",
+    "dataset": "hf-od",
+    "dist": 5,
+    "a_id": "train/SampleV2_2_mp4-108_jpg.rf.37e8dcd76377b4916f9041a963025748.jpg",
+    "b_id": "train/SampleV2_2_mp4-109_jpg.rf.1611e317b442e113652e79a2bc09b91b.jpg"
+  },
+  {
+    "pair_id": "p0050",
+    "dataset": "hf-od",
+    "dist": 7,
+    "a_id": "train/SampleV2_1_mp4-72_jpg.rf.35c79605295b91737749048d6ef9dfc9.jpg",
+    "b_id": "valid/SampleV2_2_mp4-79_jpg.rf.46674fcdba85463e3a72275eb64e9a60.jpg"
+  },
+  {
+    "pair_id": "p0051",
+    "dataset": "hf-od",
+    "dist": 8,
+    "a_id": "train/SampleV2_1_mp4-20_jpg.rf.1ca6354d0827f07d2ffea9dcc01b74b2.jpg",
+    "b_id": "valid/SampleV2_1_mp4-9_jpg.rf.521adae90867d781ba8bab0b885692d7.jpg"
+  },
+  {
+    "pair_id": "p0052",
+    "dataset": "hf-od",
+    "dist": 7,
+    "a_id": "train/good_weld_vid1927_jpeg.rf.ea3defdbd409217e16413bf957ca30ab.jpg",
+    "b_id": "valid/good_weld_vid1929_jpeg.rf.6bb57f69405ec3f3682f9540b0ff183e.jpg"
+  },
+  {
+    "pair_id": "p0053",
+    "dataset": "hf-od",
+    "dist": 8,
+    "a_id": "train/SampleV2_1_mp4-50_jpg.rf.14d37b30e9fac762411490e5f1f2ed3d.jpg",
+    "b_id": "train/SampleV2_2_mp4-51_jpg.rf.258988e3d156d62532c64fc0766ce9ae.jpg"
+  },
+  {
+    "pair_id": "p0054",
+    "dataset": "hf-od",
+    "dist": 6,
+    "a_id": "train/istockphoto-1006281428-612x612_jpeg.rf.19b6b77f7f6f8f28dcc6bf0aace2a166.jpg",
+    "b_id": "train/mig-good-welds_16_jpeg.rf.bd3a07190cfbf02f72aa24ccb9a25706.jpg"
+  },
+  {
+    "pair_id": "p0055",
+    "dataset": "hf-od",
+    "dist": 7,
+    "a_id": "train/SampleV2_1_mp4-57_jpg.rf.111ffe3669adf92046f0ca68c0cf242d.jpg",
+    "b_id": "train/SampleV2_1_mp4-63_jpg.rf.b9c00b6988c9422d9dc6139880cfbfa5.jpg"
+  },
+  {
+    "pair_id": "p0056",
+    "dataset": "hf-od",
+    "dist": 7,
+    "a_id": "train/SampleV2_1_mp4-94_jpg.rf.8431103620777eebfd59ba0bb3554453.jpg",
+    "b_id": "valid/SampleV2_1_mp4-58_jpg.rf.e5d60d6bc9052a6da409610cd36d4bd2.jpg"
+  },
+  {
+    "pair_id": "p0057",
+    "dataset": "hf-od",
+    "dist": 5,
+    "a_id": "train/bad_weld_vid213_jpeg.rf.1b6ce948b0e828027c48482de750c46f.jpg",
+    "b_id": "test/bad_weld_vid205_jpeg.rf.4732128c8ac74427330c636ff0e63949.jpg"
+  },
+  {
+    "pair_id": "p0058",
+    "dataset": "hf-od",
+    "dist": 7,
+    "a_id": "train/SampleV2_2_mp4-2_jpg.rf.e950098b246d7b2102aaf2a7c95fff09.jpg",
+    "b_id": "train/SampleV2_2_mp4-6_jpg.rf.221a068aaf4b182c0a9da0791a8220d1.jpg"
+  },
+  {
+    "pair_id": "p0059",
+    "dataset": "hf-od",
+    "dist": 8,
+    "a_id": "train/SampleV3_2_mp4-29_jpg.rf.1116bea12045d717b81464158b16f95e.jpg",
+    "b_id": "valid/Screenshot-2022-12-05-223914_jpeg.rf.e035e2c927f94af7de47b7ab08dfcc31.jpg"
+  },
+  {
+    "pair_id": "p0060",
+    "dataset": "hf-od",
+    "dist": 5,
+    "a_id": "train/ac52ea0d-7ff970bf-c7_jpg.rf.32669ea9d81018355aceaeaf71a735b3.jpg",
+    "b_id": "train/ac52ea0d-7ff970bf-c7_jpg.rf.9e8b658a026f0bfeb6398889aac1d4ed.jpg"
+  },
+  {
+    "pair_id": "p0061",
+    "dataset": "hf-od",
+    "dist": 8,
+    "a_id": "train/SampleV2_1_mp4-75_jpg.rf.249c241d69596107fc0118f3109983a4.jpg",
+    "b_id": "train/SampleV2_2_mp4-82_jpg.rf.2385f8c90842ec83b65a9537b60a943c.jpg"
+  },
+  {
+    "pair_id": "p0062",
+    "dataset": "hf-od",
+    "dist": 6,
+    "a_id": "train/SampleV1_2_mp4-6_jpg.rf.559ec654aa148c90758427e64c8f36cf.jpg",
+    "b_id": "train/SampleV1_2_mp4-8_jpg.rf.97f95f30136f525d2dfbacee662ca2ad.jpg"
+  },
+  {
+    "pair_id": "p0063",
+    "dataset": "hf-od",
+    "dist": 8,
+    "a_id": "train/SampleV1_1_mp4-7_jpg.rf.979928b4999154f95a2f3d8fa6cb21f6.jpg",
+    "b_id": "test/SampleV3_1_mp4-8_jpg.rf.15adb36ac87bf5e5533ced60df5f5635.jpg"
+  },
+  {
+    "pair_id": "p0064",
+    "dataset": "hf-od",
+    "dist": 8,
+    "a_id": "train/SampleV2_1_mp4-73_jpg.rf.3aa07b260a2bbf61fd6d7f644739b54c.jpg",
+    "b_id": "valid/SampleV2_2_mp4-95_jpg.rf.86acaf1d7f3a8beaa664fbb3f99c6350.jpg"
+  },
+  {
+    "pair_id": "p0065",
+    "dataset": "hf-od",
+    "dist": 7,
+    "a_id": "train/SampleV2_1_mp4-11_jpg.rf.393a20f7e59bab179f6bb6ef2a5778e6.jpg",
+    "b_id": "train/SampleV2_1_mp4-6_jpg.rf.d5f2c38a5d89eb5cb6f5ef5617604094.jpg"
+  },
+  {
+    "pair_id": "p0066",
+    "dataset": "hf-od",
+    "dist": 8,
+    "a_id": "train/SampleV1_2_mp4-16_jpg.rf.768e95c33b140628b54a71252c61cb18.jpg",
+    "b_id": "train/good-stick-welds_28_jpeg.rf.a13437159b2d88ed11a938984de4335f.jpg"
+  },
+  {
+    "pair_id": "p0067",
+    "dataset": "hf-od",
+    "dist": 7,
+    "a_id": "train/SampleV2_1_mp4-96_jpg.rf.1613677f5ecd81e68731fcf7ef551940.jpg",
+    "b_id": "train/overlap-welding-images_9_jpeg.rf.8a240957cb825da195bd021c033b5270.jpg"
+  },
+  {
+    "pair_id": "p0068",
+    "dataset": "hf-od",
+    "dist": 6,
+    "a_id": "train/SampleV3_1_mp4-31_jpg.rf.4cd7c0c6d75dfc496eaeb5c6c9249b3f.jpg",
+    "b_id": "train/SampleV3_2_mp4-3_jpg.rf.72695c378deed4f62e099a9a06893410.jpg"
+  },
+  {
+    "pair_id": "p0069",
+    "dataset": "hf-od",
+    "dist": 8,
+    "a_id": "train/good_weld_vid706_jpeg.rf.8d19e7594a6af06492d71e3845357d4b.jpg",
+    "b_id": "train/good_weld_vid708_jpeg.rf.a0ca6fb64463032c08589d143fe13574.jpg"
+  },
+  {
+    "pair_id": "p0070",
+    "dataset": "hf-od",
+    "dist": 6,
+    "a_id": "train/SampleV2_1_mp4-72_jpg.rf.35c79605295b91737749048d6ef9dfc9.jpg",
+    "b_id": "train/SampleV2_2_mp4-97_jpg.rf.404c2c90e794d28952b8ce1995183cfe.jpg"
+  },
+  {
+    "pair_id": "p0071",
+    "dataset": "hf-od",
+    "dist": 6,
+    "a_id": "train/SampleV2_1_mp4-57_jpg.rf.5237fcedde9f9f61cf2984d97a466e7a.jpg",
+    "b_id": "train/SampleV2_1_mp4-63_jpg.rf.8d0de088b1c23553511d23b023cdfedc.jpg"
+  },
+  {
+    "pair_id": "p0072",
+    "dataset": "hf-od",
+    "dist": 5,
+    "a_id": "valid/SampleV2_2_mp4-92_jpg.rf.15cfce2d493dc6a68332c975e9a7963f.jpg",
+    "b_id": "test/SampleV2_1_mp4-60_jpg.rf.40f4a4094130e65b1a801b49fefc5d01.jpg"
+  },
+  {
+    "pair_id": "p0073",
+    "dataset": "hf-od",
+    "dist": 8,
+    "a_id": "train/SampleV2_2_mp4-88_jpg.rf.d0afe2e2759ad112a120a1b51d45df3d.jpg",
+    "b_id": "valid/SampleV2_2_mp4-95_jpg.rf.86acaf1d7f3a8beaa664fbb3f99c6350.jpg"
+  },
+  {
+    "pair_id": "p0074",
+    "dataset": "hf-od",
+    "dist": 8,
+    "a_id": "train/Screenshot-2022-12-05-231053_jpeg.rf.202f98463560450766954ca9d12c6853.jpg",
+    "b_id": "valid/bad_weld_vid168_jpeg.rf.9b5c3ade6349dbbdba4a7fb658acdae6.jpg"
+  },
+  {
+    "pair_id": "p0075",
+    "dataset": "hf-od",
+    "dist": 7,
+    "a_id": "train/SampleV3_1_mp4-30_jpg.rf.11846eb8cb1dbff2a897e9f4a4be0beb.jpg",
+    "b_id": "train/SampleV3_1_mp4-30_jpg.rf.55c99a9820ed376f114bbc4c4a84d1a8.jpg"
+  },
+  {
+    "pair_id": "p0076",
+    "dataset": "hf-od",
+    "dist": 5,
+    "a_id": "train/SampleV2_1_mp4-67_jpg.rf.416fdde6c5faa60f87166934cf52150a.jpg",
+    "b_id": "train/SampleV2_1_mp4-72_jpg.rf.35c79605295b91737749048d6ef9dfc9.jpg"
+  },
+  {
+    "pair_id": "p0077",
+    "dataset": "hf-od",
+    "dist": 7,
+    "a_id": "train/SampleV2_1_mp4-57_jpg.rf.111ffe3669adf92046f0ca68c0cf242d.jpg",
+    "b_id": "test/SampleV2_1_mp4-60_jpg.rf.40f4a4094130e65b1a801b49fefc5d01.jpg"
+  },
+  {
+    "pair_id": "p0078",
+    "dataset": "hf-od",
+    "dist": 8,
+    "a_id": "train/SampleV2_1_mp4-70_jpg.rf.1fb4893ac53296d11781ff46c77df155.jpg",
+    "b_id": "train/SampleV2_1_mp4-72_jpg.rf.246f679edd386212af7bec5cdab7e79b.jpg"
+  },
+  {
+    "pair_id": "p0079",
+    "dataset": "hf-od",
+    "dist": 5,
+    "a_id": "train/bad_weld_vid84_jpeg.rf.79d8cb5c81d86fc97322aebbd834ffeb.jpg",
+    "b_id": "train/bad_weld_vid85_jpeg.rf.8c39e677ca74f2b0736a88567b41932e.jpg"
+  },
+  {
+    "pair_id": "p0080",
+    "dataset": "hf-od",
+    "dist": 5,
+    "a_id": "train/SampleV2_2_mp4-91_jpg.rf.60bf83b6bfc59ed4c9eff31b247aa904.jpg",
+    "b_id": "valid/SampleV2_1_mp4-88_jpg.rf.fd634b2771f83a934a475220631b30a1.jpg"
+  },
+  {
+    "pair_id": "p0081",
+    "dataset": "hf-od",
+    "dist": 10,
+    "a_id": "train/Slag-inclusion-welding-images_17_jpeg.rf.193631152bd3d8a6a9ef9c4787027e1d.jpg",
+    "b_id": "valid/SampleV1_1_mp4-17_jpg.rf.a9d2faf4d350854fbc0d2fc2ec7a63f4.jpg"
+  },
+  {
+    "pair_id": "p0082",
+    "dataset": "hf-od",
+    "dist": 11,
+    "a_id": "train/SampleV2_2_mp4-25_jpg.rf.816c5e10889161753da074705fd4fef2.jpg",
+    "b_id": "train/SampleV2_2_mp4-26_jpg.rf.16573b945d53836453f33916a49f8848.jpg"
+  },
+  {
+    "pair_id": "p0083",
+    "dataset": "hf-od",
+    "dist": 12,
+    "a_id": "train/SampleV1_1_mp4-5_jpg.rf.9cdbe9f401082a7c58fe6e41bf3fd4bb.jpg",
+    "b_id": "valid/SampleV1_1_mp4-19_jpg.rf.094d362d62a7104ad597f1c8d56b7784.jpg"
+  },
+  {
+    "pair_id": "p0084",
+    "dataset": "hf-od",
+    "dist": 12,
+    "a_id": "train/SampleV1_2_mp4-16_jpg.rf.bea6993c29b311ea8ba6ae105eef398b.jpg",
+    "b_id": "valid/SampleV2_2_mp4-86_jpg.rf.19aea41c47d1e1780f1929e3fbdd2885.jpg"
+  },
+  {
+    "pair_id": "p0085",
+    "dataset": "hf-od",
+    "dist": 10,
+    "a_id": "train/SampleV2_2_mp4-19_jpg.rf.c394fa1faabf68afbfdf70a1a00531ba.jpg",
+    "b_id": "valid/SampleV2_2_mp4-16_jpg.rf.f4bbcada5f40bce4df39a976db8dc142.jpg"
+  },
+  {
+    "pair_id": "p0086",
+    "dataset": "hf-od",
+    "dist": 10,
+    "a_id": "train/SampleV2_2_mp4-4_jpg.rf.315999b5d2afbf7d6eed8c4b7b1e99c1.jpg",
+    "b_id": "valid/SampleV2_2_mp4-0_jpg.rf.275b3da454b64e55ad0487ac2e0f7e48.jpg"
+  },
+  {
+    "pair_id": "p0087",
+    "dataset": "hf-od",
+    "dist": 12,
+    "a_id": "train/SampleV2_1_mp4-31_jpg.rf.3a25d56474e07410c0f9b6ebda8b3efb.jpg",
+    "b_id": "train/SampleV2_1_mp4-32_jpg.rf.886f8ca78b54e48a393d6a773c0e0e5f.jpg"
+  },
+  {
+    "pair_id": "p0088",
+    "dataset": "hf-od",
+    "dist": 12,
+    "a_id": "valid/SampleV2_1_mp4-98_jpg.rf.5665e70a4b1e0bf9b2ac6290814a6a5a.jpg",
+    "b_id": "test/SampleV2_1_mp4-59_jpg.rf.b500f4a89177615c16be765f9f15b910.jpg"
+  },
+  {
+    "pair_id": "p0089",
+    "dataset": "hf-od",
+    "dist": 11,
+    "a_id": "train/poor-Welding-Images_20_jpeg.rf.b0852ee8a2f2a73b574c7c125587192d.jpg",
+    "b_id": "test/SampleV1_1_mp4-42_jpg.rf.6e68d9186e630ffb996233ad2a593f51.jpg"
+  },
+  {
+    "pair_id": "p0090",
+    "dataset": "hf-od",
+    "dist": 11,
+    "a_id": "train/SampleV2_1_mp4-75_jpg.rf.249c241d69596107fc0118f3109983a4.jpg",
+    "b_id": "test/SampleV2_2_mp4-76_jpg.rf.492360f34b458a190c41d157fff3dbba.jpg"
+  },
+  {
+    "pair_id": "p0091",
+    "dataset": "hf-od",
+    "dist": 10,
+    "a_id": "train/SampleV2_1_mp4-75_jpg.rf.249c241d69596107fc0118f3109983a4.jpg",
+    "b_id": "train/SampleV2_2_mp4-97_jpg.rf.82d00de98064c691c7f67ba54cb004f4.jpg"
+  },
+  {
+    "pair_id": "p0092",
+    "dataset": "hf-od",
+    "dist": 12,
+    "a_id": "train/SampleV3_1_mp4-22_jpg.rf.79ab59a4dda118f74f232c2277792488.jpg",
+    "b_id": "train/SampleV3_2_mp4-6_jpg.rf.03f22ce1b532618dac469b5a797e8e7a.jpg"
+  },
+  {
+    "pair_id": "p0093",
+    "dataset": "hf-od",
+    "dist": 11,
+    "a_id": "valid/poor-Welding-Images_20_jpeg_jpg.rf.9de9f53203c40abe734f99f1daf735d3.jpg",
+    "b_id": "test/SampleV1_1_mp4-42_jpg.rf.6e68d9186e630ffb996233ad2a593f51.jpg"
+  },
+  {
+    "pair_id": "p0094",
+    "dataset": "hf-od",
+    "dist": 11,
+    "a_id": "train/SampleV3_1_mp4-42_jpg.rf.712c24d08581428f952bb0b38c3dbaf5.jpg",
+    "b_id": "train/SampleV3_1_mp4-47_jpg.rf.4718fae7683436bc42648381581f4534.jpg"
+  },
+  {
+    "pair_id": "p0095",
+    "dataset": "hf-od",
+    "dist": 11,
+    "a_id": "train/SampleV2_2_mp4-87_jpg.rf.c7bcf02a086bbef65f3e4d08fcbef5fe.jpg",
+    "b_id": "train/carbon-steel-good-welds_13_jpeg.rf.7c790e5fbbdd25c534425a85b677dc04.jpg"
+  },
+  {
+    "pair_id": "p0096",
+    "dataset": "hf-od",
+    "dist": 10,
+    "a_id": "train/SampleV2_1_mp4-72_jpg.rf.35c79605295b91737749048d6ef9dfc9.jpg",
+    "b_id": "train/SampleV2_2_mp4-91_jpg.rf.60bf83b6bfc59ed4c9eff31b247aa904.jpg"
+  },
+  {
+    "pair_id": "p0097",
+    "dataset": "hf-od",
+    "dist": 9,
+    "a_id": "train/Screenshot-2022-12-05-231028_jpeg.rf.85e08bcc3f4f06a026c273d74c29d210.jpg",
+    "b_id": "train/good-stick-welds_25_jpeg.rf.27648fe9f163430fd7d35fe3575e2848.jpg"
+  },
+  {
+    "pair_id": "p0098",
+    "dataset": "hf-od",
+    "dist": 10,
+    "a_id": "train/SampleV1_2_mp4-4_jpg.rf.b268f8a8192ef3fd2ec9c88edd223272.jpg",
+    "b_id": "train/cd175ee2-e199412f-weld-cracking-aluminum_jpg.rf.9d07f3c0421c86e52614396da6db5a9f.jpg"
+  },
+  {
+    "pair_id": "p0099",
+    "dataset": "hf-od",
+    "dist": 10,
+    "a_id": "train/SampleV2_1_mp4-62_jpg.rf.8027a5bfa182f504f1dc711129f992f1.jpg",
+    "b_id": "valid/SampleV2_1_mp4-98_jpg.rf.5665e70a4b1e0bf9b2ac6290814a6a5a.jpg"
+  },
+  {
+    "pair_id": "p0100",
+    "dataset": "hf-od",
+    "dist": 11,
+    "a_id": "train/SampleV2_1_mp4-74_jpg.rf.09e7811f873f8b01f72589b5da7e61cc.jpg",
+    "b_id": "train/SampleV3_1_mp4-49_jpg.rf.767fc2e943429514ad9c760acda0b5ca.jpg"
+  },
+  {
+    "pair_id": "p0101",
+    "dataset": "hf-od",
+    "dist": 11,
+    "a_id": "train/Good-Welding-images_5_jpeg_jpg.rf.4cfbe51699625736aa8a011bc1aba9f6.jpg",
+    "b_id": "train/SampleV2_1_mp4-61_jpg.rf.f2e8b6ddea1eda2511432350d52d45d2.jpg"
+  },
+  {
+    "pair_id": "p0102",
+    "dataset": "hf-od",
+    "dist": 11,
+    "a_id": "train/carbon-steel-good-welds_13_jpeg.rf.7c790e5fbbdd25c534425a85b677dc04.jpg",
+    "b_id": "valid/SampleV2_2_mp4-95_jpg.rf.86acaf1d7f3a8beaa664fbb3f99c6350.jpg"
+  },
+  {
+    "pair_id": "p0103",
+    "dataset": "hf-od",
+    "dist": 12,
+    "a_id": "train/SampleV2_1_mp4-50_jpg.rf.48e648c745fb0e871f07dd31422519da.jpg",
+    "b_id": "train/SampleV2_2_mp4-35_jpg.rf.5aea8ea4576d7dd2fd6f9cc30cab9dd6.jpg"
+  },
+  {
+    "pair_id": "p0104",
+    "dataset": "hf-od",
+    "dist": 11,
+    "a_id": "train/SampleV2_2_mp4-102_jpg.rf.43de141aa12490bad697d426c77cc08c.jpg",
+    "b_id": "train/SampleV2_2_mp4-69_jpg.rf.1b8b327d58511b246825ad6b23bb7653.jpg"
+  },
+  {
+    "pair_id": "p0105",
+    "dataset": "hf-od",
+    "dist": 11,
+    "a_id": "train/SampleV2_1_mp4-76_jpg.rf.5c327d782460e9eab6f559ac2509e13a.jpg",
+    "b_id": "train/SampleV2_1_mp4-96_jpg.rf.1613677f5ecd81e68731fcf7ef551940.jpg"
+  },
+  {
+    "pair_id": "p0106",
+    "dataset": "hf-od",
+    "dist": 11,
+    "a_id": "train/SampleV3_1_mp4-44_jpg.rf.3426e630a0eed8afee7508e781f57b85.jpg",
+    "b_id": "train/SampleV3_2_mp4-30_jpg.rf.59b96c0c4cd51f7f78e606043d546dcb.jpg"
+  },
+  {
+    "pair_id": "p0107",
+    "dataset": "hf-od",
+    "dist": 10,
+    "a_id": "train/SampleV2_2_mp4-96_jpg.rf.8902c90efd61adcedc3b1fd9b5a02771.jpg",
+    "b_id": "valid/SampleV2_2_mp4-85_jpg.rf.c362dd8c973cea60f136c5996b0fd398.jpg"
+  },
+  {
+    "pair_id": "p0108",
+    "dataset": "hf-od",
+    "dist": 10,
+    "a_id": "train/IMG20220609081234_jpg.rf.45e8fccb1daf7b771f9e0f95d7955b9a.jpg",
+    "b_id": "valid/SampleV1_1_mp4-51_jpg.rf.3d073c6b2f2d417e5492f68793ce0033.jpg"
+  },
+  {
+    "pair_id": "p0109",
+    "dataset": "hf-od",
+    "dist": 11,
+    "a_id": "train/SampleV2_1_mp4-66_jpg.rf.57c9cd7d08fd6b2bca81db12c82f4994.jpg",
+    "b_id": "train/SampleV2_2_mp4-102_jpg.rf.357786f6ea71ab7767b267f5062e268d.jpg"
+  },
+  {
+    "pair_id": "p0110",
+    "dataset": "hf-od",
+    "dist": 12,
+    "a_id": "train/SampleV3_1_mp4-33_jpg.rf.7f3f70aec6e4b7a42f44f5c7343d8af5.jpg",
+    "b_id": "train/bad_weld_vid644_jpeg.rf.cd8c2fad5612c01d65b8c45cca3c080a.jpg"
+  },
+  {
+    "pair_id": "p0111",
+    "dataset": "hf-od",
+    "dist": 9,
+    "a_id": "train/imageruus_jpeg.rf.d8f7c53a267e43e606a442861575457d.jpg",
+    "b_id": "train/overlap-welding-images_9_jpeg.rf.3faf086c7e00a9944fc7930a4ed29095.jpg"
+  },
+  {
+    "pair_id": "p0112",
+    "dataset": "hf-od",
+    "dist": 11,
+    "a_id": "train/SampleV3_1_mp4-41_jpg.rf.87914419aaf696df94008322d62d2372.jpg",
+    "b_id": "train/good_weld_vid530_jpeg_jpg.rf.1458dfe9dc176bf63dd676b9f1ff0e54.jpg"
+  },
+  {
+    "pair_id": "p0113",
+    "dataset": "hf-od",
+    "dist": 10,
+    "a_id": "train/SampleV2_1_mp4-66_jpg.rf.0242a552dc655373ae4b4b6e2f2a7882.jpg",
+    "b_id": "train/SampleV2_1_mp4-73_jpg.rf.3aa07b260a2bbf61fd6d7f644739b54c.jpg"
+  },
+  {
+    "pair_id": "p0114",
+    "dataset": "hf-od",
+    "dist": 10,
+    "a_id": "train/Good-Welding-images_9_jpeg.rf.31f450c9d71be3efb8657ead743373dc.jpg",
+    "b_id": "valid/SampleV1_1_mp4-54_jpg.rf.1c796a2e06811dea4be419e80956f270.jpg"
+  },
+  {
+    "pair_id": "p0115",
+    "dataset": "hf-od",
+    "dist": 12,
+    "a_id": "train/SampleV2_2_mp4-19_jpg.rf.269d8449162c64de8fa4f600b76511fa.jpg",
+    "b_id": "train/istockphoto-1006281520-612x612_jpeg.rf.dbfddd8ae2348b65619ad03666dc3675.jpg"
+  },
+  {
+    "pair_id": "p0116",
+    "dataset": "hf-od",
+    "dist": 11,
+    "a_id": "train/SampleV2_1_mp4-14_jpg.rf.6de6f3e5a0ebf7a3201a95ce2bd0aa1e.jpg",
+    "b_id": "train/SampleV2_1_mp4-18_jpg.rf.4e4be73889e85df6ad6b0b26067d4d16.jpg"
+  },
+  {
+    "pair_id": "p0117",
+    "dataset": "hf-od",
+    "dist": 11,
+    "a_id": "train/SampleV2_2_mp4-38_jpg.rf.1f256acba76f4912e47fe1826ee26005.jpg",
+    "b_id": "train/SampleV2_2_mp4-40_jpg.rf.7670553c244a02b7d51c56f0977889c2.jpg"
+  },
+  {
+    "pair_id": "p0118",
+    "dataset": "hf-od",
+    "dist": 9,
+    "a_id": "train/SampleV1_2_mp4-11_jpg.rf.5f134b96af88c763698599b25ca83bf4.jpg",
+    "b_id": "train/SampleV1_2_mp4-3_jpg.rf.44026c70834c8e6b603002aa4021f8cd.jpg"
+  },
+  {
+    "pair_id": "p0119",
+    "dataset": "hf-od",
+    "dist": 9,
+    "a_id": "train/SampleV3_1_mp4-18_jpg.rf.9122c21b2ddf006e824094dbf75fea9f.jpg",
+    "b_id": "train/SampleV3_2_mp4-4_jpg.rf.542dc9fa3575054ff55e4b35bad46e6d.jpg"
+  },
+  {
+    "pair_id": "p0120",
+    "dataset": "hf-od",
+    "dist": 10,
+    "a_id": "train/SampleV3_1_mp4-38_jpg.rf.246791eb613ccd15977ebf22fd0afd05.jpg",
+    "b_id": "train/bad_weld_vid372_jpeg.rf.5a331978b827be2397c38b5804dbfa31.jpg"
+  },
+  {
+    "pair_id": "p0121",
+    "dataset": "hf-od",
+    "dist": 15,
+    "a_id": "train/SampleV1_2_mp4-19_jpg.rf.94de25186571d26e850d2f647d399e01.jpg",
+    "b_id": "train/Slag-inclusion-welding-images_17_jpeg.rf.71092909660b0cce75be416aad743752.jpg"
+  },
+  {
+    "pair_id": "p0122",
+    "dataset": "hf-od",
+    "dist": 15,
+    "a_id": "train/SampleV2_2_mp4-22_jpg.rf.a6cda73f903c523996be65fd21a78dc8.jpg",
+    "b_id": "train/SampleV3_1_mp4-10_jpg.rf.34c307e77e37bcf1e0103762edfbf528.jpg"
+  },
+  {
+    "pair_id": "p0123",
+    "dataset": "hf-od",
+    "dist": 13,
+    "a_id": "train/SampleV2_2_mp4-11_jpg.rf.3a6377c2d72912b0e46050bec0157d20.jpg",
+    "b_id": "test/SampleV2_1_mp4-97_jpg.rf.1cbd06413c3d08495ffce915e0d8bd94.jpg"
+  },
+  {
+    "pair_id": "p0124",
+    "dataset": "hf-od",
+    "dist": 16,
+    "a_id": "train/good_weld_vid1524_jpeg.rf.e9eb127d50cf221e3d6ed1a8330ee62f.jpg",
+    "b_id": "train/good_weld_vid2265_jpeg.rf.625190444b9db5ea88fb0f0fcf1eed5b.jpg"
+  },
+  {
+    "pair_id": "p0125",
+    "dataset": "hf-od",
+    "dist": 16,
+    "a_id": "train/SampleV2_1_mp4-81_jpg.rf.f8527af5f14c67b55f9559fce8d7a45e.jpg",
+    "b_id": "train/bad_weld_vid376_jpeg.rf.4e40eee179448584c175f4f768453022.jpg"
+  },
+  {
+    "pair_id": "p0126",
+    "dataset": "hf-od",
+    "dist": 16,
+    "a_id": "valid/SampleV2_1_mp4-55_jpg.rf.9e9f1f7134211f2dfeca93c5a5c57d99.jpg",
+    "b_id": "test/good-stick-welds_38_jpeg_jpg.rf.a798a6f14879da205dac297a653d167f.jpg"
+  },
+  {
+    "pair_id": "p0127",
+    "dataset": "hf-od",
+    "dist": 16,
+    "a_id": "train/Slag-inclusion-welding-images_7_jpeg.rf.d5c74c2cf4f89d7a6ea6e94766ebc5df.jpg",
+    "b_id": "train/cd175ee2-e199412f-weld-cracking-aluminum_jpg.rf.9d07f3c0421c86e52614396da6db5a9f.jpg"
+  },
+  {
+    "pair_id": "p0128",
+    "dataset": "hf-od",
+    "dist": 14,
+    "a_id": "train/SampleV1_2_mp4-13_jpg.rf.8f23265a8cc93df16d7b34cf4dadc265.jpg",
+    "b_id": "test/SampleV3_1_mp4-8_jpg.rf.15adb36ac87bf5e5533ced60df5f5635.jpg"
+  },
+  {
+    "pair_id": "p0129",
+    "dataset": "hf-od",
+    "dist": 16,
+    "a_id": "train/SampleV1_2_mp4-30_jpg.rf.1034f83ae89a1a841906922308a1ba8f.jpg",
+    "b_id": "valid/SampleV2_2_mp4-92_jpg.rf.15cfce2d493dc6a68332c975e9a7963f.jpg"
+  },
+  {
+    "pair_id": "p0130",
+    "dataset": "hf-od",
+    "dist": 15,
+    "a_id": "train/SampleV2_2_mp4-63_jpg.rf.52a0b8a087e189293aa4b3e3e19900b8.jpg",
+    "b_id": "train/good_weld_vid529_jpeg.rf.b87645ddf220c744080b86ba7b302342.jpg"
+  },
+  {
+    "pair_id": "p0131",
+    "dataset": "hf-od",
+    "dist": 14,
+    "a_id": "train/Screenshot-2022-12-05-231028_jpeg_jpg.rf.610e20dcc404d2a554185a90cd78542c.jpg",
+    "b_id": "train/mig-good-welds_25_jpeg.rf.12c01fc7c150b4fd6e31692b922727fd.jpg"
+  },
+  {
+    "pair_id": "p0132",
+    "dataset": "hf-od",
+    "dist": 13,
+    "a_id": "train/SampleV2_1_mp4-100_jpg.rf.c4eb43868aed7721ffea0158a9bd7747.jpg",
+    "b_id": "train/SampleV2_1_mp4-86_jpg.rf.f315bf0b6eff4b84e6f57800daf91047.jpg"
+  },
+  {
+    "pair_id": "p0133",
+    "dataset": "hf-od",
+    "dist": 14,
+    "a_id": "train/SampleV1_2_mp4-4_jpg.rf.3307b25b8e668cb6387eba6d62f869b4.jpg",
+    "b_id": "train/crack-welding-images_9_jpeg.rf.c9e99865691494b1739f2bfbefc4df1f.jpg"
+  },
+  {
+    "pair_id": "p0134",
+    "dataset": "hf-od",
+    "dist": 14,
+    "a_id": "train/SampleV2_1_mp4-33_jpg.rf.5c1822e27163c82d3285587a0308a9f9.jpg",
+    "b_id": "valid/SampleV2_2_mp4-72_jpg.rf.bf98b4a834e88a1cf6ca44d2c1bd8433.jpg"
+  },
+  {
+    "pair_id": "p0135",
+    "dataset": "hf-od",
+    "dist": 13,
+    "a_id": "train/SampleV3_2_mp4-29_jpg.rf.1116bea12045d717b81464158b16f95e.jpg",
+    "b_id": "train/Screenshot-2022-12-05-230348_jpeg.rf.b3d1ca0aaaa9e7dee899495a84923508.jpg"
+  },
+  {
+    "pair_id": "p0136",
+    "dataset": "hf-od",
+    "dist": 15,
+    "a_id": "train/SampleV2_1_mp4-73_jpg.rf.f9fd07fe07a315c4ea47e2efbcbf2062.jpg",
+    "b_id": "train/SampleV2_2_mp4-63_jpg.rf.edb52f333ea2cf6dc01b0f65ec49b510.jpg"
+  },
+  {
+    "pair_id": "p0137",
+    "dataset": "hf-od",
+    "dist": 15,
+    "a_id": "train/mig-good-welds_10_jpeg.rf.ef3932b12b429056a92090ff3304f1eb.jpg",
+    "b_id": "test/good-tig-welds_3_jpeg.rf.c6afd4c75c9f0f8866e1d58bb2a2ae0d.jpg"
+  },
+  {
+    "pair_id": "p0138",
+    "dataset": "hf-od",
+    "dist": 13,
+    "a_id": "train/bad_weld_vid376_jpeg.rf.4e40eee179448584c175f4f768453022.jpg",
+    "b_id": "train/mig-good-welds_43_jpeg_jpg.rf.1ec5b9e437f1b7cb88bbf5cb7951fd3d.jpg"
+  },
+  {
+    "pair_id": "p0139",
+    "dataset": "hf-od",
+    "dist": 16,
+    "a_id": "train/istockphoto-1265093129-612x612_jpeg.rf.190a576a2fae44f0700112379e127b27.jpg",
+    "b_id": "train/weld-defect-work-was-carried-out-using-semi-automatic-arc-welding-mig-welding-weld-defect-work-was-carried-out-using-semi-242005547_jpeg.rf.db4f03c31a932fca6b992692945d293e.jpg"
+  },
+  {
+    "pair_id": "p0140",
+    "dataset": "hf-od",
+    "dist": 14,
+    "a_id": "train/SampleV2_2_mp4-80_jpg.rf.c14ac77fb3569fed234fbd862e87dc42.jpg",
+    "b_id": "valid/SampleV2_2_mp4-85_jpg.rf.c362dd8c973cea60f136c5996b0fd398.jpg"
+  },
+  {
+    "pair_id": "p0141",
+    "dataset": "hf-od",
+    "dist": 15,
+    "a_id": "train/SampleV2_2_mp4-23_jpg.rf.39bb6cd62a656ea6619ab2208815cd5f.jpg",
+    "b_id": "train/bad_weld_vid212_jpeg.rf.a7448d50817756b2100325638a10f280.jpg"
+  },
+  {
+    "pair_id": "p0142",
+    "dataset": "hf-od",
+    "dist": 16,
+    "a_id": "train/bad_weld_vid376_jpeg.rf.4e40eee179448584c175f4f768453022.jpg",
+    "b_id": "test/02fd0af7-51ab46bb-c13_jpg.rf.7de08cd3b264d9098d09f5fe6d21c959.jpg"
+  },
+  {
+    "pair_id": "p0143",
+    "dataset": "hf-od",
+    "dist": 16,
+    "a_id": "train/SampleV1_1_mp4-13_jpg.rf.fc04f0ced8940b882d8697cc211f70f3.jpg",
+    "b_id": "train/crack-welding-images_9_jpeg.rf.c9e99865691494b1739f2bfbefc4df1f.jpg"
+  },
+  {
+    "pair_id": "p0144",
+    "dataset": "hf-od",
+    "dist": 13,
+    "a_id": "train/SampleV1_2_mp4-16_jpg.rf.bea6993c29b311ea8ba6ae105eef398b.jpg",
+    "b_id": "train/SampleV3_1_mp4-38_jpg.rf.246791eb613ccd15977ebf22fd0afd05.jpg"
+  },
+  {
+    "pair_id": "p0145",
+    "dataset": "hf-od",
+    "dist": 15,
+    "a_id": "train/good_weld_vid630_jpeg_jpg.rf.ed099621e61cd4c1f19dbe37106c39c3.jpg",
+    "b_id": "valid/Slag-inclusion-welding-images_14_jpeg_jpg.rf.b20e22c3dfe4485186c2c8b4609e1fe4.jpg"
+  },
+  {
+    "pair_id": "p0146",
+    "dataset": "hf-od",
+    "dist": 14,
+    "a_id": "train/SampleV3_2_mp4-4_jpg.rf.f370e4b586881368eb90e5a653f9d650.jpg",
+    "b_id": "test/SampleV3_1_mp4-8_jpg.rf.15adb36ac87bf5e5533ced60df5f5635.jpg"
+  },
+  {
+    "pair_id": "p0147",
+    "dataset": "hf-od",
+    "dist": 15,
+    "a_id": "train/good_weld_vid1783_jpeg.rf.b6e3f06a3078f7b3778d71faaf8e1dff.jpg",
+    "b_id": "valid/good_weld_vid1770_jpeg.rf.5ede94d7661002ef99197a6a3eddebb0.jpg"
+  },
+  {
+    "pair_id": "p0148",
+    "dataset": "hf-od",
+    "dist": 16,
+    "a_id": "train/SampleV1_1_mp4-59_jpg.rf.1a9d93dd78d2e30ff22cd8a8f2430eca.jpg",
+    "b_id": "train/Screenshot-2022-12-05-230348_jpeg_jpg.rf.174ad1c90ed61ecc437ce17f484a5164.jpg"
+  },
+  {
+    "pair_id": "p0149",
+    "dataset": "hf-od",
+    "dist": 16,
+    "a_id": "train/SampleV1_1_mp4-62_jpg.rf.166bcbdbca849914fcf62b579dd0aa88.jpg",
+    "b_id": "train/good_weld_vid101_jpeg.rf.5b6efaff53cbaf66d0e700ff2af2c296.jpg"
+  },
+  {
+    "pair_id": "p0150",
+    "dataset": "hf-od",
+    "dist": 16,
+    "a_id": "train/19cacbd9-61c6b81f-c5_jpg.rf.7f77e2a05f35cef5c8f1d9fcceffb371.jpg",
+    "b_id": "train/SampleV1_2_mp4-4_jpg.rf.3307b25b8e668cb6387eba6d62f869b4.jpg"
+  },
+  {
+    "pair_id": "p0151",
+    "dataset": "hf-od",
+    "dist": 15,
+    "a_id": "train/SampleV1_1_mp4-62_jpg.rf.166bcbdbca849914fcf62b579dd0aa88.jpg",
+    "b_id": "train/SampleV2_2_mp4-19_jpg.rf.269d8449162c64de8fa4f600b76511fa.jpg"
+  },
+  {
+    "pair_id": "p0152",
+    "dataset": "hf-od",
+    "dist": 16,
+    "a_id": "train/SampleV1_1_mp4-20_jpg.rf.53cfb3f4d88cffcda4b4b2cc71517448.jpg",
+    "b_id": "train/SampleV1_1_mp4-9_jpg.rf.24a551d3b13ef6d114dfed9094fd2b8f.jpg"
+  },
+  {
+    "pair_id": "p0153",
+    "dataset": "hf-od",
+    "dist": 16,
+    "a_id": "train/SampleV3_2_mp4-11_jpg.rf.0269c7991b1981e197aee70530c41bd4.jpg",
+    "b_id": "train/bad_weld_vid577_jpeg_jpg.rf.08b2d6d760c1892144b01726aee07426.jpg"
+  },
+  {
+    "pair_id": "p0154",
+    "dataset": "hf-od",
+    "dist": 16,
+    "a_id": "train/SampleV3_2_mp4-24_jpg.rf.56fc6806523556e53b86b474713af086.jpg",
+    "b_id": "test/imagerty4ys_jpeg_jpg.rf.63bb94db9a6bb65e4f87abe7f1eae488.jpg"
+  },
+  {
+    "pair_id": "p0155",
+    "dataset": "hf-od",
+    "dist": 16,
+    "a_id": "train/SampleV3_1_mp4-42_jpg.rf.4258e427d213231d72ccf61ca4e44e78.jpg",
+    "b_id": "train/badly-welded-rusty-metal-bad-weld-corner-132405924_jpeg.rf.0045eb62f8f99a31e200967f62154846.jpg"
+  },
+  {
+    "pair_id": "p0156",
+    "dataset": "hf-od",
+    "dist": 16,
+    "a_id": "train/SampleV2_1_mp4-64_jpg.rf.ed0931f2f26d20989d5304e4f42b8866.jpg",
+    "b_id": "train/SampleV2_1_mp4-69_jpg.rf.dda7d1a2f24500430737993b3ef8c3b0.jpg"
+  },
+  {
+    "pair_id": "p0157",
+    "dataset": "hf-od",
+    "dist": 16,
+    "a_id": "train/SampleV2_1_mp4-62_jpg.rf.8027a5bfa182f504f1dc711129f992f1.jpg",
+    "b_id": "train/SampleV2_2_mp4-67_jpg.rf.6acd43a0bd1d4c22fc037201a7e01c73.jpg"
+  },
+  {
+    "pair_id": "p0158",
+    "dataset": "hf-od",
+    "dist": 16,
+    "a_id": "train/Screenshot-2022-12-05-230317_jpeg.rf.e44d37eb7d9a3a0ab6bf01f285cf4e14.jpg",
+    "b_id": "train/d0999301-8d30759b-c2_png_jpg.rf.6aa2ea97d9966387e2edaf7b58b8a7d1.jpg"
+  },
+  {
+    "pair_id": "p0159",
+    "dataset": "hf-od",
+    "dist": 16,
+    "a_id": "valid/SampleV1_2_mp4-2_jpg.rf.d050f469c873b976c77829aa93cde991.jpg",
+    "b_id": "valid/good_weld_vid706_jpeg_jpg.rf.69f9004c760b047d124d0f1084118e80.jpg"
+  },
+  {
+    "pair_id": "p0160",
+    "dataset": "hf-od",
+    "dist": 14,
+    "a_id": "train/SampleV3_1_mp4-42_jpg.rf.712c24d08581428f952bb0b38c3dbaf5.jpg",
+    "b_id": "valid/mig-good-welds_25_jpeg_jpg.rf.67ba7b27a9740a2cee33de0b2aa07b38.jpg"
+  },
+  {
+    "pair_id": "p0161",
+    "dataset": "hf-od",
+    "dist": 29,
+    "a_id": "train/good_weld_vid1338_jpeg.rf.ebcbaf17ef24a75a35d96940c958228a.jpg",
+    "b_id": "test/Good-Welding-images_30_jpeg.rf.4af312f6d3af2b9ec3a3c7814019f387.jpg"
+  },
+  {
+    "pair_id": "p0162",
+    "dataset": "hf-od",
+    "dist": 36,
+    "a_id": "train/SampleV2_2_mp4-34_jpg.rf.b19ce031bd8295a8b7ea4e30e8a953d5.jpg",
+    "b_id": "train/imagSCes_jpeg.rf.c5466d3e3ccb15bfc4032051cc232f2e.jpg"
+  },
+  {
+    "pair_id": "p0163",
+    "dataset": "hf-od",
+    "dist": 38,
+    "a_id": "train/bad_weld_vid213_jpeg.rf.1b6ce948b0e828027c48482de750c46f.jpg",
+    "b_id": "train/bad_weld_vid399_jpeg.rf.089b94f539e0a73b5a67f932196c5265.jpg"
+  },
+  {
+    "pair_id": "p0164",
+    "dataset": "hf-od",
+    "dist": 25,
+    "a_id": "train/90ba92f8-fd03ae25-cracked-sun-trike-frame_jpg.rf.010bbb65a6f77c04dded749e5608979a.jpg",
+    "b_id": "train/good_weld_vid102_jpeg.rf.8fe0a1a17a3715ebfd2001ab899b1c1f.jpg"
+  },
+  {
+    "pair_id": "p0165",
+    "dataset": "hf-od",
+    "dist": 31,
+    "a_id": "train/SampleV1_2_mp4-13_jpg.rf.7175ae088e9d1ef956091f1f4fab4bed.jpg",
+    "b_id": "train/good_weld_vid104_jpeg.rf.f4cef01dcf1d84efa9f71e917b48e589.jpg"
+  },
+  {
+    "pair_id": "p0166",
+    "dataset": "hf-od",
+    "dist": 40,
+    "a_id": "train/SampleV1_1_mp4-20_jpg.rf.eda05e352249b48d85ff577b02afed9d.jpg",
+    "b_id": "train/poor-Welding-Images_9_jpeg.rf.9e0568b6da6b3ea3b334c4f1e58df68d.jpg"
+  },
+  {
+    "pair_id": "p0167",
+    "dataset": "hf-od",
+    "dist": 18,
+    "a_id": "train/SampleV2_1_mp4-66_jpg.rf.6b14ad92bbe0481f230bc284fd071045.jpg",
+    "b_id": "train/good_weld_vid1705_jpeg.rf.c78baa6cdd5230b36c82d27405f09043.jpg"
+  },
+  {
+    "pair_id": "p0168",
+    "dataset": "hf-od",
+    "dist": 36,
+    "a_id": "train/0e538f39-1d30436c-c23_jpg.rf.05ff78024b481ae4fada24ef439ebd97.jpg",
+    "b_id": "train/SampleV2_1_mp4-51_jpg.rf.1a7746686f12ca631c979d6a62dccae7.jpg"
+  },
+  {
+    "pair_id": "p0169",
+    "dataset": "hf-od",
+    "dist": 42,
+    "a_id": "train/SampleV1_1_mp4-6_jpg.rf.af8347d57ec8cd666d9407ca8f84533f.jpg",
+    "b_id": "train/SampleV2_2_mp4-109_jpg.rf.c50d76b87d8447d9f45800fff6a5fe0f.jpg"
+  },
+  {
+    "pair_id": "p0170",
+    "dataset": "hf-od",
+    "dist": 29,
+    "a_id": "train/SampleV2_2_mp4-77_jpg.rf.247370fe6f219d9f749e49ae1d6dccc1.jpg",
+    "b_id": "train/SampleV3_2_mp4-20_jpg.rf.714ff430e80176a9be545da034fce892.jpg"
+  },
+  {
+    "pair_id": "p0171",
+    "dataset": "hf-od",
+    "dist": 28,
+    "a_id": "train/4d02e003-793c44d4-DWAi7_eXcAAdxuF_jpg.rf.4897b3e3ab8076543d73d44a600e8f1a.jpg",
+    "b_id": "train/bad_weld_vid262_jpeg.rf.0d385a2604c53bbbb7fffa4630ef9d26.jpg"
+  },
+  {
+    "pair_id": "p0172",
+    "dataset": "hf-od",
+    "dist": 50,
+    "a_id": "train/SampleV3_1_mp4-28_jpg.rf.7aae71cb3a72b29a881fff302206ab66.jpg",
+    "b_id": "train/poor-Welding-Images_20_jpeg.rf.b0852ee8a2f2a73b574c7c125587192d.jpg"
+  },
+  {
+    "pair_id": "p0173",
+    "dataset": "hf-od",
+    "dist": 38,
+    "a_id": "train/SampleV2_1_mp4-27_jpg.rf.264d1958586b802ee49cee8b77f2b7c0.jpg",
+    "b_id": "valid/SampleV2_2_mp4-101_jpg.rf.b5fd5a9e856ef2919a7c22033dd1cc16.jpg"
+  },
+  {
+    "pair_id": "p0174",
+    "dataset": "hf-od",
+    "dist": 31,
+    "a_id": "train/bad_weld_vid281_jpeg.rf.70c390cb688dc6e491c01be043adbd35.jpg",
+    "b_id": "test/poor-Welding-Images_22_jpeg_jpg.rf.3706f7e9a367ae053abfee4902a78288.jpg"
+  },
+  {
+    "pair_id": "p0175",
+    "dataset": "hf-od",
+    "dist": 25,
+    "a_id": "train/SampleV2_1_mp4-50_jpg.rf.44b935c1144f8835cab75b9b6972bdcc.jpg",
+    "b_id": "train/e28c2a83-8c90e0b4-c4_jpg.rf.665709ed226aed233e36ca3cebac6f35.jpg"
+  },
+  {
+    "pair_id": "p0176",
+    "dataset": "hf-od",
+    "dist": 41,
+    "a_id": "train/good_weld_vid570_jpeg.rf.58dcf0fd21041398be481a61ed843708.jpg",
+    "b_id": "train/mig-good-welds_43_jpeg_jpg.rf.1ec5b9e437f1b7cb88bbf5cb7951fd3d.jpg"
+  },
+  {
+    "pair_id": "p0177",
+    "dataset": "hf-od",
+    "dist": 25,
+    "a_id": "train/SampleV1_1_mp4-12_jpg.rf.54b34074690693d19c55b27f074f0564.jpg",
+    "b_id": "train/SampleV3_1_mp4-17_jpg.rf.1e814c6fdc4a44d36911a9a2b2488192.jpg"
+  },
+  {
+    "pair_id": "p0178",
+    "dataset": "hf-od",
+    "dist": 22,
+    "a_id": "train/good-stick-welds_5_jpeg_jpg.rf.42e885ec4817d11a4a791f7759d3cea9.jpg",
+    "b_id": "train/istockphoto-1141599875-612x612_jpeg_jpg.rf.b1ab7164268c807a792b74f647867240.jpg"
+  },
+  {
+    "pair_id": "p0179",
+    "dataset": "hf-od",
+    "dist": 28,
+    "a_id": "train/SampleV2_2_mp4-2_jpg.rf.1d47dd9e09b6be06e16083bdf0937ece.jpg",
+    "b_id": "train/good_weld_vid1602_jpeg_jpg.rf.2d084d95b2ed01d57271d09d2493c21d.jpg"
+  },
+  {
+    "pair_id": "p0180",
+    "dataset": "hf-od",
+    "dist": 26,
+    "a_id": "train/Good-Welding-images_22_jpeg.rf.96f21783d77da336e9ce6492e9b9cf2f.jpg",
+    "b_id": "valid/Screenshot-2022-12-05-223639_jpeg.rf.86f504360592eab360a0ad9923d695ab.jpg"
+  },
+  {
+    "pair_id": "p0181",
+    "dataset": "hf-od",
+    "dist": 30,
+    "a_id": "train/SampleV2_2_mp4-80_jpg.rf.c14ac77fb3569fed234fbd862e87dc42.jpg",
+    "b_id": "train/good-tig-welds_8_jpeg.rf.0f7047e4fab33c4ac59537963088d86e.jpg"
+  },
+  {
+    "pair_id": "p0182",
+    "dataset": "hf-od",
+    "dist": 22,
+    "a_id": "train/SampleV2_1_mp4-39_jpg.rf.016f7430f7955a7d981f2a1e67fb8f9f.jpg",
+    "b_id": "train/Spatters-welding-images_8_jpeg.rf.a1f08befd09dc467a5915306c85bba3f.jpg"
+  },
+  {
+    "pair_id": "p0183",
+    "dataset": "hf-od",
+    "dist": 35,
+    "a_id": "train/Burn-welding-images_25_jpeg.rf.81f717ff428ec3993202ff53de55efb2.jpg",
+    "b_id": "train/Slag-inclusion-welding-images_13_jpeg.rf.d43fc1b241523ed5aa8ed92050941e93.jpg"
+  },
+  {
+    "pair_id": "p0184",
+    "dataset": "hf-od",
+    "dist": 35,
+    "a_id": "train/good_weld_vid1237_jpeg.rf.c8d788ab3052f9997d2f44ba345e5ec8.jpg",
+    "b_id": "test/bad_weld_vid233_jpeg.rf.3306ed2878bce5f9d840c8701faced72.jpg"
+  },
+  {
+    "pair_id": "p0185",
+    "dataset": "hf-od",
+    "dist": 25,
+    "a_id": "train/SampleV1_2_mp4-20_jpg.rf.60de6e1e2377ac7222b02ce0a5744dc3.jpg",
+    "b_id": "valid/bad_weld_vid402_jpeg_jpg.rf.390693d9ec1ae40b4b54462dba48ac9f.jpg"
+  },
+  {
+    "pair_id": "p0186",
+    "dataset": "hf-od",
+    "dist": 32,
+    "a_id": "train/good_weld_vid1975_jpeg.rf.5c8dcec6b61f07dddb5bb110899fe73a.jpg",
+    "b_id": "test/crack-welding-images_25_jpeg.rf.af2b8cc0f3616d045ea7e539504dca28.jpg"
+  },
+  {
+    "pair_id": "p0187",
+    "dataset": "hf-od",
+    "dist": 27,
+    "a_id": "train/bad_weld_vid206_jpeg.rf.5ce3b40b7170374a3f8650f8aa7679c0.jpg",
+    "b_id": "valid/SampleV2_2_mp4-101_jpg.rf.b5fd5a9e856ef2919a7c22033dd1cc16.jpg"
+  },
+  {
+    "pair_id": "p0188",
+    "dataset": "hf-od",
+    "dist": 42,
+    "a_id": "train/bad_weld_vid93_jpeg.rf.84709b9d4f8b8097c889977eb3e67a03.jpg",
+    "b_id": "valid/SampleV1_1_mp4-17_jpg.rf.a9d2faf4d350854fbc0d2fc2ec7a63f4.jpg"
+  },
+  {
+    "pair_id": "p0189",
+    "dataset": "hf-od",
+    "dist": 36,
+    "a_id": "train/good_weld_vid2026_jpeg.rf.65f3430d2bf394957f7df74a48737904.jpg",
+    "b_id": "valid/Screenshot-2022-12-05-223809_jpeg.rf.75c76284bef743a4a6af4b483099b1d6.jpg"
+  },
+  {
+    "pair_id": "p0190",
+    "dataset": "hf-od",
+    "dist": 31,
+    "a_id": "train/bad_weld_vid692_jpeg.rf.5e424c93da4ec010fe4d4a0fc87afd2d.jpg",
+    "b_id": "train/imagesEFWEFW_jpeg.rf.d352b2ec1d35941ed4a651a56d226a89.jpg"
+  },
+  {
+    "pair_id": "p0191",
+    "dataset": "hf-od",
+    "dist": 39,
+    "a_id": "train/SampleV1_1_mp4-41_jpg.rf.043eed81de49a2135ccf91164c99d0e6.jpg",
+    "b_id": "train/good-stick-welds_45_jpeg_jpg.rf.c5c9ab13ee3b1e55f30d30d0be62c6a7.jpg"
+  },
+  {
+    "pair_id": "p0192",
+    "dataset": "hf-od",
+    "dist": 23,
+    "a_id": "train/SampleV3_1_mp4-47_jpg.rf.b51bcf4832fa0c497429d7c245f2753e.jpg",
+    "b_id": "train/imagesEFWEFW_jpeg_jpg.rf.869e92dda377d5068dc5b225d65466bd.jpg"
+  },
+  {
+    "pair_id": "p0193",
+    "dataset": "hf-od",
+    "dist": 27,
+    "a_id": "train/Screenshot-2022-12-05-224230_jpeg.rf.40e5bf128628407759e87b71a47af888.jpg",
+    "b_id": "valid/good_weld_vid1604_jpeg_jpg.rf.940dd5f241fdcfffc6454c3bbf470937.jpg"
+  },
+  {
+    "pair_id": "p0194",
+    "dataset": "hf-od",
+    "dist": 32,
+    "a_id": "train/ac52ea0d-7ff970bf-c7_jpg.rf.9e8b658a026f0bfeb6398889aac1d4ed.jpg",
+    "b_id": "test/295992d6-f617b725-c1_png_jpg.rf.5f645e13f1695df588b0644ca9702c43.jpg"
+  },
+  {
+    "pair_id": "p0195",
+    "dataset": "hf-od",
+    "dist": 33,
+    "a_id": "train/bad_weld_vid206_jpeg.rf.c281a56db275fc06fd430fba2fbca44f.jpg",
+    "b_id": "train/good_weld_vid689_jpeg.rf.fac0d8d9d00f271c1ea940f666636799.jpg"
+  },
+  {
+    "pair_id": "p0196",
+    "dataset": "hf-od",
+    "dist": 30,
+    "a_id": "train/carbon-steel-good-welds_28_png.rf.39db823c37d7c2224080edae7cc37cd6.jpg",
+    "b_id": "valid/bad_weld_vid452_jpeg.rf.c6473066b2f3e14ade45c1e78d1d70a1.jpg"
+  },
+  {
+    "pair_id": "p0197",
+    "dataset": "hf-od",
+    "dist": 19,
+    "a_id": "train/good-tig-welds_38_jpeg.rf.25ff1e298a7f59428a5faa17a22b2f53.jpg",
+    "b_id": "train/weld-defect-work-was-carried-out-using-semi-automatic-arc-welding-mig-welding-weld-defect-work-was-carried-out-using-semi-242007435_jpeg_jpg.rf.483e457d839066d1a90dbca9a445fe34.jpg"
+  },
+  {
+    "pair_id": "p0198",
+    "dataset": "hf-od",
+    "dist": 34,
+    "a_id": "train/bad_weld_vid399_jpeg.rf.7a8776eaf3864365d3803046188a081e.jpg",
+    "b_id": "train/mig-good-welds_4_jpeg.rf.7eeb08e0c86a5e64fc1acab80026c259.jpg"
+  },
+  {
+    "pair_id": "p0199",
+    "dataset": "hf-od",
+    "dist": 27,
+    "a_id": "valid/bad_weld_vid85_jpeg_jpg.rf.4ec131c145176b8e4fee392e414937c3.jpg",
+    "b_id": "valid/good_weld_vid506_jpeg.rf.640a0f3404338397380a5c420189c3b0.jpg"
+  },
+  {
+    "pair_id": "p0200",
+    "dataset": "hf-od",
+    "dist": 23,
+    "a_id": "train/good_weld_vid1762_jpeg_jpg.rf.2d1bc01ed4f0e9f5214456ecf32133b4.jpg",
+    "b_id": "valid/Slag-inclusion-welding-images_14_jpeg_jpg.rf.b20e22c3dfe4485186c2c8b4609e1fe4.jpg"
+  },
+  {
+    "pair_id": "p0201",
+    "dataset": "riawelc",
+    "dist": 4,
+    "a_id": "training/NoDifetto/RRT-40R_Img1_A80_S1_[2][25].png",
+    "b_id": "validation/NoDifetto/RRT-90R_Img1_A80_S2_[10][11].png"
+  },
+  {
+    "pair_id": "p0202",
+    "dataset": "riawelc",
+    "dist": 4,
+    "a_id": "validation/Difetto2/RRT-98R_Img3_A80_S2_[7][5].png",
+    "b_id": "validation/Difetto2/RRT-98R_Img3_A80_S2_[9][4].png"
+  },
+  {
+    "pair_id": "p0203",
+    "dataset": "riawelc",
+    "dist": 2,
+    "a_id": "training/NoDifetto/RRT-88R_Img1_A80_S1_[7][6].png",
+    "b_id": "validation/Difetto4/RRT-20R_Img1_A80_S1_[4][49].png"
+  },
+  {
+    "pair_id": "p0204",
+    "dataset": "riawelc",
+    "dist": 3,
+    "a_id": "training/Difetto2/RRT-98R_Img2_A80_S2_[8][4].png",
+    "b_id": "training/NoDifetto/RRT-90R_Img1_A80_S2_[10][3].png"
+  },
+  {
+    "pair_id": "p0205",
+    "dataset": "riawelc",
+    "dist": 0,
+    "a_id": "training/NoDifetto/RRT-26R_Img1_A80_S4_[3][78].png",
+    "b_id": "testing/NoDifetto/RRT-26R_Img1_A80_S4_[3][78].png"
+  },
+  {
+    "pair_id": "p0206",
+    "dataset": "riawelc",
+    "dist": 3,
+    "a_id": "training/Difetto4/bam5_Img1_A80_S2_[5][23].png",
+    "b_id": "validation/NoDifetto/RRT-88R_Img1_A80_S1_[3][8].png"
+  },
+  {
+    "pair_id": "p0207",
+    "dataset": "riawelc",
+    "dist": 4,
+    "a_id": "training/NoDifetto/RRT-40R_Img1_A80_S1_[15][3].png",
+    "b_id": "validation/NoDifetto/RRT-88R_Img1_A80_S1_[4][8].png"
+  },
+  {
+    "pair_id": "p0208",
+    "dataset": "riawelc",
+    "dist": 1,
+    "a_id": "training/Difetto1/RRT-88R_Img1_A80_S1_[32][6].png",
+    "b_id": "training/Difetto4/bam5_Img3_A80_S7_[12][33].png"
+  },
+  {
+    "pair_id": "p0209",
+    "dataset": "riawelc",
+    "dist": 4,
+    "a_id": "training/Difetto2/RRT-22R_Img3_A80_S6_[7][3].png",
+    "b_id": "training/Difetto2/RRT-22R_Img4_A80_S6_[7][3].png"
+  },
+  {
+    "pair_id": "p0210",
+    "dataset": "riawelc",
+    "dist": 3,
+    "a_id": "training/Difetto1/RRT-30R_Img1_A80_S1_[7][2].png",
+    "b_id": "training/Difetto2/RRT-98R_Img1_A80_S2_[7][3].png"
+  },
+  {
+    "pair_id": "p0211",
+    "dataset": "riawelc",
+    "dist": 4,
+    "a_id": "validation/Difetto2/RRT-98R_Img1_A80_S2_[8][3].png",
+    "b_id": "testing/NoDifetto/RRT-31R_Img1_A80_S3_[4][10].png"
+  },
+  {
+    "pair_id": "p0212",
+    "dataset": "riawelc",
+    "dist": 0,
+    "a_id": "training/Difetto2/RRT-12R_Img4_A80_S1_[8][10].png",
+    "b_id": "testing/Difetto2/RRT-12R_Img4_A80_S1_[8][10].png"
+  },
+  {
+    "pair_id": "p0213",
+    "dataset": "riawelc",
+    "dist": 0,
+    "a_id": "training/Difetto4/RRT-42R_Img3_A80_S1_[9][6].png",
+    "b_id": "testing/Difetto4/RRT-42R_Img3_A80_S1_[6][5].png"
+  },
+  {
+    "pair_id": "p0214",
+    "dataset": "riawelc",
+    "dist": 3,
+    "a_id": "training/NoDifetto/RRT-88R_Img1_A80_S1_[4][2].png",
+    "b_id": "validation/NoDifetto/RRT-30R_Img1_A80_S3_[17][27].png"
+  },
+  {
+    "pair_id": "p0215",
+    "dataset": "riawelc",
+    "dist": 4,
+    "a_id": "training/Difetto1/RRT-30R_Img4_A80_S1_[2][2].png",
+    "b_id": "training/Difetto4/RRT-90R_Img3_A80_S5_[3][10].png"
+  },
+  {
+    "pair_id": "p0216",
+    "dataset": "riawelc",
+    "dist": 0,
+    "a_id": "training/Difetto1/RRT-13R_Img1_A80_S4_[16][61].png",
+    "b_id": "training/Difetto1/RRT-13R_Img1_A80_S5_[16][11].png"
+  },
+  {
+    "pair_id": "p0217",
+    "dataset": "riawelc",
+    "dist": 4,
+    "a_id": "training/Difetto4/RRT-42R_Img1_A80_S1_[5][6].png",
+    "b_id": "validation/Difetto4/RRT-42R_Img3_A80_S1_[8][8].png"
+  },
+  {
+    "pair_id": "p0218",
+    "dataset": "riawelc",
+    "dist": 3,
+    "a_id": "training/NoDifetto/RRT-40R_Img1_A80_S1_[3][25].png",
+    "b_id": "training/NoDifetto/RRT-88R_Img1_A80_S1_[4][7].png"
+  },
+  {
+    "pair_id": "p0219",
+    "dataset": "riawelc",
+    "dist": 3,
+    "a_id": "training/Difetto4/bam5_Img3_A80_S7_[12][34].png",
+    "b_id": "validation/Difetto2/RRT-29R_Img4_A80_S4_[8][59].png"
+  },
+  {
+    "pair_id": "p0220",
+    "dataset": "riawelc",
+    "dist": 2,
+    "a_id": "training/NoDifetto/RRT-88R_Img1_A80_S1_[7][2].png",
+    "b_id": "training/NoDifetto/RRT-90R_Img1_A80_S2_[9][43].png"
+  },
+  {
+    "pair_id": "p0221",
+    "dataset": "riawelc",
+    "dist": 2,
+    "a_id": "training/NoDifetto/RRT-40R_Img1_A80_S1_[3][7].png",
+    "b_id": "testing/NoDifetto/RRT-88R_Img1_A80_S1_[3][1].png"
+  },
+  {
+    "pair_id": "p0222",
+    "dataset": "riawelc",
+    "dist": 4,
+    "a_id": "training/Difetto2/RRT-29R_Img3_A80_S4_[11][59].png",
+    "b_id": "testing/Difetto4/RRT-90R_Img3_A80_S5_[1][10].png"
+  },
+  {
+    "pair_id": "p0223",
+    "dataset": "riawelc",
+    "dist": 2,
+    "a_id": "training/Difetto1/RRT-30R_Img1_A80_S1_[2][2].png",
+    "b_id": "validation/Difetto2/RRT-42R_Img3_A80_S3_[3][1].png"
+  },
+  {
+    "pair_id": "p0224",
+    "dataset": "riawelc",
+    "dist": 0,
+    "a_id": "training/Difetto2/RRT-29R_Img1_A80_S4_[8][60].png",
+    "b_id": "testing/Difetto2/RRT-29R_Img1_A80_S4_[8][60].png"
+  },
+  {
+    "pair_id": "p0225",
+    "dataset": "riawelc",
+    "dist": 3,
+    "a_id": "training/NoDifetto/RRT-88R_Img1_A80_S1_[7][6].png",
+    "b_id": "testing/NoDifetto/RRT-102R_Img1_A80_S6_[28][23].png"
+  },
+  {
+    "pair_id": "p0226",
+    "dataset": "riawelc",
+    "dist": 1,
+    "a_id": "training/Difetto4/bam5_Img1_A80_S7_[12][35].png",
+    "b_id": "training/Difetto4/bam5_Img2_A80_S7_[9][34].png"
+  },
+  {
+    "pair_id": "p0227",
+    "dataset": "riawelc",
+    "dist": 3,
+    "a_id": "training/Difetto1/RRT-101R_Img2_A80_S4_[27][2].png",
+    "b_id": "training/Difetto1/RRT-101R_Img3_A80_S4_[27][2].png"
+  },
+  {
+    "pair_id": "p0228",
+    "dataset": "riawelc",
+    "dist": 4,
+    "a_id": "training/Difetto4/RRT-20R_Img1_A80_S1_[3][17].png",
+    "b_id": "training/NoDifetto/RRT-88R_Img1_A80_S1_[7][9].png"
+  },
+  {
+    "pair_id": "p0229",
+    "dataset": "riawelc",
+    "dist": 1,
+    "a_id": "validation/Difetto1/RRT-30R_Img3_A80_S1_[4][14].png",
+    "b_id": "validation/NoDifetto/RRT-42R_Img1_A80_S1_[13][4].png"
+  },
+  {
+    "pair_id": "p0230",
+    "dataset": "riawelc",
+    "dist": 3,
+    "a_id": "training/Difetto4/RRT-90R_Img2_A80_S5_[1][13].png",
+    "b_id": "validation/Difetto1/RRT-30R_Img3_A80_S2_[2][2].png"
+  },
+  {
+    "pair_id": "p0231",
+    "dataset": "riawelc",
+    "dist": 2,
+    "a_id": "validation/Difetto2/RRT-98R_Img1_A80_S2_[8][3].png",
+    "b_id": "validation/NoDifetto/RRT-88R_Img1_A80_S1_[3][8].png"
+  },
+  {
+    "pair_id": "p0232",
+    "dataset": "riawelc",
+    "dist": 4,
+    "a_id": "training/Difetto4/bam5_Img1_A80_S7_[12][35].png",
+    "b_id": "training/NoDifetto/RRT-40R_Img1_A80_S1_[2][26].png"
+  },
+  {
+    "pair_id": "p0233",
+    "dataset": "riawelc",
+    "dist": 2,
+    "a_id": "validation/Difetto4/RRT-42R_Img2_A80_S1_[7][7].png",
+    "b_id": "validation/NoDifetto/RRT-42R_Img1_A80_S1_[2][6].png"
+  },
+  {
+    "pair_id": "p0234",
+    "dataset": "riawelc",
+    "dist": 0,
+    "a_id": "training/Difetto2/RRT-26R_Img1_A80_S5_[12][22].png",
+    "b_id": "testing/Difetto2/RRT-26R_Img1_A80_S5_[12][22].png"
+  },
+  {
+    "pair_id": "p0235",
+    "dataset": "riawelc",
+    "dist": 4,
+    "a_id": "validation/NoDifetto/RRT-88R_Img1_A80_S1_[4][8].png",
+    "b_id": "validation/NoDifetto/RRT-90R_Img1_A80_S2_[10][8].png"
+  },
+  {
+    "pair_id": "p0236",
+    "dataset": "riawelc",
+    "dist": 4,
+    "a_id": "training/Difetto1/RRT-22R_Img1_A80_S6_[2][28].png",
+    "b_id": "training/Difetto1/RRT-22R_Img3_A80_S6_[2][28].png"
+  },
+  {
+    "pair_id": "p0237",
+    "dataset": "riawelc",
+    "dist": 2,
+    "a_id": "training/NoDifetto/RRT-31R_Img1_A80_S3_[4][10].png",
+    "b_id": "training/NoDifetto/RRT-88R_Img1_A80_S1_[39][12].png"
+  },
+  {
+    "pair_id": "p0238",
+    "dataset": "riawelc",
+    "dist": 4,
+    "a_id": "training/NoDifetto/RRT-23R_Img1_A80_S1_[4][26].png",
+    "b_id": "validation/Difetto1/RRT-88R_Img1_A80_S1_[29][5].png"
+  },
+  {
+    "pair_id": "p0239",
+    "dataset": "riawelc",
+    "dist": 2,
+    "a_id": "training/Difetto2/RRT-29R_Img1_A80_S4_[13][58].png",
+    "b_id": "training/NoDifetto/RRT-90R_Img1_A80_S2_[10][37].png"
+  },
+  {
+    "pair_id": "p0240",
+    "dataset": "riawelc",
+    "dist": 3,
+    "a_id": "validation/NoDifetto/RRT-40R_Img1_A80_S1_[4][4].png",
+    "b_id": "testing/Difetto2/RRT-29R_Img4_A80_S4_[9][59].png"
+  },
+  {
+    "pair_id": "p0241",
+    "dataset": "riawelc",
+    "dist": 5,
+    "a_id": "training/NoDifetto/RRT-102R_Img1_A80_S2_[4][16].png",
+    "b_id": "training/NoDifetto/RRT-26R_Img1_A80_S1_[4][9].png"
+  },
+  {
+    "pair_id": "p0242",
+    "dataset": "riawelc",
+    "dist": 5,
+    "a_id": "training/Difetto1/RRT-30R_Img4_A80_S1_[3][2].png",
+    "b_id": "testing/NoDifetto/RRT-31R_Img1_A80_S3_[4][8].png"
+  },
+  {
+    "pair_id": "p0243",
+    "dataset": "riawelc",
+    "dist": 8,
+    "a_id": "training/Difetto2/RRT-42R_Img3_A80_S3_[4][1].png",
+    "b_id": "validation/Difetto4/RRT-90R_Img1_A80_S1_[8][35].png"
+  },
+  {
+    "pair_id": "p0244",
+    "dataset": "riawelc",
+    "dist": 8,
+    "a_id": "validation/NoDifetto/RRT-12R_Img1_A80_S2_[6][106].png",
+    "b_id": "testing/Difetto4/bam5_Img2_A80_S7_[13][35].png"
+  },
+  {
+    "pair_id": "p0245",
+    "dataset": "riawelc",
+    "dist": 7,
+    "a_id": "training/NoDifetto/RRT-29R_Img1_A80_S2_[3][52].png",
+    "b_id": "testing/Difetto2/RRT-94R_Img1_A80_S1_[3][15].png"
+  },
+  {
+    "pair_id": "p0246",
+    "dataset": "riawelc",
+    "dist": 8,
+    "a_id": "training/NoDifetto/RRT-88R_Img1_A80_S1_[7][1].png",
+    "b_id": "testing/Difetto4/RRT-20R_Img1_A80_S2_[8][84].png"
+  },
+  {
+    "pair_id": "p0247",
+    "dataset": "riawelc",
+    "dist": 8,
+    "a_id": "training/Difetto1/RRT-88R_Img2_A80_S2_[4][18].png",
+    "b_id": "testing/NoDifetto/RRT-31R_Img1_A80_S3_[4][18].png"
+  },
+  {
+    "pair_id": "p0248",
+    "dataset": "riawelc",
+    "dist": 7,
+    "a_id": "training/Difetto1/RRT-88R_Img1_A80_S2_[4][18].png",
+    "b_id": "validation/NoDifetto/RRT-15R_Img1_A80_S1_[1][67].png"
+  },
+  {
+    "pair_id": "p0249",
+    "dataset": "riawelc",
+    "dist": 6,
+    "a_id": "training/Difetto1/RRT-30R_Img4_A80_S1_[1][2].png",
+    "b_id": "training/NoDifetto/RRT-94R_Img1_A80_S3_[1][17].png"
+  },
+  {
+    "pair_id": "p0250",
+    "dataset": "riawelc",
+    "dist": 8,
+    "a_id": "validation/Difetto2/RRT-88R_Img1_A80_S3_[34][31].png",
+    "b_id": "testing/NoDifetto/RRT-90R_Img1_A80_S2_[10][43].png"
+  },
+  {
+    "pair_id": "p0251",
+    "dataset": "riawelc",
+    "dist": 7,
+    "a_id": "validation/Difetto1/RRT-88R_Img3_A80_S1_[28][4].png",
+    "b_id": "validation/NoDifetto/RRT-99R_Img1_A80_S1_[1][21].png"
+  },
+  {
+    "pair_id": "p0252",
+    "dataset": "riawelc",
+    "dist": 8,
+    "a_id": "training/NoDifetto/RRT-29R_Img1_A80_S2_[3][36].png",
+    "b_id": "training/NoDifetto/RRT-90R_Img1_A80_S2_[10][12].png"
+  },
+  {
+    "pair_id": "p0253",
+    "dataset": "riawelc",
+    "dist": 8,
+    "a_id": "training/NoDifetto/RRT-15R_Img1_A80_S1_[2][68].png",
+    "b_id": "validation/Difetto1/RRT-94R_Img1_A80_S2_[7][12].png"
+  },
+  {
+    "pair_id": "p0254",
+    "dataset": "riawelc",
+    "dist": 7,
+    "a_id": "training/NoDifetto/RRT-12R_Img1_A80_S2_[7][101].png",
+    "b_id": "validation/Difetto2/RRT-29R_Img4_A80_S4_[8][59].png"
+  },
+  {
+    "pair_id": "p0255",
+    "dataset": "riawelc",
+    "dist": 8,
+    "a_id": "validation/Difetto1/RRT-101R_Img2_A80_S4_[29][6].png",
+    "b_id": "validation/Difetto4/bam5_Img2_A80_S7_[12][8].png"
+  },
+  {
+    "pair_id": "p0256",
+    "dataset": "riawelc",
+    "dist": 8,
+    "a_id": "training/Difetto1/RRT-30R_Img4_A80_S1_[5][2].png",
+    "b_id": "training/NoDifetto/RRT-40R_Img1_A80_S2_[18][69].png"
+  },
+  {
+    "pair_id": "p0257",
+    "dataset": "riawelc",
+    "dist": 8,
+    "a_id": "training/NoDifetto/RRT-29R_Img1_A80_S2_[3][58].png",
+    "b_id": "training/NoDifetto/RRT-88R_Img1_A80_S1_[4][7].png"
+  },
+  {
+    "pair_id": "p0258",
+    "dataset": "riawelc",
+    "dist": 7,
+    "a_id": "training/Difetto1/RRT-30R_Img4_A80_S1_[4][12].png",
+    "b_id": "validation/Difetto1/RRT-88R_Img3_A80_S5_[20][38].png"
+  },
+  {
+    "pair_id": "p0259",
+    "dataset": "riawelc",
+    "dist": 8,
+    "a_id": "training/Difetto4/bam5_Img1_A80_S7_[13][34].png",
+    "b_id": "training/NoDifetto/RRT-107R_Img1_A80_S3_[15][24].png"
+  },
+  {
+    "pair_id": "p0260",
+    "dataset": "riawelc",
+    "dist": 8,
+    "a_id": "training/Difetto2/RRT-29R_Img3_A80_S4_[11][59].png",
+    "b_id": "testing/NoDifetto/RRT-94R_Img1_A80_S3_[11][46].png"
+  },
+  {
+    "pair_id": "p0261",
+    "dataset": "riawelc",
+    "dist": 7,
+    "a_id": "training/Difetto4/RRT-20R_Img1_A80_S1_[3][45].png",
+    "b_id": "training/NoDifetto/RRT-27R_Img1_A80_S1_[5][29].png"
+  },
+  {
+    "pair_id": "p0262",
+    "dataset": "riawelc",
+    "dist": 6,
+    "a_id": "training/Difetto2/RRT-29R_Img1_A80_S4_[8][60].png",
+    "b_id": "training/Difetto2/RRT-94R_Img1_A80_S1_[3][15].png"
+  },
+  {
+    "pair_id": "p0263",
+    "dataset": "riawelc",
+    "dist": 8,
+    "a_id": "validation/Difetto1/RRT-30R_Img3_A80_S1_[3][2].png",
+    "b_id": "validation/NoDifetto/RRT-12R_Img1_A80_S2_[6][107].png"
+  },
+  {
+    "pair_id": "p0264",
+    "dataset": "riawelc",
+    "dist": 7,
+    "a_id": "training/Difetto2/RRT-29R_Img3_A80_S4_[9][58].png",
+    "b_id": "training/NoDifetto/RRT-31R_Img1_A80_S1_[2][18].png"
+  },
+  {
+    "pair_id": "p0265",
+    "dataset": "riawelc",
+    "dist": 8,
+    "a_id": "training/NoDifetto/RRT-30R_Img1_A80_S3_[17][17].png",
+    "b_id": "training/NoDifetto/RRT-88R_Img1_A80_S1_[2][10].png"
+  },
+  {
+    "pair_id": "p0266",
+    "dataset": "riawelc",
+    "dist": 8,
+    "a_id": "training/NoDifetto/RRT-102R_Img1_A80_S6_[28][23].png",
+    "b_id": "testing/NoDifetto/RRT-13R_Img1_A80_S7_[5][19].png"
+  },
+  {
+    "pair_id": "p0267",
+    "dataset": "riawelc",
+    "dist": 5,
+    "a_id": "training/Difetto4/bam5_Img1_A80_S7_[12][35].png",
+    "b_id": "validation/NoDifetto/RRT-90R_Img1_A80_S2_[10][8].png"
+  },
+  {
+    "pair_id": "p0268",
+    "dataset": "riawelc",
+    "dist": 8,
+    "a_id": "training/Difetto1/RRT-30R_Img4_A80_S1_[2][2].png",
+    "b_id": "training/NoDifetto/RRT-12R_Img1_A80_S2_[5][107].png"
+  },
+  {
+    "pair_id": "p0269",
+    "dataset": "riawelc",
+    "dist": 8,
+    "a_id": "training/Difetto2/RRT-28R_Img4_A80_S6_[4][1].png",
+    "b_id": "training/Difetto4/bam5_Img2_A80_S7_[11][36].png"
+  },
+  {
+    "pair_id": "p0270",
+    "dataset": "riawelc",
+    "dist": 8,
+    "a_id": "testing/Difetto2/RRT-94R_Img1_A80_S1_[6][16].png",
+    "b_id": "testing/NoDifetto/RRT-30R_Img1_A80_S3_[17][20].png"
+  },
+  {
+    "pair_id": "p0271",
+    "dataset": "riawelc",
+    "dist": 7,
+    "a_id": "validation/Difetto4/RRT-28R_Img3_A80_S8_[5][30].png",
+    "b_id": "validation/Difetto4/RRT-28R_Img4_A80_S8_[5][30].png"
+  },
+  {
+    "pair_id": "p0272",
+    "dataset": "riawelc",
+    "dist": 8,
+    "a_id": "training/NoDifetto/RRT-40R_Img1_A80_S1_[16][23].png",
+    "b_id": "training/NoDifetto/RRT-40R_Img1_A80_S1_[3][5].png"
+  },
+  {
+    "pair_id": "p0273",
+    "dataset": "riawelc",
+    "dist": 8,
+    "a_id": "training/Difetto1/RRT-23R_Img1_A80_S2_[8][1].png",
+    "b_id": "validation/Difetto1/bam5_Img2_A80_S5_[4][29].png"
+  },
+  {
+    "pair_id": "p0274",
+    "dataset": "riawelc",
+    "dist": 6,
+    "a_id": "training/Difetto4/bam5_Img2_A80_S7_[13][34].png",
+    "b_id": "validation/Difetto4/RRT-20R_Img1_A80_S4_[8][87].png"
+  },
+  {
+    "pair_id": "p0275",
+    "dataset": "riawelc",
+    "dist": 7,
+    "a_id": "training/Difetto2/RRT-94R_Img1_A80_S1_[6][16].png",
+    "b_id": "training/NoDifetto/RRT-90R_Img1_A80_S2_[9][39].png"
+  },
+  {
+    "pair_id": "p0276",
+    "dataset": "riawelc",
+    "dist": 7,
+    "a_id": "training/NoDifetto/RRT-31R_Img1_A80_S3_[4][11].png",
+    "b_id": "training/NoDifetto/RRT-90R_Img1_A80_S2_[10][17].png"
+  },
+  {
+    "pair_id": "p0277",
+    "dataset": "riawelc",
+    "dist": 6,
+    "a_id": "training/Difetto1/RRT-94R_Img4_A80_S3_[4][37].png",
+    "b_id": "testing/Difetto1/RRT-94R_Img1_A80_S3_[4][37].png"
+  },
+  {
+    "pair_id": "p0278",
+    "dataset": "riawelc",
+    "dist": 7,
+    "a_id": "training/Difetto2/RRT-31R_Img1_A80_S3_[9][14].png",
+    "b_id": "training/NoDifetto/RRT-88R_Img1_A80_S1_[2][10].png"
+  },
+  {
+    "pair_id": "p0279",
+    "dataset": "riawelc",
+    "dist": 7,
+    "a_id": "validation/Difetto2/RRT-98R_Img1_A80_S2_[8][3].png",
+    "b_id": "validation/NoDifetto/RRT-40R_Img1_A80_S4_[16][11].png"
+  },
+  {
+    "pair_id": "p0280",
+    "dataset": "riawelc",
+    "dist": 6,
+    "a_id": "training/Difetto1/RRT-97R_Img1_A80_S2_[8][2].png",
+    "b_id": "training/NoDifetto/RRT-40R_Img1_A80_S1_[16][23].png"
+  },
+  {
+    "pair_id": "p0281",
+    "dataset": "riawelc",
+    "dist": 10,
+    "a_id": "training/NoDifetto/RRT-102R_Img1_A80_S3_[8][11].png",
+    "b_id": "training/NoDifetto/RRT-40R_Img1_A80_S1_[3][8].png"
+  },
+  {
+    "pair_id": "p0282",
+    "dataset": "riawelc",
+    "dist": 12,
+    "a_id": "training/NoDifetto/RRT-40R_Img1_A80_S1_[3][7].png",
+    "b_id": "testing/NoDifetto/RRT-40R_Img1_A80_S3_[16][7].png"
+  },
+  {
+    "pair_id": "p0283",
+    "dataset": "riawelc",
+    "dist": 12,
+    "a_id": "training/NoDifetto/RRT-29R_Img1_A80_S2_[3][68].png",
+    "b_id": "validation/NoDifetto/RRT-102R_Img1_A80_S2_[7][6].png"
+  },
+  {
+    "pair_id": "p0284",
+    "dataset": "riawelc",
+    "dist": 12,
+    "a_id": "training/Difetto4/RRT-20R_Img1_A80_S1_[3][13].png",
+    "b_id": "training/NoDifetto/RRT-27R_Img1_A80_S2_[2][22].png"
+  },
+  {
+    "pair_id": "p0285",
+    "dataset": "riawelc",
+    "dist": 11,
+    "a_id": "training/Difetto1/RRT-30R_Img4_A80_S1_[4][12].png",
+    "b_id": "training/Difetto2/RRT-22R_Img2_A80_S6_[10][31].png"
+  },
+  {
+    "pair_id": "p0286",
+    "dataset": "riawelc",
+    "dist": 12,
+    "a_id": "training/Difetto1/RRT-88R_Img1_A80_S1_[26][34].png",
+    "b_id": "validation/NoDifetto/RRT-15R_Img1_A80_S1_[2][72].png"
+  },
+  {
+    "pair_id": "p0287",
+    "dataset": "riawelc",
+    "dist": 12,
+    "a_id": "training/NoDifetto/RRT-39R_Img1_A80_S4_[12][15].png",
+    "b_id": "validation/NoDifetto/RRT-15R_Img1_A80_S1_[2][69].png"
+  },
+  {
+    "pair_id": "p0288",
+    "dataset": "riawelc",
+    "dist": 12,
+    "a_id": "training/Difetto2/RRT-27R_Img1_A80_S1_[7][21].png",
+    "b_id": "validation/Difetto1/RRT-88R_Img3_A80_S2_[8][17].png"
+  },
+  {
+    "pair_id": "p0289",
+    "dataset": "riawelc",
+    "dist": 12,
+    "a_id": "training/NoDifetto/RRT-40R_Img1_A80_S1_[18][7].png",
+    "b_id": "training/NoDifetto/RRT-99R_Img1_A80_S1_[3][65].png"
+  },
+  {
+    "pair_id": "p0290",
+    "dataset": "riawelc",
+    "dist": 11,
+    "a_id": "training/NoDifetto/RRT-40R_Img1_A80_S1_[17][23].png",
+    "b_id": "validation/NoDifetto/RRT-15R_Img1_A80_S1_[1][72].png"
+  },
+  {
+    "pair_id": "p0291",
+    "dataset": "riawelc",
+    "dist": 10,
+    "a_id": "training/NoDifetto/RRT-90R_Img1_A80_S2_[10][18].png",
+    "b_id": "validation/NoDifetto/RRT-40R_Img1_A80_S1_[3][2].png"
+  },
+  {
+    "pair_id": "p0292",
+    "dataset": "riawelc",
+    "dist": 11,
+    "a_id": "training/Difetto4/RRT-42R_Img2_A80_S1_[5][15].png",
+    "b_id": "training/NoDifetto/RRT-42R_Img1_A80_S1_[13][3].png"
+  },
+  {
+    "pair_id": "p0293",
+    "dataset": "riawelc",
+    "dist": 9,
+    "a_id": "training/NoDifetto/RRT-94R_Img1_A80_S3_[1][17].png",
+    "b_id": "validation/NoDifetto/RRT-90R_Img1_A80_S2_[9][35].png"
+  },
+  {
+    "pair_id": "p0294",
+    "dataset": "riawelc",
+    "dist": 10,
+    "a_id": "training/Difetto2/RRT-30R_Img3_A80_S3_[12][41].png",
+    "b_id": "training/NoDifetto/RRT-39R_Img1_A80_S5_[19][38].png"
+  },
+  {
+    "pair_id": "p0295",
+    "dataset": "riawelc",
+    "dist": 11,
+    "a_id": "training/Difetto4/RRT-26R_Img2_A80_S1_[13][3].png",
+    "b_id": "training/NoDifetto/RRT-40R_Img1_A80_S1_[17][3].png"
+  },
+  {
+    "pair_id": "p0296",
+    "dataset": "riawelc",
+    "dist": 10,
+    "a_id": "training/Difetto2/RRT-39R_Img4_A80_S3_[9][2].png",
+    "b_id": "validation/Difetto2/RRT-31R_Img1_A80_S3_[12][18].png"
+  },
+  {
+    "pair_id": "p0297",
+    "dataset": "riawelc",
+    "dist": 10,
+    "a_id": "training/Difetto1/RRT-99R_Img1_A80_S3_[17][51].png",
+    "b_id": "validation/Difetto2/RRT-31R_Img3_A80_S3_[11][19].png"
+  },
+  {
+    "pair_id": "p0298",
+    "dataset": "riawelc",
+    "dist": 12,
+    "a_id": "training/Difetto1/RRT-97R_Img3_A80_S2_[2][4].png",
+    "b_id": "training/Difetto2/RRT-39R_Img3_A80_S5_[7][19].png"
+  },
+  {
+    "pair_id": "p0299",
+    "dataset": "riawelc",
+    "dist": 12,
+    "a_id": "training/Difetto2/RRT-88R_Img1_A80_S3_[32][30].png",
+    "b_id": "training/Difetto4/RRT-20R_Img1_A80_S1_[3][46].png"
+  },
+  {
+    "pair_id": "p0300",
+    "dataset": "riawelc",
+    "dist": 12,
+    "a_id": "training/Difetto2/RRT-39R_Img1_A80_S5_[22][7].png",
+    "b_id": "testing/Difetto1/RRT-101R_Img3_A80_S4_[31][3].png"
+  },
+  {
+    "pair_id": "p0301",
+    "dataset": "riawelc",
+    "dist": 12,
+    "a_id": "training/NoDifetto/RRT-40R_Img1_A80_S1_[15][15].png",
+    "b_id": "training/NoDifetto/RRT-88R_Img1_A80_S1_[3][6].png"
+  },
+  {
+    "pair_id": "p0302",
+    "dataset": "riawelc",
+    "dist": 12,
+    "a_id": "validation/NoDifetto/RRT-15R_Img1_A80_S1_[2][132].png",
+    "b_id": "testing/NoDifetto/RRT-12R_Img1_A80_S2_[8][109].png"
+  },
+  {
+    "pair_id": "p0303",
+    "dataset": "riawelc",
+    "dist": 11,
+    "a_id": "training/Difetto1/RRT-30R_Img1_A80_S1_[7][2].png",
+    "b_id": "validation/NoDifetto/RRT-102R_Img1_A80_S4_[2][1].png"
+  },
+  {
+    "pair_id": "p0304",
+    "dataset": "riawelc",
+    "dist": 12,
+    "a_id": "training/NoDifetto/RRT-12R_Img1_A80_S2_[7][103].png",
+    "b_id": "training/NoDifetto/RRT-12R_Img1_A80_S2_[8][120].png"
+  },
+  {
+    "pair_id": "p0305",
+    "dataset": "riawelc",
+    "dist": 12,
+    "a_id": "training/Difetto1/RRT-97R_Img2_A80_S2_[3][6].png",
+    "b_id": "training/Difetto1/RRT-97R_Img3_A80_S2_[10][2].png"
+  },
+  {
+    "pair_id": "p0306",
+    "dataset": "riawelc",
+    "dist": 12,
+    "a_id": "training/Difetto4/bam5_Img2_A80_S7_[9][34].png",
+    "b_id": "validation/Difetto4/RRT-20R_Img1_A80_S4_[11][89].png"
+  },
+  {
+    "pair_id": "p0307",
+    "dataset": "riawelc",
+    "dist": 12,
+    "a_id": "training/Difetto2/RRT-28R_Img4_A80_S6_[4][1].png",
+    "b_id": "testing/NoDifetto/RRT-27R_Img1_A80_S1_[8][32].png"
+  },
+  {
+    "pair_id": "p0308",
+    "dataset": "riawelc",
+    "dist": 10,
+    "a_id": "training/NoDifetto/RRT-88R_Img1_A80_S4_[17][16].png",
+    "b_id": "validation/Difetto2/RRT-98R_Img2_A80_S1_[7][7].png"
+  },
+  {
+    "pair_id": "p0309",
+    "dataset": "riawelc",
+    "dist": 12,
+    "a_id": "training/NoDifetto/RRT-31R_Img1_A80_S3_[9][35].png",
+    "b_id": "validation/NoDifetto/RRT-31R_Img1_A80_S1_[2][3].png"
+  },
+  {
+    "pair_id": "p0310",
+    "dataset": "riawelc",
+    "dist": 11,
+    "a_id": "validation/Difetto1/RRT-101R_Img1_A80_S4_[27][3].png",
+    "b_id": "testing/Difetto1/RRT-99R_Img3_A80_S3_[21][31].png"
+  },
+  {
+    "pair_id": "p0311",
+    "dataset": "riawelc",
+    "dist": 12,
+    "a_id": "training/Difetto1/RRT-94R_Img1_A80_S2_[2][14].png",
+    "b_id": "training/Difetto2/RRT-98R_Img1_A80_S2_[6][3].png"
+  },
+  {
+    "pair_id": "p0312",
+    "dataset": "riawelc",
+    "dist": 10,
+    "a_id": "training/NoDifetto/RRT-94R_Img1_A80_S3_[1][20].png",
+    "b_id": "validation/NoDifetto/RRT-12R_Img1_A80_S2_[8][110].png"
+  },
+  {
+    "pair_id": "p0313",
+    "dataset": "riawelc",
+    "dist": 12,
+    "a_id": "training/NoDifetto/RRT-90R_Img1_A80_S2_[10][30].png",
+    "b_id": "testing/NoDifetto/RRT-29R_Img1_A80_S2_[1][51].png"
+  },
+  {
+    "pair_id": "p0314",
+    "dataset": "riawelc",
+    "dist": 12,
+    "a_id": "training/NoDifetto/RRT-31R_Img1_A80_S3_[4][6].png",
+    "b_id": "validation/Difetto2/RRT-107R_Img1_A80_S3_[8][18].png"
+  },
+  {
+    "pair_id": "p0315",
+    "dataset": "riawelc",
+    "dist": 12,
+    "a_id": "training/Difetto1/RRT-88R_Img1_A80_S2_[10][14].png",
+    "b_id": "validation/Difetto1/RRT-97R_Img2_A80_S2_[10][1].png"
+  },
+  {
+    "pair_id": "p0316",
+    "dataset": "riawelc",
+    "dist": 11,
+    "a_id": "training/NoDifetto/RRT-40R_Img1_A80_S4_[4][23].png",
+    "b_id": "validation/NoDifetto/RRT-39R_Img1_A80_S5_[17][37].png"
+  },
+  {
+    "pair_id": "p0317",
+    "dataset": "riawelc",
+    "dist": 10,
+    "a_id": "training/NoDifetto/RRT-29R_Img1_A80_S2_[1][53].png",
+    "b_id": "training/NoDifetto/RRT-88R_Img1_A80_S5_[6][20].png"
+  },
+  {
+    "pair_id": "p0318",
+    "dataset": "riawelc",
+    "dist": 12,
+    "a_id": "training/Difetto1/RRT-102R_Img2_A80_S4_[22][8].png",
+    "b_id": "training/NoDifetto/RRT-94R_Img1_A80_S3_[1][17].png"
+  },
+  {
+    "pair_id": "p0319",
+    "dataset": "riawelc",
+    "dist": 12,
+    "a_id": "training/Difetto1/RRT-99R_Img1_A80_S1_[39][71].png",
+    "b_id": "validation/NoDifetto/RRT-15R_Img1_A80_S1_[2][67].png"
+  },
+  {
+    "pair_id": "p0320",
+    "dataset": "riawelc",
+    "dist": 9,
+    "a_id": "training/NoDifetto/RRT-12R_Img1_A80_S2_[1][98].png",
+    "b_id": "validation/NoDifetto/RRT-88R_Img1_A80_S1_[3][9].png"
+  },
+  {
+    "pair_id": "p0321",
+    "dataset": "riawelc",
+    "dist": 14,
+    "a_id": "validation/Difetto4/bam5_Img3_A80_S7_[11][2].png",
+    "b_id": "testing/NoDifetto/RRT-90R_Img1_A80_S2_[9][34].png"
+  },
+  {
+    "pair_id": "p0322",
+    "dataset": "riawelc",
+    "dist": 15,
+    "a_id": "training/Difetto1/bam5_Img2_A80_S6_[1][21].png",
+    "b_id": "training/NoDifetto/RRT-88R_Img1_A80_S1_[3][10].png"
+  },
+  {
+    "pair_id": "p0323",
+    "dataset": "riawelc",
+    "dist": 14,
+    "a_id": "training/NoDifetto/RRT-39R_Img1_A80_S5_[17][35].png",
+    "b_id": "validation/Difetto1/RRT-97R_Img1_A80_S2_[13][4].png"
+  },
+  {
+    "pair_id": "p0324",
+    "dataset": "riawelc",
+    "dist": 16,
+    "a_id": "training/Difetto1/RRT-99R_Img3_A80_S4_[41][50].png",
+    "b_id": "training/NoDifetto/RRT-102R_Img1_A80_S2_[4][3].png"
+  },
+  {
+    "pair_id": "p0325",
+    "dataset": "riawelc",
+    "dist": 14,
+    "a_id": "training/Difetto4/RRT-42R_Img3_A80_S2_[4][7].png",
+    "b_id": "validation/NoDifetto/RRT-39R_Img1_A80_S5_[17][39].png"
+  },
+  {
+    "pair_id": "p0326",
+    "dataset": "riawelc",
+    "dist": 13,
+    "a_id": "training/Difetto2/RRT-39R_Img2_A80_S4_[16][32].png",
+    "b_id": "validation/Difetto1/RRT-94R_Img3_A80_S3_[7][12].png"
+  },
+  {
+    "pair_id": "p0327",
+    "dataset": "riawelc",
+    "dist": 15,
+    "a_id": "training/NoDifetto/RRT-40R_Img1_A80_S1_[3][25].png",
+    "b_id": "validation/Difetto4/RRT-20R_Img1_A80_S1_[6][65].png"
+  },
+  {
+    "pair_id": "p0328",
+    "dataset": "riawelc",
+    "dist": 15,
+    "a_id": "training/NoDifetto/RRT-107R_Img1_A80_S3_[2][17].png",
+    "b_id": "validation/Difetto4/RRT-27R_Img1_A80_S6_[4][9].png"
+  },
+  {
+    "pair_id": "p0329",
+    "dataset": "riawelc",
+    "dist": 15,
+    "a_id": "training/Difetto4/RRT-42R_Img3_A80_S1_[8][2].png",
+    "b_id": "validation/Difetto1/RRT-94R_Img2_A80_S2_[7][35].png"
+  },
+  {
+    "pair_id": "p0330",
+    "dataset": "riawelc",
+    "dist": 15,
+    "a_id": "training/Difetto1/RRT-101R_Img1_A80_S4_[13][4].png",
+    "b_id": "training/NoDifetto/RRT-39R_Img1_A80_S5_[23][42].png"
+  },
+  {
+    "pair_id": "p0331",
+    "dataset": "riawelc",
+    "dist": 16,
+    "a_id": "training/Difetto1/RRT-99R_Img3_A80_S1_[37][74].png",
+    "b_id": "training/Difetto2/RRT-29R_Img3_A80_S4_[9][65].png"
+  },
+  {
+    "pair_id": "p0332",
+    "dataset": "riawelc",
+    "dist": 15,
+    "a_id": "training/Difetto4/RRT-20R_Img3_A80_S1_[4][12].png",
+    "b_id": "validation/NoDifetto/RRT-15R_Img1_A80_S1_[1][156].png"
+  },
+  {
+    "pair_id": "p0333",
+    "dataset": "riawelc",
+    "dist": 15,
+    "a_id": "training/NoDifetto/RRT-107R_Img1_A80_S3_[15][25].png",
+    "b_id": "training/NoDifetto/RRT-12R_Img1_A80_S2_[9][104].png"
+  },
+  {
+    "pair_id": "p0334",
+    "dataset": "riawelc",
+    "dist": 13,
+    "a_id": "training/NoDifetto/RRT-102R_Img1_A80_S3_[8][5].png",
+    "b_id": "training/NoDifetto/RRT-88R_Img1_A80_S1_[3][10].png"
+  },
+  {
+    "pair_id": "p0335",
+    "dataset": "riawelc",
+    "dist": 14,
+    "a_id": "training/Difetto2/RRT-39R_Img2_A80_S4_[10][37].png",
+    "b_id": "testing/Difetto1/RRT-101R_Img2_A80_S2_[23][8].png"
+  },
+  {
+    "pair_id": "p0336",
+    "dataset": "riawelc",
+    "dist": 16,
+    "a_id": "training/Difetto4/RRT-20R_Img3_A80_S1_[3][7].png",
+    "b_id": "training/NoDifetto/RRT-90R_Img1_A80_S2_[10][39].png"
+  },
+  {
+    "pair_id": "p0337",
+    "dataset": "riawelc",
+    "dist": 14,
+    "a_id": "training/NoDifetto/RRT-24R_Img1_A80_S2_[2][24].png",
+    "b_id": "validation/NoDifetto/RRT-27R_Img1_A80_S1_[5][25].png"
+  },
+  {
+    "pair_id": "p0338",
+    "dataset": "riawelc",
+    "dist": 14,
+    "a_id": "training/Difetto1/RRT-30R_Img3_A80_S1_[5][4].png",
+    "b_id": "testing/NoDifetto/RRT-107R_Img1_A80_S3_[2][25].png"
+  },
+  {
+    "pair_id": "p0339",
+    "dataset": "riawelc",
+    "dist": 15,
+    "a_id": "training/Difetto2/RRT-29R_Img2_A80_S4_[13][63].png",
+    "b_id": "validation/Difetto1/RRT-99R_Img1_A80_S3_[30][46].png"
+  },
+  {
+    "pair_id": "p0340",
+    "dataset": "riawelc",
+    "dist": 15,
+    "a_id": "validation/NoDifetto/RRT-31R_Img1_A80_S3_[17][32].png",
+    "b_id": "validation/NoDifetto/RRT-31R_Img1_A80_S3_[4][9].png"
+  },
+  {
+    "pair_id": "p0341",
+    "dataset": "riawelc",
+    "dist": 15,
+    "a_id": "training/Difetto4/RRT-26R_Img2_A80_S1_[13][3].png",
+    "b_id": "training/NoDifetto/RRT-15R_Img1_A80_S1_[1][39].png"
+  },
+  {
+    "pair_id": "p0342",
+    "dataset": "riawelc",
+    "dist": 15,
+    "a_id": "training/Difetto1/RRT-101R_Img3_A80_S1_[24][3].png",
+    "b_id": "testing/Difetto2/RRT-39R_Img4_A80_S4_[20][18].png"
+  },
+  {
+    "pair_id": "p0343",
+    "dataset": "riawelc",
+    "dist": 15,
+    "a_id": "training/NoDifetto/RRT-31R_Img1_A80_S3_[4][21].png",
+    "b_id": "testing/NoDifetto/RRT-102R_Img1_A80_S2_[8][10].png"
+  },
+  {
+    "pair_id": "p0344",
+    "dataset": "riawelc",
+    "dist": 16,
+    "a_id": "training/NoDifetto/RRT-39R_Img1_A80_S4_[12][10].png",
+    "b_id": "validation/Difetto4/bam5_Img3_A80_S7_[11][2].png"
+  },
+  {
+    "pair_id": "p0345",
+    "dataset": "riawelc",
+    "dist": 16,
+    "a_id": "training/Difetto1/RRT-94R_Img1_A80_S2_[3][32].png",
+    "b_id": "training/Difetto4/RRT-28R_Img2_A80_S2_[4][23].png"
+  },
+  {
+    "pair_id": "p0346",
+    "dataset": "riawelc",
+    "dist": 15,
+    "a_id": "training/Difetto1/RRT-88R_Img2_A80_S2_[9][18].png",
+    "b_id": "training/NoDifetto/RRT-102R_Img1_A80_S6_[20][22].png"
+  },
+  {
+    "pair_id": "p0347",
+    "dataset": "riawelc",
+    "dist": 16,
+    "a_id": "training/Difetto1/RRT-101R_Img1_A80_S3_[13][13].png",
+    "b_id": "testing/Difetto4/RRT-24R_Img3_A80_S7_[7][44].png"
+  },
+  {
+    "pair_id": "p0348",
+    "dataset": "riawelc",
+    "dist": 15,
+    "a_id": "training/Difetto4/RRT-20R_Img1_A80_S4_[9][87].png",
+    "b_id": "validation/NoDifetto/RRT-26R_Img1_A80_S1_[4][36].png"
+  },
+  {
+    "pair_id": "p0349",
+    "dataset": "riawelc",
+    "dist": 16,
+    "a_id": "training/Difetto1/RRT-99R_Img1_A80_S1_[26][73].png",
+    "b_id": "training/Difetto4/RRT-90R_Img2_A80_S5_[3][9].png"
+  },
+  {
+    "pair_id": "p0350",
+    "dataset": "riawelc",
+    "dist": 15,
+    "a_id": "training/Difetto1/RRT-94R_Img2_A80_S2_[4][26].png",
+    "b_id": "training/Difetto4/bam5_Img3_A80_S7_[14][32].png"
+  },
+  {
+    "pair_id": "p0351",
+    "dataset": "riawelc",
+    "dist": 13,
+    "a_id": "training/NoDifetto/RRT-99R_Img1_A80_S1_[1][15].png",
+    "b_id": "testing/NoDifetto/RRT-12R_Img1_A80_S2_[8][186].png"
+  },
+  {
+    "pair_id": "p0352",
+    "dataset": "riawelc",
+    "dist": 14,
+    "a_id": "training/Difetto2/RRT-12R_Img4_A80_S2_[3][88].png",
+    "b_id": "validation/Difetto2/RRT-12R_Img3_A80_S2_[4][18].png"
+  },
+  {
+    "pair_id": "p0353",
+    "dataset": "riawelc",
+    "dist": 16,
+    "a_id": "training/NoDifetto/RRT-26R_Img1_A80_S1_[4][10].png",
+    "b_id": "validation/Difetto2/RRT-28R_Img1_A80_S7_[4][21].png"
+  },
+  {
+    "pair_id": "p0354",
+    "dataset": "riawelc",
+    "dist": 15,
+    "a_id": "training/NoDifetto/RRT-102R_Img1_A80_S2_[6][5].png",
+    "b_id": "validation/NoDifetto/RRT-90R_Img1_A80_S2_[10][8].png"
+  },
+  {
+    "pair_id": "p0355",
+    "dataset": "riawelc",
+    "dist": 13,
+    "a_id": "training/Difetto4/RRT-20R_Img1_A80_S1_[6][42].png",
+    "b_id": "training/Difetto4/RRT-26R_Img1_A80_S2_[10][43].png"
+  },
+  {
+    "pair_id": "p0356",
+    "dataset": "riawelc",
+    "dist": 16,
+    "a_id": "training/NoDifetto/RRT-31R_Img1_A80_S3_[12][37].png",
+    "b_id": "testing/Difetto4/RRT-24R_Img1_A80_S7_[7][42].png"
+  },
+  {
+    "pair_id": "p0357",
+    "dataset": "riawelc",
+    "dist": 14,
+    "a_id": "validation/Difetto2/RRT-12R_Img1_A80_S2_[6][202].png",
+    "b_id": "validation/Difetto2/RRT-28R_Img4_A80_S6_[1][2].png"
+  },
+  {
+    "pair_id": "p0358",
+    "dataset": "riawelc",
+    "dist": 14,
+    "a_id": "training/NoDifetto/RRT-27R_Img1_A80_S3_[3][27].png",
+    "b_id": "validation/NoDifetto/RRT-40R_Img1_A80_S1_[17][14].png"
+  },
+  {
+    "pair_id": "p0359",
+    "dataset": "riawelc",
+    "dist": 15,
+    "a_id": "validation/Difetto2/RRT-29R_Img2_A80_S4_[9][61].png",
+    "b_id": "validation/Difetto2/RRT-40R_Img2_A80_S2_[5][6].png"
+  },
+  {
+    "pair_id": "p0360",
+    "dataset": "riawelc",
+    "dist": 15,
+    "a_id": "validation/Difetto1/RRT-99R_Img3_A80_S2_[35][23].png",
+    "b_id": "testing/NoDifetto/RRT-107R_Img1_A80_S3_[15][25].png"
+  },
+  {
+    "pair_id": "p0361",
+    "dataset": "riawelc",
+    "dist": 19,
+    "a_id": "training/Difetto2/RRT-42R_Img3_A80_S3_[5][3].png",
+    "b_id": "training/NoDifetto/RRT-15R_Img1_A80_S1_[2][95].png"
+  },
+  {
+    "pair_id": "p0362",
+    "dataset": "riawelc",
+    "dist": 29,
+    "a_id": "training/NoDifetto/RRT-39R_Img1_A80_S3_[9][27].png",
+    "b_id": "validation/Difetto1/RRT-99R_Img2_A80_S5_[25][14].png"
+  },
+  {
+    "pair_id": "p0363",
+    "dataset": "riawelc",
+    "dist": 40,
+    "a_id": "training/Difetto2/RRT-39R_Img4_A80_S5_[8][21].png",
+    "b_id": "training/Difetto2/RRT-42R_Img1_A80_S3_[2][10].png"
+  },
+  {
+    "pair_id": "p0364",
+    "dataset": "riawelc",
+    "dist": 34,
+    "a_id": "training/Difetto1/RRT-99R_Img4_A80_S4_[30][16].png",
+    "b_id": "training/Difetto2/RRT-102R_Img3_A80_S6_[5][25].png"
+  },
+  {
+    "pair_id": "p0365",
+    "dataset": "riawelc",
+    "dist": 31,
+    "a_id": "training/Difetto2/RRT-30R_Img2_A80_S3_[13][11].png",
+    "b_id": "training/NoDifetto/RRT-88R_Img1_A80_S5_[6][23].png"
+  },
+  {
+    "pair_id": "p0366",
+    "dataset": "riawelc",
+    "dist": 26,
+    "a_id": "validation/Difetto1/RRT-13R_Img1_A80_S4_[17][49].png",
+    "b_id": "testing/Difetto2/RRT-39R_Img4_A80_S2_[13][12].png"
+  },
+  {
+    "pair_id": "p0367",
+    "dataset": "riawelc",
+    "dist": 29,
+    "a_id": "training/Difetto1/RRT-99R_Img3_A80_S5_[28][15].png",
+    "b_id": "validation/Difetto2/RRT-31R_Img2_A80_S1_[11][17].png"
+  },
+  {
+    "pair_id": "p0368",
+    "dataset": "riawelc",
+    "dist": 28,
+    "a_id": "training/Difetto1/RRT-94R_Img2_A80_S2_[2][36].png",
+    "b_id": "validation/Difetto4/RRT-26R_Img3_A80_S4_[11][81].png"
+  },
+  {
+    "pair_id": "p0369",
+    "dataset": "riawelc",
+    "dist": 28,
+    "a_id": "validation/Difetto2/RRT-30R_Img4_A80_S3_[7][29].png",
+    "b_id": "testing/Difetto1/RRT-13R_Img3_A80_S5_[19][15].png"
+  },
+  {
+    "pair_id": "p0370",
+    "dataset": "riawelc",
+    "dist": 26,
+    "a_id": "training/Difetto1/RRT-101R_Img3_A80_S4_[24][7].png",
+    "b_id": "training/Difetto2/bam5_Img2_A80_S3_[5][18].png"
+  },
+  {
+    "pair_id": "p0371",
+    "dataset": "riawelc",
+    "dist": 27,
+    "a_id": "validation/Difetto2/RRT-13R_Img4_A80_S3_[19][25].png",
+    "b_id": "testing/Difetto1/RRT-88R_Img3_A80_S4_[29][38].png"
+  },
+  {
+    "pair_id": "p0372",
+    "dataset": "riawelc",
+    "dist": 25,
+    "a_id": "training/Difetto2/RRT-26R_Img4_A80_S6_[16][8].png",
+    "b_id": "training/NoDifetto/RRT-13R_Img1_A80_S7_[18][56].png"
+  },
+  {
+    "pair_id": "p0373",
+    "dataset": "riawelc",
+    "dist": 26,
+    "a_id": "training/Difetto1/RRT-99R_Img1_A80_S4_[2][5].png",
+    "b_id": "training/NoDifetto/RRT-30R_Img1_A80_S1_[9][49].png"
+  },
+  {
+    "pair_id": "p0374",
+    "dataset": "riawelc",
+    "dist": 30,
+    "a_id": "training/Difetto1/RRT-101R_Img2_A80_S4_[18][8].png",
+    "b_id": "training/NoDifetto/RRT-39R_Img1_A80_S2_[7][2].png"
+  },
+  {
+    "pair_id": "p0375",
+    "dataset": "riawelc",
+    "dist": 30,
+    "a_id": "training/Difetto1/RRT-13R_Img1_A80_S3_[9][83].png",
+    "b_id": "validation/Difetto2/RRT-31R_Img1_A80_S1_[9][25].png"
+  },
+  {
+    "pair_id": "p0376",
+    "dataset": "riawelc",
+    "dist": 38,
+    "a_id": "training/NoDifetto/RRT-99R_Img1_A80_S6_[27][5].png",
+    "b_id": "testing/NoDifetto/RRT-12R_Img1_A80_S2_[1][53].png"
+  },
+  {
+    "pair_id": "p0377",
+    "dataset": "riawelc",
+    "dist": 23,
+    "a_id": "validation/Difetto1/RRT-101R_Img2_A80_S2_[31][4].png",
+    "b_id": "validation/Difetto2/RRT-39R_Img2_A80_S4_[4][51].png"
+  },
+  {
+    "pair_id": "p0378",
+    "dataset": "riawelc",
+    "dist": 26,
+    "a_id": "training/NoDifetto/RRT-102R_Img1_A80_S2_[4][9].png",
+    "b_id": "training/NoDifetto/RRT-94R_Img1_A80_S1_[12][5].png"
+  },
+  {
+    "pair_id": "p0379",
+    "dataset": "riawelc",
+    "dist": 22,
+    "a_id": "training/Difetto1/RRT-99R_Img3_A80_S4_[8][6].png",
+    "b_id": "validation/NoDifetto/RRT-12R_Img4_A80_S3_[8][177].png"
+  },
+  {
+    "pair_id": "p0380",
+    "dataset": "riawelc",
+    "dist": 33,
+    "a_id": "training/Difetto2/RRT-90R_Img2_A80_S2_[5][33].png",
+    "b_id": "testing/Difetto4/RRT-42R_Img1_A80_S1_[8][12].png"
+  },
+  {
+    "pair_id": "p0381",
+    "dataset": "riawelc",
+    "dist": 32,
+    "a_id": "training/Difetto1/RRT-13R_Img1_A80_S4_[17][66].png",
+    "b_id": "training/Difetto4/RRT-28R_Img3_A80_S3_[5][19].png"
+  },
+  {
+    "pair_id": "p0382",
+    "dataset": "riawelc",
+    "dist": 27,
+    "a_id": "training/Difetto4/RRT-24R_Img1_A80_S7_[4][49].png",
+    "b_id": "training/NoDifetto/RRT-15R_Img1_A80_S1_[1][91].png"
+  },
+  {
+    "pair_id": "p0383",
+    "dataset": "riawelc",
+    "dist": 32,
+    "a_id": "training/Difetto1/RRT-94R_Img2_A80_S3_[4][36].png",
+    "b_id": "training/Difetto4/RRT-28R_Img2_A80_S3_[8][20].png"
+  },
+  {
+    "pair_id": "p0384",
+    "dataset": "riawelc",
+    "dist": 28,
+    "a_id": "training/Difetto1/RRT-94R_Img1_A80_S2_[3][32].png",
+    "b_id": "validation/Difetto4/RRT-28R_Img4_A80_S2_[5][14].png"
+  },
+  {
+    "pair_id": "p0385",
+    "dataset": "riawelc",
+    "dist": 34,
+    "a_id": "training/NoDifetto/RRT-24R_Img1_A80_S1_[3][3].png",
+    "b_id": "validation/Difetto2/RRT-12R_Img2_A80_S2_[3][173].png"
+  },
+  {
+    "pair_id": "p0386",
+    "dataset": "riawelc",
+    "dist": 23,
+    "a_id": "training/NoDifetto/RRT-107R_Img1_A80_S3_[6][10].png",
+    "b_id": "training/NoDifetto/RRT-40R_Img1_A80_S1_[18][10].png"
+  },
+  {
+    "pair_id": "p0387",
+    "dataset": "riawelc",
+    "dist": 35,
+    "a_id": "training/Difetto1/RRT-94R_Img1_A80_S3_[3][40].png",
+    "b_id": "testing/Difetto1/RRT-13R_Img1_A80_S5_[17][22].png"
+  },
+  {
+    "pair_id": "p0388",
+    "dataset": "riawelc",
+    "dist": 30,
+    "a_id": "training/Difetto1/RRT-94R_Img1_A80_S3_[3][29].png",
+    "b_id": "validation/NoDifetto/RRT-94R_Img1_A80_S1_[13][6].png"
+  },
+  {
+    "pair_id": "p0389",
+    "dataset": "riawelc",
+    "dist": 30,
+    "a_id": "validation/Difetto4/RRT-20R_Img3_A80_S4_[11][48].png",
+    "b_id": "validation/Difetto4/RRT-24R_Img3_A80_S7_[4][118].png"
+  },
+  {
+    "pair_id": "p0390",
+    "dataset": "riawelc",
+    "dist": 28,
+    "a_id": "training/Difetto1/RRT-99R_Img1_A80_S1_[11][78].png",
+    "b_id": "training/NoDifetto/RRT-42R_Img1_A80_S6_[4][2].png"
+  },
+  {
+    "pair_id": "p0391",
+    "dataset": "riawelc",
+    "dist": 21,
+    "a_id": "training/Difetto1/RRT-101R_Img2_A80_S4_[16][3].png",
+    "b_id": "training/Difetto4/RRT-20R_Img3_A80_S4_[11][87].png"
+  },
+  {
+    "pair_id": "p0392",
+    "dataset": "riawelc",
+    "dist": 28,
+    "a_id": "training/NoDifetto/RRT-94R_Img1_A80_S1_[5][6].png",
+    "b_id": "validation/Difetto1/RRT-23R_Img2_A80_S1_[19][30].png"
+  },
+  {
+    "pair_id": "p0393",
+    "dataset": "riawelc",
+    "dist": 33,
+    "a_id": "training/Difetto2/RRT-88R_Img2_A80_S4_[18][42].png",
+    "b_id": "testing/Difetto4/RRT-28R_Img4_A80_S1_[4][10].png"
+  },
+  {
+    "pair_id": "p0394",
+    "dataset": "riawelc",
+    "dist": 23,
+    "a_id": "training/NoDifetto/RRT-39R_Img1_A80_S3_[15][54].png",
+    "b_id": "validation/Difetto1/RRT-30R_Img1_A80_S1_[1][21].png"
+  },
+  {
+    "pair_id": "p0395",
+    "dataset": "riawelc",
+    "dist": 34,
+    "a_id": "training/Difetto4/RRT-26R_Img2_A80_S1_[12][34].png",
+    "b_id": "training/NoDifetto/RRT-40R_Img1_A80_S4_[8][51].png"
+  },
+  {
+    "pair_id": "p0396",
+    "dataset": "riawelc",
+    "dist": 23,
+    "a_id": "training/Difetto4/RRT-26R_Img3_A80_S7_[10][35].png",
+    "b_id": "validation/Difetto4/RRT-20R_Img4_A80_S1_[3][55].png"
+  },
+  {
+    "pair_id": "p0397",
+    "dataset": "riawelc",
+    "dist": 42,
+    "a_id": "training/Difetto2/RRT-26R_Img3_A80_S5_[10][66].png",
+    "b_id": "training/Difetto4/bam5_Img1_A80_S2_[4][21].png"
+  },
+  {
+    "pair_id": "p0398",
+    "dataset": "riawelc",
+    "dist": 27,
+    "a_id": "training/Difetto1/RRT-88R_Img3_A80_S5_[20][18].png",
+    "b_id": "training/Difetto4/RRT-20R_Img3_A80_S2_[8][40].png"
+  },
+  {
+    "pair_id": "p0399",
+    "dataset": "riawelc",
+    "dist": 30,
+    "a_id": "training/Difetto1/RRT-13R_Img3_A80_S2_[9][23].png",
+    "b_id": "training/Difetto1/RRT-88R_Img4_A80_S5_[19][31].png"
+  },
+  {
+    "pair_id": "p0400",
+    "dataset": "riawelc",
+    "dist": 17,
+    "a_id": "validation/Difetto2/RRT-39R_Img2_A80_S4_[11][33].png",
+    "b_id": "testing/NoDifetto/RRT-107R_Img1_A80_S3_[2][25].png"
+  }
+]

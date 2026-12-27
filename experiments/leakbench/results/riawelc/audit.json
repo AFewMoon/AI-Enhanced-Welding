@@ -1,0 +1,300 @@
+{
+  "dataset": "riawelc",
+  "meta": {
+    "title": "RIAWELC — Radiographic Images for Automatic Weld Defects Classification (4-class)",
+    "source": "data/raw/riawelc/extracted (GitHub stefyste/RIAWELC, 19-part RAR)",
+    "license": "freely released (repo has no LICENSE file; do not redistribute images)",
+    "official_splits": "train 15,863 / valid 6,101 / test 2,443; classes CR/PO/LP/ND = Difetto1/Difetto2/Difetto4/NoDifetto",
+    "label_map": {
+      "Difetto1": "CR",
+      "Difetto2": "PO",
+      "Difetto4": "LP",
+      "NoDifetto": "ND"
+    },
+    "family_note": "radiograph = 同一底片曝光（文件名 _A.._S.. 之前的前缀）；plate = 去掉 _Img 编号后的试板"
+  },
+  "n_items": 24407,
+  "splits": [
+    "train",
+    "valid",
+    "test"
+  ],
+  "counts": {
+    "train": 15863,
+    "valid": 6101,
+    "test": 2443
+  },
+  "groups": {
+    "radiograph": {
+      "n_groups_total": 109,
+      "splits": {
+        "valid": {
+          "groups": 107,
+          "groups_in_ref": 107,
+          "group_leak_rate": 1.0,
+          "items": 6101,
+          "items_leaked": 6101,
+          "item_leak_rate": 1.0
+        },
+        "test": {
+          "groups": 108,
+          "groups_in_ref": 108,
+          "group_leak_rate": 1.0,
+          "items": 2443,
+          "items_leaked": 2443,
+          "item_leak_rate": 1.0
+        }
+      },
+      "pair_overlap": {
+        "train&valid": 107,
+        "train&test": 108,
+        "valid&test": 107
+      }
+    },
+    "plate": {
+      "n_groups_total": 29,
+      "splits": {
+        "valid": {
+          "groups": 27,
+          "groups_in_ref": 27,
+          "group_leak_rate": 1.0,
+          "items": 6101,
+          "items_leaked": 6101,
+          "item_leak_rate": 1.0
+        },
+        "test": {
+          "groups": 28,
+          "groups_in_ref": 28,
+          "group_leak_rate": 1.0,
+          "items": 2443,
+          "items_leaked": 2443,
+          "item_leak_rate": 1.0
+        }
+      },
+      "pair_overlap": {
+        "train&valid": 27,
+        "train&test": 28,
+        "valid&test": 27
+      }
+    }
+  },
+  "exact_duplicates": {
+    "n_exact_dup_groups": 2443,
+    "n_exact_dup_items": 4886,
+    "n_cross_split_groups": 2443,
+    "per_split": {
+      "train": {
+        "items": 15863,
+        "items_with_cross_split_dup": 2443,
+        "share": 0.154
+      },
+      "valid": {
+        "items": 6101,
+        "items_with_cross_split_dup": 0,
+        "share": 0.0,
+        "share_matching_ref": 0.0
+      },
+      "test": {
+        "items": 2443,
+        "items_with_cross_split_dup": 2443,
+        "share": 1.0,
+        "share_matching_ref": 1.0
+      }
+    }
+  },
+  "near_duplicates": {
+    "thresholds": {
+      "4": {
+        "n_components": 18947,
+        "n_cross_split_components": 3004,
+        "n_cross_split_items": 7615,
+        "pair_counts": {
+          "train&valid": 12076,
+          "train&test": 6206,
+          "valid&test": 1581
+        },
+        "per_split": {
+          "train": {
+            "items": 15863,
+            "items_in_cross_split_near_dup": 4022,
+            "share": 0.2535
+          },
+          "valid": {
+            "items": 6101,
+            "items_in_cross_split_near_dup": 1150,
+            "share": 0.1885,
+            "items_linked_to_ref": 1150,
+            "share_linked_to_ref": 0.1885
+          },
+          "test": {
+            "items": 2443,
+            "items_in_cross_split_near_dup": 2443,
+            "share": 1.0,
+            "items_linked_to_ref": 2443,
+            "share_linked_to_ref": 1.0
+          }
+        },
+        "largest_component": 709
+      },
+      "6": {
+        "n_components": 17128,
+        "n_cross_split_components": 3052,
+        "n_cross_split_items": 9238,
+        "pair_counts": {
+          "train&valid": 28605,
+          "train&test": 11205,
+          "valid&test": 3668
+        },
+        "per_split": {
+          "train": {
+            "items": 15863,
+            "items_in_cross_split_near_dup": 5027,
+            "share": 0.3169
+          },
+          "valid": {
+            "items": 6101,
+            "items_in_cross_split_near_dup": 1768,
+            "share": 0.2898,
+            "items_linked_to_ref": 1768,
+            "share_linked_to_ref": 0.2898
+          },
+          "test": {
+            "items": 2443,
+            "items_in_cross_split_near_dup": 2443,
+            "share": 1.0,
+            "items_linked_to_ref": 2443,
+            "share_linked_to_ref": 1.0
+          }
+        },
+        "largest_component": 1837
+      },
+      "8": {
+        "n_components": 14968,
+        "n_cross_split_components": 2859,
+        "n_cross_split_items": 11144,
+        "pair_counts": {
+          "train&valid": 66354,
+          "train&test": 24217,
+          "valid&test": 9214
+        },
+        "per_split": {
+          "train": {
+            "items": 15863,
+            "items_in_cross_split_near_dup": 6309,
+            "share": 0.3977
+          },
+          "valid": {
+            "items": 6101,
+            "items_in_cross_split_near_dup": 2392,
+            "share": 0.3921,
+            "items_linked_to_ref": 2392,
+            "share_linked_to_ref": 0.3921
+          },
+          "test": {
+            "items": 2443,
+            "items_in_cross_split_near_dup": 2443,
+            "share": 1.0,
+            "items_linked_to_ref": 2443,
+            "share_linked_to_ref": 1.0
+          }
+        },
+        "largest_component": 4160
+      },
+      "10": {
+        "n_components": 12152,
+        "n_cross_split_components": 2444,
+        "n_cross_split_items": 13678,
+        "pair_counts": {
+          "train&valid": 147625,
+          "train&test": 55817,
+          "valid&test": 22271
+        },
+        "per_split": {
+          "train": {
+            "items": 15863,
+            "items_in_cross_split_near_dup": 8135,
+            "share": 0.5128
+          },
+          "valid": {
+            "items": 6101,
+            "items_in_cross_split_near_dup": 3100,
+            "share": 0.5081,
+            "items_linked_to_ref": 3100,
+            "share_linked_to_ref": 0.5081
+          },
+          "test": {
+            "items": 2443,
+            "items_in_cross_split_near_dup": 2443,
+            "share": 1.0,
+            "items_linked_to_ref": 2443,
+            "share_linked_to_ref": 1.0
+          }
+        },
+        "largest_component": 7634
+      },
+      "12": {
+        "n_components": 8809,
+        "n_cross_split_components": 1822,
+        "n_cross_split_items": 16665,
+        "pair_counts": {
+          "train&valid": 308915,
+          "train&test": 121561,
+          "valid&test": 48864
+        },
+        "per_split": {
+          "train": {
+            "items": 15863,
+            "items_in_cross_split_near_dup": 10305,
+            "share": 0.6496
+          },
+          "valid": {
+            "items": 6101,
+            "items_in_cross_split_near_dup": 3917,
+            "share": 0.642,
+            "items_linked_to_ref": 3917,
+            "share_linked_to_ref": 0.642
+          },
+          "test": {
+            "items": 2443,
+            "items_in_cross_split_near_dup": 2443,
+            "share": 1.0,
+            "items_linked_to_ref": 2443,
+            "share_linked_to_ref": 1.0
+          }
+        },
+        "largest_component": 12096
+      }
+    },
+    "reference_nearest": {
+      "test": {
+        "images": 2443,
+        "shares": {
+          "4": 1.0,
+          "6": 1.0,
+          "8": 1.0,
+          "10": 1.0,
+          "12": 1.0
+        },
+        "median_nearest": 0
+      },
+      "valid": {
+        "images": 6101,
+        "shares": {
+          "4": 0.1841,
+          "6": 0.2793,
+          "8": 0.3776,
+          "10": 0.4914,
+          "12": 0.6186
+        },
+        "median_nearest": 11
+      }
+    },
+    "recommended_groups": {
+      "rule": "union(radiograph, sha256, dhash<=8)",
+      "n_groups": 2,
+      "largest_group": 24307,
+      "n_singleton_groups": 0,
+      "n_groups_spanning_official_splits": 2
+    }
+  }
+}

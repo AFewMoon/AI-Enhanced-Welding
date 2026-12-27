@@ -1,0 +1,94 @@
+{
+  "dataset": "hf-welding-defect-od/snapshot",
+  "class_names": [
+    "Bad Weld",
+    "Good Weld",
+    "Defect"
+  ],
+  "counts": {
+    "train": {
+      "images": 1619,
+      "labels_missing": 0,
+      "images_with_boxes": 1619,
+      "boxes_total": 4583,
+      "boxes_per_class": {
+        "Bad Weld": 1089,
+        "Good Weld": 1896,
+        "Defect": 1598
+      }
+    },
+    "valid": {
+      "images": 283,
+      "labels_missing": 0,
+      "images_with_boxes": 283,
+      "boxes_total": 802,
+      "boxes_per_class": {
+        "Bad Weld": 194,
+        "Good Weld": 335,
+        "Defect": 273
+      }
+    },
+    "test": {
+      "images": 126,
+      "labels_missing": 0,
+      "images_with_boxes": 126,
+      "boxes_total": 301,
+      "boxes_per_class": {
+        "Bad Weld": 95,
+        "Good Weld": 117,
+        "Defect": 89
+      }
+    }
+  },
+  "families": {
+    "family_counts": {
+      "train": 244,
+      "valid": 101,
+      "test": 59
+    },
+    "valid": {
+      "families": 101,
+      "families_in_train": 61,
+      "family_leak_rate": 0.604,
+      "images": 283,
+      "images_leaked": 231,
+      "image_leak_rate": 0.8163,
+      "examples": [
+        "Good-Welding-images_22",
+        "Good-Welding-images_4",
+        "Good-Welding-images_47",
+        "Not-perfect-welding-images_10",
+        "Not-perfect-welding-images_17"
+      ]
+    },
+    "test": {
+      "families": 59,
+      "families_in_train": 34,
+      "family_leak_rate": 0.5763,
+      "images": 126,
+      "images_leaked": 99,
+      "image_leak_rate": 0.7857,
+      "examples": [
+        "Good-Welding-images_23",
+        "Good-Welding-images_28",
+        "SampleV1_1",
+        "SampleV1_2",
+        "SampleV2_1"
+      ]
+    }
+  },
+  "dhash": {
+    "valid": {
+      "images": 283,
+      "share_le_8": 0.5371,
+      "share_le_10": 0.629,
+      "median_nearest": 7
+    },
+    "test": {
+      "images": 126,
+      "share_le_8": 0.5714,
+      "share_le_10": 0.6667,
+      "median_nearest": 5
+    }
+  }
+}

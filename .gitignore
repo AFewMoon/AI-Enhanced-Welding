@@ -1,0 +1,26 @@
+# data & environment
+.venv/
+data/
+.tmp/
+*.pt
+*.pth
+*.part
+*.log
+
+# experiment intermediates
+runs/
+**/runs/
+**/predictions/
+**/models/*.pth
+**/models/*.pt
+
+# annotation thumbnails contain third-party images (not redistributable)
+experiments/leakbench/annotation/pairs/
+
+# python / OS noise
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+Thumbs.db
+desktop.ini
+.DS_Store

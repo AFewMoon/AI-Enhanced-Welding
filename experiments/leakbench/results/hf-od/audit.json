@@ -1,0 +1,293 @@
+{
+  "dataset": "hf-welding-defect-od",
+  "meta": {
+    "title": "HF welding-defect-od (YOLO 3-class detection)",
+    "source": "data/raw/hf-welding-defect-od/snapshot",
+    "license": "CC0-1.0",
+    "official_splits": "train 1619 / valid 283 / test 126"
+  },
+  "n_items": 2028,
+  "splits": [
+    "train",
+    "valid",
+    "test"
+  ],
+  "counts": {
+    "train": 1619,
+    "valid": 283,
+    "test": 126
+  },
+  "groups": {
+    "family_fine": {
+      "n_groups_total": 965,
+      "splits": {
+        "valid": {
+          "groups": 263,
+          "groups_in_ref": 110,
+          "group_leak_rate": 0.4183,
+          "items": 283,
+          "items_leaked": 110,
+          "item_leak_rate": 0.3887
+        },
+        "test": {
+          "groups": 120,
+          "groups_in_ref": 56,
+          "group_leak_rate": 0.4667,
+          "items": 126,
+          "items_leaked": 57,
+          "item_leak_rate": 0.4524
+        }
+      },
+      "pair_overlap": {
+        "train&valid": 110,
+        "train&test": 56,
+        "valid&test": 14
+      }
+    },
+    "family_coarse": {
+      "n_groups_total": 299,
+      "splits": {
+        "valid": {
+          "groups": 101,
+          "groups_in_ref": 61,
+          "group_leak_rate": 0.604,
+          "items": 283,
+          "items_leaked": 231,
+          "item_leak_rate": 0.8163
+        },
+        "test": {
+          "groups": 59,
+          "groups_in_ref": 34,
+          "group_leak_rate": 0.5763,
+          "items": 126,
+          "items_leaked": 99,
+          "item_leak_rate": 0.7857
+        }
+      },
+      "pair_overlap": {
+        "train&valid": 61,
+        "train&test": 34,
+        "valid&test": 18
+      }
+    }
+  },
+  "exact_duplicates": {
+    "n_exact_dup_groups": 6,
+    "n_exact_dup_items": 12,
+    "n_cross_split_groups": 4,
+    "per_split": {
+      "train": {
+        "items": 1619,
+        "items_with_cross_split_dup": 3,
+        "share": 0.0019
+      },
+      "valid": {
+        "items": 283,
+        "items_with_cross_split_dup": 3,
+        "share": 0.0106,
+        "share_matching_ref": 0.0071
+      },
+      "test": {
+        "items": 126,
+        "items_with_cross_split_dup": 2,
+        "share": 0.0159,
+        "share_matching_ref": 0.0079
+      }
+    }
+  },
+  "near_duplicates": {
+    "thresholds": {
+      "4": {
+        "n_components": 1432,
+        "n_cross_split_components": 171,
+        "n_cross_split_items": 400,
+        "pair_counts": {
+          "train&valid": 143,
+          "train&test": 75,
+          "valid&test": 22
+        },
+        "per_split": {
+          "train": {
+            "items": 1619,
+            "items_in_cross_split_near_dup": 193,
+            "share": 0.1192
+          },
+          "valid": {
+            "items": 283,
+            "items_in_cross_split_near_dup": 134,
+            "share": 0.4735,
+            "items_linked_to_ref": 118,
+            "share_linked_to_ref": 0.417
+          },
+          "test": {
+            "items": 126,
+            "items_in_cross_split_near_dup": 73,
+            "share": 0.5794,
+            "items_linked_to_ref": 59,
+            "share_linked_to_ref": 0.4683
+          }
+        },
+        "largest_component": 11
+      },
+      "6": {
+        "n_components": 1315,
+        "n_cross_split_components": 171,
+        "n_cross_split_items": 488,
+        "pair_counts": {
+          "train&valid": 207,
+          "train&test": 98,
+          "valid&test": 33
+        },
+        "per_split": {
+          "train": {
+            "items": 1619,
+            "items_in_cross_split_near_dup": 263,
+            "share": 0.1624
+          },
+          "valid": {
+            "items": 283,
+            "items_in_cross_split_near_dup": 148,
+            "share": 0.523,
+            "items_linked_to_ref": 138,
+            "share_linked_to_ref": 0.4876
+          },
+          "test": {
+            "items": 126,
+            "items_in_cross_split_near_dup": 77,
+            "share": 0.6111,
+            "items_linked_to_ref": 67,
+            "share_linked_to_ref": 0.5317
+          }
+        },
+        "largest_component": 27
+      },
+      "8": {
+        "n_components": 1174,
+        "n_cross_split_components": 174,
+        "n_cross_split_items": 676,
+        "pair_counts": {
+          "train&valid": 324,
+          "train&test": 136,
+          "valid&test": 42
+        },
+        "per_split": {
+          "train": {
+            "items": 1619,
+            "items_in_cross_split_near_dup": 430,
+            "share": 0.2656
+          },
+          "valid": {
+            "items": 283,
+            "items_in_cross_split_near_dup": 165,
+            "share": 0.583,
+            "items_linked_to_ref": 156,
+            "share_linked_to_ref": 0.5512
+          },
+          "test": {
+            "items": 126,
+            "items_in_cross_split_near_dup": 81,
+            "share": 0.6429,
+            "items_linked_to_ref": 72,
+            "share_linked_to_ref": 0.5714
+          }
+        },
+        "largest_component": 72
+      },
+      "10": {
+        "n_components": 969,
+        "n_cross_split_components": 151,
+        "n_cross_split_items": 945,
+        "pair_counts": {
+          "train&valid": 536,
+          "train&test": 230,
+          "valid&test": 55
+        },
+        "per_split": {
+          "train": {
+            "items": 1619,
+            "items_in_cross_split_near_dup": 662,
+            "share": 0.4089
+          },
+          "valid": {
+            "items": 283,
+            "items_in_cross_split_near_dup": 190,
+            "share": 0.6714,
+            "items_linked_to_ref": 182,
+            "share_linked_to_ref": 0.6431
+          },
+          "test": {
+            "items": 126,
+            "items_in_cross_split_near_dup": 93,
+            "share": 0.7381,
+            "items_linked_to_ref": 85,
+            "share_linked_to_ref": 0.6746
+          }
+        },
+        "largest_component": 468
+      },
+      "12": {
+        "n_components": 764,
+        "n_cross_split_components": 118,
+        "n_cross_split_items": 1177,
+        "pair_counts": {
+          "train&valid": 959,
+          "train&test": 420,
+          "valid&test": 91
+        },
+        "per_split": {
+          "train": {
+            "items": 1619,
+            "items_in_cross_split_near_dup": 859,
+            "share": 0.5306
+          },
+          "valid": {
+            "items": 283,
+            "items_in_cross_split_near_dup": 216,
+            "share": 0.7633,
+            "items_linked_to_ref": 209,
+            "share_linked_to_ref": 0.7385
+          },
+          "test": {
+            "items": 126,
+            "items_in_cross_split_near_dup": 102,
+            "share": 0.8095,
+            "items_linked_to_ref": 95,
+            "share_linked_to_ref": 0.754
+          }
+        },
+        "largest_component": 870
+      }
+    },
+    "reference_nearest": {
+      "test": {
+        "images": 126,
+        "shares": {
+          "4": 0.4683,
+          "6": 0.5238,
+          "8": 0.5714,
+          "10": 0.6667,
+          "12": 0.746
+        },
+        "median_nearest": 5
+      },
+      "valid": {
+        "images": 283,
+        "shares": {
+          "4": 0.4134,
+          "6": 0.4629,
+          "8": 0.5371,
+          "10": 0.629,
+          "12": 0.7173
+        },
+        "median_nearest": 7
+      }
+    },
+    "recommended_groups": {
+      "rule": "union(family_fine, sha256, dhash<=8)",
+      "n_groups": 684,
+      "largest_group": 125,
+      "n_singleton_groups": 196,
+      "n_groups_spanning_official_splits": 179
+    }
+  }
+}

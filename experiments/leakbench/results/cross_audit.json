@@ -1,0 +1,524 @@
+{
+  "hf-od": {
+    "dataset": "hf-welding-defect-od",
+    "modality": "image",
+    "n_items": 2028,
+    "counts": {
+      "train": 1619,
+      "valid": 283,
+      "test": 126
+    },
+    "groups_total": {
+      "family_fine": 965,
+      "family_coarse": 299
+    },
+    "group_leak": {
+      "family_fine": {
+        "n_groups_total": 965,
+        "splits": {
+          "valid": {
+            "groups": 263,
+            "groups_in_ref": 110,
+            "group_leak_rate": 0.4183,
+            "items": 283,
+            "items_leaked": 110,
+            "item_leak_rate": 0.3887
+          },
+          "test": {
+            "groups": 120,
+            "groups_in_ref": 56,
+            "group_leak_rate": 0.4667,
+            "items": 126,
+            "items_leaked": 57,
+            "item_leak_rate": 0.4524
+          }
+        },
+        "pair_overlap": {
+          "train&valid": 110,
+          "train&test": 56,
+          "valid&test": 14
+        }
+      },
+      "family_coarse": {
+        "n_groups_total": 299,
+        "splits": {
+          "valid": {
+            "groups": 101,
+            "groups_in_ref": 61,
+            "group_leak_rate": 0.604,
+            "items": 283,
+            "items_leaked": 231,
+            "item_leak_rate": 0.8163
+          },
+          "test": {
+            "groups": 59,
+            "groups_in_ref": 34,
+            "group_leak_rate": 0.5763,
+            "items": 126,
+            "items_leaked": 99,
+            "item_leak_rate": 0.7857
+          }
+        },
+        "pair_overlap": {
+          "train&valid": 61,
+          "train&test": 34,
+          "valid&test": 18
+        }
+      }
+    },
+    "exact": {
+      "n_exact_dup_groups": 6,
+      "n_exact_dup_items": 12,
+      "n_cross_split_groups": 4,
+      "per_split": {
+        "train": {
+          "items": 1619,
+          "items_with_cross_split_dup": 3,
+          "share": 0.0019
+        },
+        "valid": {
+          "items": 283,
+          "items_with_cross_split_dup": 3,
+          "share": 0.0106,
+          "share_matching_ref": 0.0071
+        },
+        "test": {
+          "items": 126,
+          "items_with_cross_split_dup": 2,
+          "share": 0.0159,
+          "share_matching_ref": 0.0079
+        }
+      }
+    },
+    "near8": {
+      "n_components": 1174,
+      "n_cross_split_components": 174,
+      "n_cross_split_items": 676,
+      "pair_counts": {
+        "train&valid": 324,
+        "train&test": 136,
+        "valid&test": 42
+      },
+      "per_split": {
+        "train": {
+          "items": 1619,
+          "items_in_cross_split_near_dup": 430,
+          "share": 0.2656
+        },
+        "valid": {
+          "items": 283,
+          "items_in_cross_split_near_dup": 165,
+          "share": 0.583,
+          "items_linked_to_ref": 156,
+          "share_linked_to_ref": 0.5512
+        },
+        "test": {
+          "items": 126,
+          "items_in_cross_split_near_dup": 81,
+          "share": 0.6429,
+          "items_linked_to_ref": 72,
+          "share_linked_to_ref": 0.5714
+        }
+      },
+      "largest_component": 72
+    },
+    "nearest_ref": {
+      "test": {
+        "images": 126,
+        "shares": {
+          "4": 0.4683,
+          "6": 0.5238,
+          "8": 0.5714,
+          "10": 0.6667,
+          "12": 0.746
+        },
+        "median_nearest": 5
+      },
+      "valid": {
+        "images": 283,
+        "shares": {
+          "4": 0.4134,
+          "6": 0.4629,
+          "8": 0.5371,
+          "10": 0.629,
+          "12": 0.7173
+        },
+        "median_nearest": 7
+      }
+    },
+    "recommended_groups": {
+      "rule": "union(family_fine, sha256, dhash<=8)",
+      "n_groups": 684,
+      "largest_group": 125,
+      "n_singleton_groups": 196,
+      "n_groups_spanning_official_splits": 179
+    }
+  },
+  "weld-surface": {
+    "dataset": "weld-surface-defect-yolo",
+    "modality": "image",
+    "n_items": 90,
+    "counts": {
+      "test": 90
+    },
+    "groups_total": {
+      "family_fine": 53,
+      "family_coarse": 2
+    },
+    "group_leak": {
+      "family_fine": {
+        "n_groups_total": 53,
+        "splits": {},
+        "pair_overlap": {}
+      },
+      "family_coarse": {
+        "n_groups_total": 2,
+        "splits": {},
+        "pair_overlap": {}
+      }
+    },
+    "exact": {
+      "n_exact_dup_groups": 0,
+      "n_exact_dup_items": 0,
+      "n_cross_split_groups": 0,
+      "per_split": {
+        "test": {
+          "items": 90,
+          "items_with_cross_split_dup": 0,
+          "share": 0.0
+        }
+      }
+    },
+    "near8": {
+      "n_components": 90,
+      "n_cross_split_components": 0,
+      "n_cross_split_items": 0,
+      "pair_counts": {},
+      "per_split": {
+        "test": {
+          "items": 90,
+          "items_in_cross_split_near_dup": 0,
+          "share": 0.0
+        }
+      },
+      "largest_component": 1
+    },
+    "nearest_ref": null,
+    "recommended_groups": {
+      "rule": "union(family_fine, sha256, dhash<=8)",
+      "n_groups": 53,
+      "largest_group": 5,
+      "n_singleton_groups": 27,
+      "n_groups_spanning_official_splits": 0
+    }
+  },
+  "maw": {
+    "dataset": "metal-arc-welding",
+    "modality": "tabular/time-series",
+    "n_items": 209185,
+    "n_labeled_cycles": 96408,
+    "n_runs": 68,
+    "n_experiments": 3,
+    "official": {
+      "splits": {
+        "train": {
+          "cycles": 74732,
+          "labeled_cycles": 74732,
+          "runs": 52,
+          "experiments": [
+            1,
+            2,
+            3
+          ],
+          "label_counts": {
+            "bad_0": 39608,
+            "good_1": 35124,
+            "unlabeled_-1": 0
+          }
+        },
+        "valid": {
+          "cycles": 10614,
+          "labeled_cycles": 10614,
+          "runs": 8,
+          "experiments": [
+            1,
+            2,
+            3
+          ],
+          "label_counts": {
+            "bad_0": 5553,
+            "good_1": 5061,
+            "unlabeled_-1": 0
+          }
+        },
+        "test": {
+          "cycles": 11062,
+          "labeled_cycles": 11062,
+          "runs": 8,
+          "experiments": [
+            1,
+            2,
+            3
+          ],
+          "label_counts": {
+            "bad_0": 4581,
+            "good_1": 6481,
+            "unlabeled_-1": 0
+          }
+        }
+      },
+      "leak_to_train": {
+        "valid": {
+          "eval_items": 10614,
+          "items_in_ref_runs": 0,
+          "item_leak_rate": 0.0,
+          "eval_runs": 8,
+          "runs_in_ref": 0,
+          "run_leak_rate": 0.0
+        },
+        "test": {
+          "eval_items": 11062,
+          "items_in_ref_runs": 0,
+          "item_leak_rate": 0.0,
+          "eval_runs": 8,
+          "runs_in_ref": 0,
+          "run_leak_rate": 0.0
+        }
+      },
+      "run_overlap": {
+        "train&valid": 0,
+        "train&test": 0,
+        "valid&test": 0
+      },
+      "experiment_overlap": {
+        "experiments_by_split": {
+          "train": [
+            1,
+            2,
+            3
+          ],
+          "valid": [
+            1,
+            2,
+            3
+          ],
+          "test": [
+            1,
+            2,
+            3
+          ]
+        },
+        "shared_across_splits": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "random_cycle_seed0": {
+      "leak_to_train": {
+        "valid": {
+          "eval_items": 9641,
+          "items_in_ref_runs": 9641,
+          "item_leak_rate": 1.0,
+          "eval_runs": 68,
+          "runs_in_ref": 68,
+          "run_leak_rate": 1.0
+        },
+        "test": {
+          "eval_items": 9641,
+          "items_in_ref_runs": 9641,
+          "item_leak_rate": 1.0,
+          "eval_runs": 68,
+          "runs_in_ref": 68,
+          "run_leak_rate": 1.0
+        }
+      },
+      "run_overlap": {
+        "train&valid": 68,
+        "train&test": 68,
+        "valid&test": 68
+      }
+    },
+    "random_cycle_10seeds": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "test_item_leak_rate_mean": 1.0,
+      "test_item_leak_rate_range": [
+        1.0,
+        1.0
+      ],
+      "test_run_leak_rate_mean": 1.0,
+      "test_run_leak_rate_range": [
+        1.0,
+        1.0
+      ],
+      "valid_item_leak_rate_mean": 1.0
+    }
+  },
+  "riawelc": {
+    "dataset": "riawelc",
+    "modality": "image",
+    "n_items": 24407,
+    "counts": {
+      "train": 15863,
+      "valid": 6101,
+      "test": 2443
+    },
+    "groups_total": {
+      "radiograph": 109,
+      "plate": 29
+    },
+    "group_leak": {
+      "radiograph": {
+        "n_groups_total": 109,
+        "splits": {
+          "valid": {
+            "groups": 107,
+            "groups_in_ref": 107,
+            "group_leak_rate": 1.0,
+            "items": 6101,
+            "items_leaked": 6101,
+            "item_leak_rate": 1.0
+          },
+          "test": {
+            "groups": 108,
+            "groups_in_ref": 108,
+            "group_leak_rate": 1.0,
+            "items": 2443,
+            "items_leaked": 2443,
+            "item_leak_rate": 1.0
+          }
+        },
+        "pair_overlap": {
+          "train&valid": 107,
+          "train&test": 108,
+          "valid&test": 107
+        }
+      },
+      "plate": {
+        "n_groups_total": 29,
+        "splits": {
+          "valid": {
+            "groups": 27,
+            "groups_in_ref": 27,
+            "group_leak_rate": 1.0,
+            "items": 6101,
+            "items_leaked": 6101,
+            "item_leak_rate": 1.0
+          },
+          "test": {
+            "groups": 28,
+            "groups_in_ref": 28,
+            "group_leak_rate": 1.0,
+            "items": 2443,
+            "items_leaked": 2443,
+            "item_leak_rate": 1.0
+          }
+        },
+        "pair_overlap": {
+          "train&valid": 27,
+          "train&test": 28,
+          "valid&test": 27
+        }
+      }
+    },
+    "exact": {
+      "n_exact_dup_groups": 2443,
+      "n_exact_dup_items": 4886,
+      "n_cross_split_groups": 2443,
+      "per_split": {
+        "train": {
+          "items": 15863,
+          "items_with_cross_split_dup": 2443,
+          "share": 0.154
+        },
+        "valid": {
+          "items": 6101,
+          "items_with_cross_split_dup": 0,
+          "share": 0.0,
+          "share_matching_ref": 0.0
+        },
+        "test": {
+          "items": 2443,
+          "items_with_cross_split_dup": 2443,
+          "share": 1.0,
+          "share_matching_ref": 1.0
+        }
+      }
+    },
+    "near8": {
+      "n_components": 14968,
+      "n_cross_split_components": 2859,
+      "n_cross_split_items": 11144,
+      "pair_counts": {
+        "train&valid": 66354,
+        "train&test": 24217,
+        "valid&test": 9214
+      },
+      "per_split": {
+        "train": {
+          "items": 15863,
+          "items_in_cross_split_near_dup": 6309,
+          "share": 0.3977
+        },
+        "valid": {
+          "items": 6101,
+          "items_in_cross_split_near_dup": 2392,
+          "share": 0.3921,
+          "items_linked_to_ref": 2392,
+          "share_linked_to_ref": 0.3921
+        },
+        "test": {
+          "items": 2443,
+          "items_in_cross_split_near_dup": 2443,
+          "share": 1.0,
+          "items_linked_to_ref": 2443,
+          "share_linked_to_ref": 1.0
+        }
+      },
+      "largest_component": 4160
+    },
+    "nearest_ref": {
+      "test": {
+        "images": 2443,
+        "shares": {
+          "4": 1.0,
+          "6": 1.0,
+          "8": 1.0,
+          "10": 1.0,
+          "12": 1.0
+        },
+        "median_nearest": 0
+      },
+      "valid": {
+        "images": 6101,
+        "shares": {
+          "4": 0.1841,
+          "6": 0.2793,
+          "8": 0.3776,
+          "10": 0.4914,
+          "12": 0.6186
+        },
+        "median_nearest": 11
+      }
+    },
+    "recommended_groups": {
+      "rule": "union(radiograph, sha256, dhash<=8)",
+      "n_groups": 2,
+      "largest_group": 24307,
+      "n_singleton_groups": 0,
+      "n_groups_spanning_official_splits": 2
+    }
+  }
+}

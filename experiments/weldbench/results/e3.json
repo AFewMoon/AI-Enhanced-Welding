@@ -1,0 +1,336 @@
+{
+  "synthetic": true,
+  "generator": "welding-style X-ray: base gradient + seam band + gaussian grain + 2-4 dark defects",
+  "images": 40,
+  "side": 512,
+  "folds": 10,
+  "grid": {
+    "min": 0.05,
+    "max": 0.95,
+    "points": 91
+  },
+  "contrast_levels": [
+    1.0,
+    0.7,
+    0.45,
+    0.3
+  ],
+  "levels": [
+    {
+      "contrast": 1.0,
+      "naive_otsu": {
+        "dice_mean": 0.0348,
+        "threshold_mean": 0.697
+      },
+      "band_otsu": {
+        "dice_mean": 0.2998
+      },
+      "tophat_otsu": {
+        "dice_mean": 0.1674
+      },
+      "loo": {
+        "dice_mean": 1.0,
+        "dice_std": 0.0,
+        "dice_min": 1.0,
+        "dice_max": 1.0,
+        "folds": [
+          {
+            "fold": 1,
+            "threshold": 0.3,
+            "dice_held_out": 1.0
+          },
+          {
+            "fold": 2,
+            "threshold": 0.3,
+            "dice_held_out": 1.0
+          },
+          {
+            "fold": 3,
+            "threshold": 0.3,
+            "dice_held_out": 1.0
+          },
+          {
+            "fold": 4,
+            "threshold": 0.3,
+            "dice_held_out": 1.0
+          },
+          {
+            "fold": 5,
+            "threshold": 0.3,
+            "dice_held_out": 1.0
+          },
+          {
+            "fold": 6,
+            "threshold": 0.3,
+            "dice_held_out": 1.0
+          },
+          {
+            "fold": 7,
+            "threshold": 0.3,
+            "dice_held_out": 1.0
+          },
+          {
+            "fold": 8,
+            "threshold": 0.3,
+            "dice_held_out": 1.0
+          },
+          {
+            "fold": 9,
+            "threshold": 0.3,
+            "dice_held_out": 1.0
+          },
+          {
+            "fold": 10,
+            "threshold": 0.3,
+            "dice_held_out": 1.0
+          }
+        ]
+      },
+      "oracle": {
+        "dice_mean": 1.0,
+        "threshold_min": 0.2,
+        "threshold_max": 0.3
+      },
+      "spread_naive_to_oracle": 0.9652,
+      "protocol_gap": 0.0,
+      "defect_area_share": 0.006
+    },
+    {
+      "contrast": 0.7,
+      "naive_otsu": {
+        "dice_mean": 0.0348,
+        "threshold_mean": 0.697
+      },
+      "band_otsu": {
+        "dice_mean": 0.0439
+      },
+      "tophat_otsu": {
+        "dice_mean": 0.1093
+      },
+      "loo": {
+        "dice_mean": 0.9994,
+        "dice_std": 0.0003,
+        "dice_min": 0.9987,
+        "dice_max": 0.9997,
+        "folds": [
+          {
+            "fold": 1,
+            "threshold": 0.38,
+            "dice_held_out": 0.9987
+          },
+          {
+            "fold": 2,
+            "threshold": 0.38,
+            "dice_held_out": 0.9996
+          },
+          {
+            "fold": 3,
+            "threshold": 0.38,
+            "dice_held_out": 0.9995
+          },
+          {
+            "fold": 4,
+            "threshold": 0.38,
+            "dice_held_out": 0.9996
+          },
+          {
+            "fold": 5,
+            "threshold": 0.38,
+            "dice_held_out": 0.9995
+          },
+          {
+            "fold": 6,
+            "threshold": 0.38,
+            "dice_held_out": 0.9997
+          },
+          {
+            "fold": 7,
+            "threshold": 0.38,
+            "dice_held_out": 0.9995
+          },
+          {
+            "fold": 8,
+            "threshold": 0.38,
+            "dice_held_out": 0.9992
+          },
+          {
+            "fold": 9,
+            "threshold": 0.38,
+            "dice_held_out": 0.9993
+          },
+          {
+            "fold": 10,
+            "threshold": 0.38,
+            "dice_held_out": 0.9996
+          }
+        ]
+      },
+      "oracle": {
+        "dice_mean": 0.9995,
+        "threshold_min": 0.32,
+        "threshold_max": 0.39
+      },
+      "spread_naive_to_oracle": 0.9648,
+      "protocol_gap": 0.0001,
+      "defect_area_share": 0.006
+    },
+    {
+      "contrast": 0.45,
+      "naive_otsu": {
+        "dice_mean": 0.0348,
+        "threshold_mean": 0.698
+      },
+      "band_otsu": {
+        "dice_mean": 0.0407
+      },
+      "tophat_otsu": {
+        "dice_mean": 0.0936
+      },
+      "loo": {
+        "dice_mean": 0.9383,
+        "dice_std": 0.0136,
+        "dice_min": 0.9163,
+        "dice_max": 0.9622,
+        "folds": [
+          {
+            "fold": 1,
+            "threshold": 0.43,
+            "dice_held_out": 0.9232
+          },
+          {
+            "fold": 2,
+            "threshold": 0.43,
+            "dice_held_out": 0.9385
+          },
+          {
+            "fold": 3,
+            "threshold": 0.43,
+            "dice_held_out": 0.9362
+          },
+          {
+            "fold": 4,
+            "threshold": 0.43,
+            "dice_held_out": 0.9622
+          },
+          {
+            "fold": 5,
+            "threshold": 0.43,
+            "dice_held_out": 0.9426
+          },
+          {
+            "fold": 6,
+            "threshold": 0.43,
+            "dice_held_out": 0.9541
+          },
+          {
+            "fold": 7,
+            "threshold": 0.43,
+            "dice_held_out": 0.9407
+          },
+          {
+            "fold": 8,
+            "threshold": 0.43,
+            "dice_held_out": 0.941
+          },
+          {
+            "fold": 9,
+            "threshold": 0.43,
+            "dice_held_out": 0.928
+          },
+          {
+            "fold": 10,
+            "threshold": 0.43,
+            "dice_held_out": 0.9163
+          }
+        ]
+      },
+      "oracle": {
+        "dice_mean": 0.9441,
+        "threshold_min": 0.41,
+        "threshold_max": 0.44
+      },
+      "spread_naive_to_oracle": 0.9093,
+      "protocol_gap": 0.0058,
+      "defect_area_share": 0.006
+    },
+    {
+      "contrast": 0.3,
+      "naive_otsu": {
+        "dice_mean": 0.0347,
+        "threshold_mean": 0.699
+      },
+      "band_otsu": {
+        "dice_mean": 0.0389
+      },
+      "tophat_otsu": {
+        "dice_mean": 0.0853
+      },
+      "loo": {
+        "dice_mean": 0.5886,
+        "dice_std": 0.0474,
+        "dice_min": 0.5069,
+        "dice_max": 0.659,
+        "folds": [
+          {
+            "fold": 1,
+            "threshold": 0.48,
+            "dice_held_out": 0.5069
+          },
+          {
+            "fold": 2,
+            "threshold": 0.48,
+            "dice_held_out": 0.6006
+          },
+          {
+            "fold": 3,
+            "threshold": 0.48,
+            "dice_held_out": 0.573
+          },
+          {
+            "fold": 4,
+            "threshold": 0.48,
+            "dice_held_out": 0.659
+          },
+          {
+            "fold": 5,
+            "threshold": 0.48,
+            "dice_held_out": 0.5995
+          },
+          {
+            "fold": 6,
+            "threshold": 0.48,
+            "dice_held_out": 0.6302
+          },
+          {
+            "fold": 7,
+            "threshold": 0.48,
+            "dice_held_out": 0.6212
+          },
+          {
+            "fold": 8,
+            "threshold": 0.48,
+            "dice_held_out": 0.6065
+          },
+          {
+            "fold": 9,
+            "threshold": 0.48,
+            "dice_held_out": 0.5684
+          },
+          {
+            "fold": 10,
+            "threshold": 0.48,
+            "dice_held_out": 0.521
+          }
+        ]
+      },
+      "oracle": {
+        "dice_mean": 0.6103,
+        "threshold_min": 0.46,
+        "threshold_max": 0.48
+      },
+      "spread_naive_to_oracle": 0.5755,
+      "protocol_gap": 0.0217,
+      "defect_area_share": 0.006
+    }
+  ]
+}

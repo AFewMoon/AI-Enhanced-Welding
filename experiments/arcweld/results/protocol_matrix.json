@@ -1,0 +1,396 @@
+{
+  "dataset": "metal-arc-welding",
+  "models": [
+    "logreg",
+    "hist_gbdt",
+    "cnn_1d",
+    "tcn",
+    "transformer",
+    "resnet1d"
+  ],
+  "matrix": {
+    "logreg": {
+      "A_official": {
+        "macro_f1": 0.71337,
+        "balanced_accuracy": 0.73012,
+        "n_splits": 1,
+        "note": "single official run split; baseline.json"
+      },
+      "run_cv5": {
+        "macro_f1": 0.74327,
+        "macro_f1_std": 0.03928,
+        "balanced_accuracy": 0.7471,
+        "n_splits": 5,
+        "leak": 0.0
+      },
+      "repeated_run5": {
+        "macro_f1": 0.6938,
+        "macro_f1_std": 0.12066,
+        "macro_f1_min": 0.55292,
+        "macro_f1_max": 0.91841,
+        "balanced_accuracy": 0.72805,
+        "n_splits": 5,
+        "leak": 0.0
+      },
+      "B_random_cycle": {
+        "macro_f1": 0.77261,
+        "balanced_accuracy": 0.77244,
+        "n_splits": 1,
+        "leak": 1.0,
+        "note": "baseline.json"
+      }
+    },
+    "hist_gbdt": {
+      "A_official": {
+        "macro_f1": 0.69662,
+        "balanced_accuracy": 0.69355,
+        "n_splits": 1,
+        "note": "single official run split; baseline.json"
+      },
+      "run_cv5": {
+        "macro_f1": 0.6829,
+        "macro_f1_std": 0.07234,
+        "balanced_accuracy": 0.68613,
+        "n_splits": 5,
+        "leak": 0.0
+      },
+      "repeated_run5": {
+        "macro_f1": 0.60989,
+        "macro_f1_std": 0.15195,
+        "macro_f1_min": 0.40977,
+        "macro_f1_max": 0.85885,
+        "balanced_accuracy": 0.64705,
+        "n_splits": 5,
+        "leak": 0.0
+      },
+      "B_random_cycle": {
+        "macro_f1": 0.83933,
+        "balanced_accuracy": 0.83924,
+        "n_splits": 1,
+        "leak": 1.0,
+        "note": "baseline.json"
+      }
+    },
+    "cnn_1d": {
+      "A_official": {
+        "macro_f1": 0.72889,
+        "balanced_accuracy": 0.73544,
+        "n_splits": 1,
+        "note": "single official run split; baseline.json"
+      },
+      "run_cv5": {
+        "macro_f1": 0.66346,
+        "macro_f1_std": 0.05382,
+        "balanced_accuracy": 0.66863,
+        "n_splits": 5,
+        "leak": 0.0
+      },
+      "repeated_run5": {
+        "macro_f1": 0.60124,
+        "macro_f1_std": 0.14675,
+        "balanced_accuracy": 0.64802,
+        "n_splits": 5,
+        "leak": 0.0
+      },
+      "B_random_cycle": {
+        "macro_f1": 0.83206,
+        "balanced_accuracy": 0.83357,
+        "n_splits": 1,
+        "leak": 1.0,
+        "note": "baseline.json"
+      }
+    },
+    "tcn": {
+      "A_official": {
+        "macro_f1": 0.72946,
+        "balanced_accuracy": 0.7306,
+        "n_splits": 1,
+        "note": "single official run split; deep.json"
+      },
+      "run_cv5": {
+        "macro_f1": 0.6936,
+        "macro_f1_std": 0.07647,
+        "balanced_accuracy": 0.69731,
+        "n_splits": 5,
+        "leak": 0.0
+      },
+      "repeated_run5": {
+        "macro_f1": 0.60022,
+        "macro_f1_std": 0.14572,
+        "balanced_accuracy": 0.63899,
+        "n_splits": 5,
+        "leak": 0.0
+      },
+      "B_random_cycle": {
+        "macro_f1": 0.84079,
+        "macro_f1_std": 0.0,
+        "balanced_accuracy": 0.84093,
+        "n_splits": 1,
+        "leak": 1.0
+      }
+    },
+    "transformer": {
+      "A_official": {
+        "macro_f1": 0.73007,
+        "balanced_accuracy": 0.7309,
+        "n_splits": 1,
+        "note": "single official run split; deep.json"
+      },
+      "run_cv5": {
+        "macro_f1": 0.67635,
+        "macro_f1_std": 0.09025,
+        "balanced_accuracy": 0.67958,
+        "n_splits": 5,
+        "leak": 0.0
+      },
+      "repeated_run5": {
+        "macro_f1": 0.61396,
+        "macro_f1_std": 0.15636,
+        "balanced_accuracy": 0.6492,
+        "n_splits": 5,
+        "leak": 0.0
+      },
+      "B_random_cycle": {
+        "macro_f1": 0.83372,
+        "macro_f1_std": 0.0,
+        "balanced_accuracy": 0.83307,
+        "n_splits": 1,
+        "leak": 1.0
+      }
+    },
+    "resnet1d": {
+      "A_official": {
+        "macro_f1": 0.74666,
+        "balanced_accuracy": 0.75067,
+        "n_splits": 1,
+        "note": "single official run split; deep.json"
+      },
+      "run_cv5": {
+        "macro_f1": 0.6823,
+        "macro_f1_std": 0.06992,
+        "balanced_accuracy": 0.68597,
+        "n_splits": 5,
+        "leak": 0.0
+      },
+      "repeated_run5": {
+        "macro_f1": 0.59813,
+        "macro_f1_std": 0.14376,
+        "balanced_accuracy": 0.63861,
+        "n_splits": 5,
+        "leak": 0.0
+      },
+      "B_random_cycle": {
+        "macro_f1": 0.85793,
+        "macro_f1_std": 0.0,
+        "balanced_accuracy": 0.85784,
+        "n_splits": 1,
+        "leak": 1.0
+      }
+    }
+  },
+  "rankings": {
+    "A_official": {
+      "scores": {
+        "logreg": 0.71337,
+        "hist_gbdt": 0.69662,
+        "cnn_1d": 0.72889,
+        "tcn": 0.72946,
+        "transformer": 0.73007,
+        "resnet1d": 0.74666
+      },
+      "ranking": [
+        "resnet1d",
+        "transformer",
+        "tcn",
+        "cnn_1d",
+        "logreg",
+        "hist_gbdt"
+      ]
+    },
+    "run_cv5": {
+      "scores": {
+        "logreg": 0.74327,
+        "hist_gbdt": 0.6829,
+        "cnn_1d": 0.66346,
+        "tcn": 0.6936,
+        "transformer": 0.67635,
+        "resnet1d": 0.6823
+      },
+      "ranking": [
+        "logreg",
+        "tcn",
+        "hist_gbdt",
+        "resnet1d",
+        "transformer",
+        "cnn_1d"
+      ]
+    },
+    "repeated_run5": {
+      "scores": {
+        "logreg": 0.6938,
+        "hist_gbdt": 0.60989,
+        "cnn_1d": 0.60124,
+        "tcn": 0.60022,
+        "transformer": 0.61396,
+        "resnet1d": 0.59813
+      },
+      "ranking": [
+        "logreg",
+        "transformer",
+        "hist_gbdt",
+        "cnn_1d",
+        "tcn",
+        "resnet1d"
+      ]
+    },
+    "B_random_cycle": {
+      "scores": {
+        "logreg": 0.77261,
+        "hist_gbdt": 0.83933,
+        "cnn_1d": 0.83206,
+        "tcn": 0.84079,
+        "transformer": 0.83372,
+        "resnet1d": 0.85793
+      },
+      "ranking": [
+        "resnet1d",
+        "tcn",
+        "hist_gbdt",
+        "transformer",
+        "cnn_1d",
+        "logreg"
+      ]
+    }
+  },
+  "rank_flips": {
+    "A_vs_repeated_run5": {
+      "n_models": 6,
+      "n_pairs": 15,
+      "concordant": 4,
+      "discordant": 11,
+      "kendall_tau": -0.467,
+      "flipped_pairs": [
+        [
+          "logreg",
+          "cnn_1d"
+        ],
+        [
+          "logreg",
+          "tcn"
+        ],
+        [
+          "logreg",
+          "transformer"
+        ],
+        [
+          "logreg",
+          "resnet1d"
+        ],
+        [
+          "hist_gbdt",
+          "cnn_1d"
+        ],
+        [
+          "hist_gbdt",
+          "tcn"
+        ],
+        [
+          "hist_gbdt",
+          "resnet1d"
+        ],
+        [
+          "cnn_1d",
+          "tcn"
+        ],
+        [
+          "cnn_1d",
+          "resnet1d"
+        ],
+        [
+          "tcn",
+          "resnet1d"
+        ],
+        [
+          "transformer",
+          "resnet1d"
+        ]
+      ]
+    },
+    "A_vs_run_cv5": {
+      "n_models": 6,
+      "n_pairs": 15,
+      "concordant": 6,
+      "discordant": 9,
+      "kendall_tau": -0.2,
+      "flipped_pairs": [
+        [
+          "logreg",
+          "cnn_1d"
+        ],
+        [
+          "logreg",
+          "tcn"
+        ],
+        [
+          "logreg",
+          "transformer"
+        ],
+        [
+          "logreg",
+          "resnet1d"
+        ],
+        [
+          "hist_gbdt",
+          "cnn_1d"
+        ],
+        [
+          "hist_gbdt",
+          "transformer"
+        ],
+        [
+          "hist_gbdt",
+          "resnet1d"
+        ],
+        [
+          "tcn",
+          "transformer"
+        ],
+        [
+          "tcn",
+          "resnet1d"
+        ]
+      ]
+    },
+    "A_vs_B_random_cycle": {
+      "n_models": 6,
+      "n_pairs": 15,
+      "concordant": 11,
+      "discordant": 4,
+      "kendall_tau": 0.467,
+      "flipped_pairs": [
+        [
+          "logreg",
+          "hist_gbdt"
+        ],
+        [
+          "hist_gbdt",
+          "cnn_1d"
+        ],
+        [
+          "hist_gbdt",
+          "transformer"
+        ],
+        [
+          "tcn",
+          "transformer"
+        ]
+      ]
+    }
+  },
+  "notes": [
+    "A_official：官方单一 run 级划分（52/8/8 run）；deep 模型 5 seeds 平均，logreg/HGB 单次拟合。",
+    "run_cv5：5 折 run-level CV（与 deep.py 相同折）；每折 1 seed。",
+    "repeated_run5：5 次替代 run 级划分（seed 100–104，8/8 run 划分，与官方同规模、run 泄漏=0）；每划分 1 seed。",
+    "B_random_cycle：随机 cycle 80/10/10（seed 0），测试 cycle 的 run 100% 在 train 中出现（见 leakbench/results/maw/audit.json）。"
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "features": "64x64 gray",
+  "k": 5,
+  "train": {
+    "images": 1619,
+    "class_counts": [
+      446,
+      763,
+      410
+    ]
+  },
+  "splits": {
+    "valid": {
+      "images": 283,
+      "accuracy_all": 0.5265,
+      "accuracy_leaked": 0.5411,
+      "accuracy_clean": 0.4615,
+      "n_leaked": 231,
+      "n_clean": 52,
+      "same_family_top1": 0.5583,
+      "nearest_distance_median": {
+        "leaked": 36.28,
+        "clean": 97.23
+      },
+      "per_class": {
+        "Bad Weld": {
+          "support": 73,
+          "recall": 0.6712
+        },
+        "Good Weld": {
+          "support": 134,
+          "recall": 0.5373
+        },
+        "Defect": {
+          "support": 76,
+          "recall": 0.3684
+        }
+      }
+    },
+    "test": {
+      "images": 126,
+      "accuracy_all": 0.5714,
+      "accuracy_leaked": 0.6364,
+      "accuracy_clean": 0.3333,
+      "n_leaked": 99,
+      "n_clean": 27,
+      "same_family_top1": 0.5873,
+      "nearest_distance_median": {
+        "leaked": 6.0,
+        "clean": 109.52
+      },
+      "per_class": {
+        "Bad Weld": {
+          "support": 42,
+          "recall": 0.5952
+        },
+        "Good Weld": {
+          "support": 62,
+          "recall": 0.629
+        },
+        "Defect": {
+          "support": 22,
+          "recall": 0.3636
+        }
+      }
+    }
+  },
+  "pairs": [
+    {
+      "split": "valid",
+      "query": "Good-Welding-images_22_jpeg_jpg.rf.318c9d57367dca722350fe8d63b44591.jpg",
+      "query_label": "Good Weld",
+      "mate": "Good-Welding-images_22_jpeg.rf.96f21783d77da336e9ce6492e9b9cf2f.jpg",
+      "mate_label": "Good Weld",
+      "same_family": true
+    },
+    {
+      "split": "valid",
+      "query": "Good-Welding-images_47_jpeg.rf.ac708f7ce59708ffaacf92787a0454c4.jpg",
+      "query_label": "Good Weld",
+      "mate": "Good-Welding-images_47_jpeg_jpg.rf.6250ded0586d8c55d907d2660ba2d689.jpg",
+      "mate_label": "Good Weld",
+      "same_family": true
+    },
+    {
+      "split": "valid",
+      "query": "Good-Welding-images_4_jpeg.rf.986518c5eb56613a41d71ac3dbd308bb.jpg",
+      "query_label": "Good Weld",
+      "mate": "Good-Welding-images_4_jpeg_jpg.rf.93140739eed69282794f7a0453cd4a28.jpg",
+      "mate_label": "Good Weld",
+      "same_family": true
+    },
+    {
+      "split": "test",
+      "query": "Good-Welding-images_23_jpeg_jpg.rf.fdf50352e3c124ff6edab3e96257a040.jpg",
+      "query_label": "Good Weld",
+      "mate": "Good-Welding-images_23_jpeg.rf.440302d9dc71d786c8c53959425b9e17.jpg",
+      "mate_label": "Good Weld",
+      "same_family": true
+    },
+    {
+      "split": "test",
+      "query": "Good-Welding-images_28_png.rf.503eeed161b61cf8ec218b1c17440787.jpg",
+      "query_label": "Good Weld",
+      "mate": "Good-Welding-images_28_png_jpg.rf.731d3f7abe126466bf829652bbbb5bf4.jpg",
+      "mate_label": "Good Weld",
+      "same_family": true
+    },
+    {
+      "split": "test",
+      "query": "SampleV1_1_mp4-1_jpg.rf.3f50c974a91c4e6348dd49491f06def8.jpg",
+      "query_label": "Defect",
+      "mate": "SampleV1_2_mp4-1_jpg.rf.3362515a6da7859a53aa1cc4de0d07ab.jpg",
+      "mate_label": "Good Weld",
+      "same_family": false
+    }
+  ]
+}
