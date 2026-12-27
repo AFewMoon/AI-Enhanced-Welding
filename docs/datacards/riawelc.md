@@ -39,7 +39,7 @@
 - **推荐报告协议**：
   1. `radiograph-grouped 5-fold`：按 109 个底片曝光分组，同底片绝不跨折（每折 ~4,880 图；3 个划分种子）；
   2. `plate-grouped 5-fold`（更严）：按 29 块试板分组（同试板所有曝光不可见）。
-- 冻结 ResNet-18（ImageNet-1K）+ 逻辑回归探针：official→test Acc 98.4% vs radiograph-grouped 89.2%（3 seed 均值）vs plate-grouped 79.6%；裂纹 CR 召回 97.1% → 87.1% → 66.2%。
+- 冻结 ResNet-18（ImageNet-1K）+ 逻辑回归探针：official→test Acc 98.4% vs radiograph-grouped 89.1±0.1%（3 seed 均值）vs plate-grouped 79.6±0.0%；Macro-F1 98.4 → 88.5 → 79.0；PR-AUC 99.8 → 93.0 → 78.7；裂纹 CR 召回 97.1% → 87.1% → 66.2%。
 - **结论：官方 test 分数主要反映训练集精确拷贝，不能作为泛化成绩报告。**
 
 ## 5. 已知问题 / 禁止事项

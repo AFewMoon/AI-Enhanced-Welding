@@ -33,7 +33,7 @@
 | radiograph-grouped 5 折（3 seed 均值 pooled OOF） | 89.1±0.1 | 88.5±0.1 | 88.7±0.1 | 93.0±0.1 | 87.1 / 80.0 / 95.1 / 92.8（seed0） |
 | plate-grouped 5 折（3 seed 均值 pooled OOF） | 79.6±0.0 | 79.0±0.0 | 79.7±0.0 | 78.7±0.0 | 66.2 / 68.4 / 95.6 / 88.5（seed0） |
 
-- Δ（official − radiograph-grouped，3 seed 均值）：Acc **+9.3 pp**，Macro-F1 **+9.8 pp**，PR-AUC **+6.8 pp**；Δ（official − plate-grouped）：Acc **+18.8 pp** / Macro-F1 **+19.4 pp** / PR-AUC **+21.1 pp**。
+- Δ（official − radiograph-grouped，3 seed 均值）：Acc **+9.3 pp**，Macro-F1 **+9.85 pp**，PR-AUC **+6.8 pp**；Δ（official − plate-grouped）：Acc **+18.8 pp** / Macro-F1 **+19.4 pp** / PR-AUC **+21.1 pp**。
 - 底片簇 bootstrap 95% CI：official test Acc [97.75, 99.02]%、Macro-F1 [97.62, 98.95]%、PR-AUC [99.57, 99.90]%；radiograph-grouped（seed0）Acc [86.92, 91.27]%、Macro-F1 [86.17, 90.43]%、PR-AUC [90.36, 94.88]%；plate-grouped（seed0）Acc [72.86, 85.36]%。
 - 划分种子稳健性：radiograph 3 seed pooled OOF 的 sd ≤0.11 pp；plate 3 seed pooled OOF 完全一致（sd=0.0，确定性 lbfgs + 全库每图恰被预测一次的 pooled 口径对折分配不敏感）。
 - 逐类看：ND 几乎不受影响（99.8→95.1→95.6），**CR（裂纹）从 97.1% 掉到 66.2%、LP 从 98.9% 掉到 68.4%** —— 泄漏掩盖的正是稀有/难类。
@@ -49,19 +49,20 @@ macro-F1（均值±sd；A 官方为 deep 模型 5 seed 均值 / logreg、HGB 单
 | logreg | 0.713 | 0.743±0.039 | 0.694±0.121 | 0.773 |
 | hist_gbdt | 0.697 | 0.683±0.072 | 0.610±0.152 | 0.839 |
 | cnn_1d | 0.729 | 0.663±0.054 | 0.601±0.147 | 0.832 |
-| tcn | 0.729 | 0.694±0.076 | 0.600±0.146 | 待补 |
-| transformer | 0.730 | 0.676±0.090 | 0.614±0.156 | 待补 |
-| resnet1d | 0.747 | 0.682±0.070 | 0.598±0.144 | 待补 |
+| tcn | 0.729 | 0.694±0.076 | 0.600±0.146 | 0.841 |
+| transformer | 0.730 | 0.676±0.090 | 0.614±0.156 | 0.834 |
+| resnet1d | 0.747 | 0.682±0.070 | 0.598±0.144 | 0.858 |
 
-- **单一划分的抽样方差主导**：同一模型跨 5 次合法 run 划分的 sd 高达 0.12–0.16（logreg 0.553–0.918、HGB 0.410–0.859），远大于通常报告的"泄漏虚高"；官方 A 的排名（resnet1d > transformer > tcn > cnn_1d > logreg > HGB）与重复 run 划分（logreg > transformer > HGB > cnn_1d > tcn > resnet1d）几乎反转：**Kendall τ = −0.467，15 对中 11 对翻转**；A vs run_cv5 τ = −0.2（9/15 翻转）；A vs B（3 模型共有）τ = −0.333。
-- **泄漏效应（B vs clean）**：logreg 0.773 vs 0.694（+11.4%）、HGB 0.839 vs 0.610（+37.6%）、CNN 0.832 vs 0.601（+38.4%）；且 A 本身比 clean 均值高 +3%~+21%，说明官方单划分也偏乐观（未计入虚高，属保守估计）。
-- 待补：深度模型（tcn/transformer/resnet1d）在协议 B 上的验证（`deep_repeats.py --part protocol_b --b-seeds 0`，待 E3 结束后跑），跑完重跑 `protocol_matrix_summary.py` 刷新本表与图。
+- **单一划分的抽样方差主导**：同一模型跨 5 次合法 run 划分的 sd 高达 0.12–0.16（logreg 0.553–0.918、HGB 0.410–0.859），远大于通常报告的"泄漏虚高"；官方 A 的排名（resnet1d > transformer > tcn > cnn_1d > logreg > HGB）与重复 run 划分（logreg > transformer > HGB > cnn_1d > tcn > resnet1d）几乎反转：**Kendall τ = −0.467，15 对中 11 对翻转**；A vs run_cv5 τ = −0.2（9/15 翻转）；A vs B τ = +0.467（4/15 翻转）；B vs 重复 run 划分 τ = −0.733（13/15 翻转）。
+- **泄漏效应（B vs clean）**：6 个模型 macro-F1 提高 +7.9 至 +26.0 pp（相对 +11.4% 至 +43.4%）：logreg 0.773 vs 0.694（+11.4%）、HGB 0.839 vs 0.610（+37.6%）、CNN 0.832 vs 0.601（+38.4%）、TCN 0.841 vs 0.600（+40.1%）、Transformer 0.834 vs 0.614（+35.8%）、ResNet-1D 0.858 vs 0.598（+43.4%）；A 本身比 repeated clean 均值高 0.020–0.149 macro-F1，说明官方单划分也偏乐观。
+- **E5 已完成（2026-12-27）**：深度模型协议 B 已补齐（`deep_repeats.py --part protocol_b --b-seeds 0`），`protocol_matrix_summary.py` 已重生成 `protocol_matrix.json` 与 `fig8_protocol_forest.png`；论文 Table 7 / Fig. 5 即基于此版本。
 
-## 4. E6 — 剂量-反应（真实数据汇总，暂定版）
+## 4. E6 — 暴露量与分数虚高（最终 12 点版）
 
-`dose_response.json` / `fig9_dose_response.png`：横轴=泄漏暴露量（测试集中与训练同主家族的样本占比），纵轴=归一化虚高 Δ%（以及天花板校正的 headroom recovery = Δpp/(100−clean)）。当前 HF 仅 yolo11n 一个模型达到 5+5 seeds 齐（其余 3 个模型待 E3 补齐），n=6 个点：HF yolo11n（exposure 0.452，Δ% +80.2，headroom 14.5%）、RIAWELC acc/F1（exposure 1.0，Δ% +10.4/+11.1，headroom 85.6/86.3%）、MAW logreg/HGB/CNN（exposure 1.0，Δ% +11.4/+37.6/+38.4，headroom 25.8/58.7/57.9%）。观察：不同任务/模型/指标下虚高幅度差异大，不能用单一线性关系概括——暴露量相同（1.0）时 headroom 从 26% 到 86% 不等，表观相关（headroom ρ=0.655，p≈0.16）不显著且被数据集混杂；**E6 的结论应按"量级与异质性"写，而非强因果斜率**，因果证据留给合成沙盘（可选）。E3 完成后自动重跑补齐 4 个 HF 点。
+`dose_response.json` / `fig9_dose_response.png`（新图在论文中为 `paper/figures/fig6_exposure_inflation.png`）：横轴=泄漏暴露量（测试集中与训练同主家族的样本占比；HF-OD 0.4524，RIAWELC 与 MAW 随机 cycle 为 1.0），纵轴=原始相对虚高 Δ% 与天花板校正的 headroom recovery = Δpp/(100−clean)。最终 n=12 个点：HF 4 个 YOLO 模型（Δ% 80.2/97.4/68.7/145.7，headroom 14.5/15.6/17.2/24.7%）、RIAWELC acc/F1（Δ% +10.4/+11.1，headroom 85.6/86.3%）、MAW 6 个模型（Δ% +11.4/+37.6/+38.4/+40.1/+35.8/+43.4，headroom 25.8/58.7/57.9/60.3/57.0/64.7%）。Spearman：headroom ρ=0.819（p≈0.0011），raw Δ% ρ=−0.819（同样 p，天花板效应）；但注意暴露量只有两个取值且同数据集点不独立，**这是两水平之间的排序关联而非剂量-反应斜率**；同一暴露量 1.0 下 headroom 从 25.8% 到 86.3% 不等，说明暴露量不能单独决定虚高幅度。论文按"量级与异质性 + 描述性 rank association"写，因果证据依赖 §5 的协议干预。
 
-## 5. 下一步（按计划）
+## 5. 当前状态（2026-12-27）
 
-- E3：后台 `--resume` 续跑剩余 21 个 run（families 9 + random_item 12），完成后跑 `analyze_seeds.py`（多种子 mean±sd、组 bootstrap CI、排序翻转概率）。
-- E5：补协议 B 深度模型 + 重跑汇总；E6 重跑；E7 补 ML Reproducibility Checklist / Broader Impact / COI 草稿与发布清单；写稿（#5）。
+- E1–E6 全部完成；E7 发布包已以 GPL-3.0-only 推送至 https://github.com/AFewMoon/AI-Enhanced-Welding （main 分支，作者署名 Zeng Zirui）；数据卡/投稿材料已同步。
+- 论文初稿：`paper/main.pdf`（26 页，DMLR preprint 模板，正文 pp. 1–21 + 参考文献 + 附录 A–D），源文件 `paper/main.tex`、`paper/references.bib`、`paper/figures/`；未决项见 `paper/submission_todo.md`。
+- 未做/待办：作者单位与邮箱、导师确认、COI/基金确认、GitHub release tag + Zenodo DOI、OpenReview 建档与 2027-02-05 前提交；可选加强（E4 端到端微调、E2 第二标注者、合成 dose–response 沙盘）。

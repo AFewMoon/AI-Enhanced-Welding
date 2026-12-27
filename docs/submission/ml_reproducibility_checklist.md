@@ -8,9 +8,9 @@
 | 项 | 状态 | 说明 / 证据 |
 |---|---|---|
 | 论文包含理论结果并给出证明？ | NA | 纯实证/测量学研究 |
-| 代码、数据、补充材料可访问，且含复现全部结果的脚本与文档？ | 🟡 | 代码与结果在本地仓库；发布 GitHub + Zenodo DOI 后 ✅；`docs/reproducibility.md` 逐实验给命令 |
-| 说明复现全部结果所需的总计算量与时间？ | ✅ | `docs/reproducibility.md` §5：E3 约 20+ GPU·h；E4 特征 148 s + 探针 5 min；E5 约 50 min；E1 3 min |
-| 给出复现的许可证？ | 🟡 | 代码计划 MIT/Apache-2.0（待定）；数据依原许可，见 `docs/datacards/README.md` |
+| 代码、数据、补充材料可访问，且含复现全部结果的脚本与文档？ | ✅ | 代码/结果/数据卡已以 GPL-3.0-only 发布于 https://github.com/AFewMoon/AI-Enhanced-Welding ；Zenodo DOI 与 release tag 待补；`docs/reproducibility.md` 逐实验给命令；不重分发原始数据（仅哈希/划分 ID） |
+| 说明复现全部结果所需的总计算量与时间？ | ✅ | `docs/reproducibility.md` §5 与论文 Appendix D：E3 约 20+ GPU·h；E4 特征 148 s + 探针 5 min；E5 约 50 min；E1 3 min |
+| 给出复现的许可证？ | ✅ | 代码/结果/文档：GPL-3.0-only（仓库根 `LICENSE`）；数据依原许可，见 `DATA_LICENSE.md` 与 `docs/datacards/README.md` |
 | 提交次优结果/失败案例？ | ✅ | weld-surface 单划分如实列 audit-only；RIAWELC dHash 人工盲评失败（76% "?"）如实写 limitation；MAW 官方 A 偏乐观如实报 |
 
 ## 2. Data
@@ -22,7 +22,7 @@
 | 公开新数据集或说明获取方式？ | ✅ | 不发布新数据；RIAWELC 只发划分 ID/哈希（无 LICENSE，不再分发图像）；GDXray 未纳入 |
 | 给出数据预处理代码与原始数据？ | ✅ | `experiments/leakbench/src/{adapters,core}.py`、`experiments/detbench/src/prepare_data.py`；原始数据 URL 见数据卡 |
 | 数据划分有泄漏风险的控制？ | ✅ | 本文核心贡献：E1 审计（sha256/dHash/家族/run）+ 组级干净划分 + `split_audit.json` 回归断言 |
-| 人工标注/众包细节与标注者一致性？ | 🟡 | E2 为单标注者盲评（作者本人），未见标注者间一致性；写 limitation（`experiments/leakbench/results/E2_SUMMARY.md`） |
+| 人工标注/众包细节与标注者一致性？ | ✅ | E2 为单标注者盲评（作者本人，200 HF + 200 RIAWELC 对，5 个 dHash 距离层）；无标注者间一致性，已在论文 §4/§7 明确列为 limitation |
 
 ## 3. Model
 
@@ -39,14 +39,13 @@
 |---|---|---|
 | 明确随机种子、计算环境、硬件？ | ✅ | `docs/reproducibility.md` §1/§3（种子表 + 硬件）+ `requirements-lock.txt` |
 | 报告均值±标准差或置信区间（多次运行）？ | ✅ | E3 5 seeds + 组 bootstrap；E4 3 split seeds + 400 次簇 bootstrap；E5 5 折 ×5 替代划分；E1 计数精确值 |
-| 说明统计显著性检验？ | 🟡 | 计划在 E3/E4/E5 给出配对 Δ 的 bootstrap CI（`analyze_seeds.py`、`probe.json`）；不作 p 值主张，按效应量与区间报告 |
+| 说明统计显著性检验？ | ✅ | 论文按效应量 + 区间报告：E3 20/20 seed 配对 Δ 均 >0、E4 底片簇 bootstrap 95% CI（400 次）、E5 5 折/5 次替代划分 mean±sd；E6 只报告 Spearman ρ 及置换/渐近 p 并声明其为描述性关联，不作因果显著性主张 |
 | 给出所有基线在同一协议下的对照？ | ✅ | E5 同折同种子全模型矩阵（`protocol_matrix.json`）；E4 official vs radiograph vs plate；E3 official vs families vs random_item |
 | 说明计算基础设施/云服务？ | ✅ | 单卡 RTX 5070 Laptop 8GB（`docs/reproducibility.md`） |
 | 提供实验代码与结果文件？ | ✅ | `experiments/*/results/*`、`deep.csv`、`protocol_matrix.json`、`probe.json`、`dose_response.json` |
 
-## 5. 待办汇总（发布前必须清）
+## 5. 待办汇总（投稿前清）
 
-1. GitHub 仓库初始化 + 清理大文件（`data/` 不进 git；`.gitignore`）；MIT/Apache-2.0 许可文件 + 数据许可对照；Zenodo DOI。
-2. `run_all --smoke`：3–5 分钟从已有结果/小样本重出主表与主图的冒烟脚本（W4 做）。
-3. 作者信息、COI、致谢（见 `coi.md` 占位）。
-4. 写稿阶段在正文§5 报告参数量/推理时间表。
+1. GitHub release tag `v1.0` + Zenodo DOI，并把 DOI 写回 README/论文。
+2. 作者单位、邮箱、ORCID、导师/共作者确认、COI、基金（见 `coi.md` 与 `paper/submission_todo.md`）。
+3. 论文正文已补超参与算力说明（§5、Appendix D）；独立数据卡英文 PDF 可按需由 Appendix B 导出。
