@@ -1,6 +1,6 @@
 # DMLR / OpenReview Submission Sheet
 
-> Prepared 2026-12-27. Rolling deadline: 2027-02-05. Submission portal: OpenReview (search the current DMLR venue/group on OpenReview; single-blind review). Final submission button is to be clicked by the author after reviewing the form.
+> Prepared 2026-12-27. Rolling deadline: 2027-02-05. Submission portal: OpenReview (DMLR; single-blind review). **Submitted 2026-12-27 19:00 CST**: OpenReview Paper #371, forum https://openreview.net/forum?id=SZsX2Ftqvr. The submission form was filled and submitted by the author; OpenReview Author Console confirms the entry under DMLR Authors (0 reviews, No Recommendation).
 
 ## 1. Core metadata
 
@@ -20,6 +20,7 @@
 | Data cards | `paper/data_cards_en.pdf` (6 pages; standalone English data cards) |
 | arXiv | Confirmed by author; ready package `paper/arxiv_submission_source.zip`, metadata `paper/arxiv_submission_metadata.md` |
 | Keywords | data leakage, dataset auditing, evaluation methodology, welding defect detection, radiographic testing, process quality, counterfactual benchmarking |
+| OpenReview submission | Paper #371, forum https://openreview.net/forum?id=SZsX2Ftqvr (submitted 2026-12-27; status: under review) |
 
 ## 2. Abstract (plain text for the form)
 
@@ -61,5 +62,5 @@ Public welding and non-destructive-testing (NDT) datasets are increasingly used 
 - [x] GitHub repository pushed, tag `v1.0.0`, GitHub Release created
 - [x] Zenodo DOI archived and written back: https://doi.org/10.5281/zenodo.25683211 (concept DOI https://doi.org/10.5281/zenodo.25683210; GPL-3.0-only; ORCID verified on record)
 - [x] arXiv source package built and verified (29 pages, no warnings)
-- [ ] arXiv upload/submission (pending arXiv login/endorsement if required)
-- [ ] DMLR OpenReview form filled and final submission clicked by the author
+- [ ] arXiv upload/submission: arXiv account exists for afewmoon@163.com; password-reset e-mail sent 2026-12-27; account registration is blocked temporarily ("410 Registration is blocked temporarily until Dec 28th"); upload pending login/reset
+- [x] DMLR OpenReview form filled and submitted (2026-12-27; Paper #371, https://openreview.net/forum?id=SZsX2Ftqvr)

@@ -1,6 +1,6 @@
 # 作者信息、利益冲突与致谢（独立发表；作者声明已确认）
 
-> 状态：已确认。作者以独立研究者身份发表，公开署名 Zeng Zirui、邮箱 AFewMoon@163.com、ORCID `https://orcid.org/0009-0000-8803-9345`，已写入中英文稿与 CITATION.cff；OpenReview profile：`Zeng_Zirui1`；作者确认无外部资助、无竞争利益，并与 4 个被审计数据集作者/维护者无合作、资助或竞争关系（2026-12-27）；确认投递 arXiv。DMLR 为 single-blind（审稿人可见作者身份，作者不可见审稿人；公开后署名）。
+> 状态：已确认。作者以独立研究者身份发表，公开署名 Zeng Zirui、邮箱 AFewMoon@163.com、ORCID `https://orcid.org/0009-0000-8803-9345`，已写入中英文稿与 CITATION.cff；OpenReview profile：`Zeng_Zirui1`；作者确认无外部资助、无竞争利益，并与 4 个被审计数据集作者/维护者无合作、资助或竞争关系（2026-12-27）；确认投递 arXiv。DMLR 为 single-blind（审稿人可见作者身份，作者不可见审稿人；公开后署名）。DMLR 投稿已于 2026-12-27 提交：Paper #371，https://openreview.net/forum?id=SZsX2Ftqvr。
 
 ## 作者与贡献（CRediT）
 

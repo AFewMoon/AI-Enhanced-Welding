@@ -39,10 +39,12 @@
 - [x] COI / ORCID / 经费确认：作者 2026-12-27 确认无外部资助、无竞争利益、与 4 个被审计数据集作者/维护者无合作/资助/竞争关系；ORCID `0009-0000-8803-9345` 已写入论文作者块与 `CITATION.cff`（`docs/submission/coi.md` 已无 ❓）
 - [x] 发 arXiv：已确认发预印本；`paper/arxiv_submission/`（干净源码，29 页验证无警告）、`paper/arxiv_submission_source.zip`、`paper/arxiv_submission_metadata.md` 已备
 - [x] 摘要首段写明 "data-centric evaluation"，关键词含 dataset audit / data leakage / benchmark evaluation
+- [x] DMLR / OpenReview 投稿已提交（2026-12-27 19:00 CST）：Paper #371，https://openreview.net/forum?id=SZsX2Ftqvr ；Author Console 已显示投稿，0 reviews / No Recommendation
+- [ ] arXiv 上传/提交：账号 afewmoon@163.com 已存在（2026-12-27 已发送密码重置邮件），arXiv 注册页当前提示 “410 Registration is blocked temporarily until Dec 28th”；待登录后上传 `paper/arxiv_submission_source.zip`
 
 ## 5. 待用户确认（不阻塞实验与初稿）
 
 1. ~~作者单位、公开联系邮箱~~（已填：Independent Researcher；AFewMoon@163.com）；~~ORCID~~（已填：`https://orcid.org/0009-0000-8803-9345`）。
 2. ~~是否发 arXiv 及预印本安排~~（作者确认发 arXiv；arXiv 源码包与元数据已备）。
 3. ~~COI 与基金信息~~（作者 2026-12-27 确认：无外部资助、无竞争利益，与数据集作者无合作/资助/竞争关系）。
-4. OpenReview profile 已提供（`Zeng_Zirui1`）；待最终点击提交。
+4. OpenReview profile 已提供（`Zeng_Zirui1`）；DMLR 投稿已于 2026-12-27 提交（Paper #371，https://openreview.net/forum?id=SZsX2Ftqvr）。
