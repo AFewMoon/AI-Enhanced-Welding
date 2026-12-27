@@ -1,6 +1,6 @@
 # 作者信息、利益冲突与致谢（独立发表；作者声明已确认）
 
-> 状态：已确认。作者以独立研究者身份发表，公开署名 Zeng Zirui、邮箱 AFewMoon@163.com、ORCID `https://orcid.org/0009-0000-8803-9345`，已写入中英文稿与 CITATION.cff；OpenReview profile：`Zeng_Zirui1`；作者确认无外部资助、无竞争利益，并与 4 个被审计数据集作者/维护者无合作、资助或竞争关系（2026-12-27）；确认投递 arXiv。DMLR 为 single-blind（审稿人可见作者身份，作者不可见审稿人；公开后署名）。DMLR 投稿已于 2026-12-27 提交：Paper #371，https://openreview.net/forum?id=SZsX2Ftqvr。
+> 状态：已确认。作者以独立研究者身份发表，公开署名 Zeng Zirui、邮箱 AFewMoon@163.com、ORCID `https://orcid.org/0009-0000-8803-9345`，已写入中英文稿与 CITATION.cff；OpenReview profile：`Zeng_Zirui1`；作者确认无外部资助、无竞争利益，并与 4 个被审计数据集作者/维护者无合作、资助或竞争关系（2026-12-27）；确认投递 arXiv。DMLR 为 single-blind（审稿人可见作者身份，作者不可见审稿人；公开后署名）。DMLR 投稿已于 2026-12-27 19:00 CST 提交：Paper #371，https://openreview.net/forum?id=SZsX2Ftqvr ；随后于 2026-12-27 约 21:50 CST（Round 2）与约 22:35 CST（Round 3）提交两次 Revision，最新 PDF 已从 OpenReview 下载核对（29 页，SHA-256 `9d7ee5014bd6234b95ab04ba9aaafcfb1992a701faf737e2f919b4e4a3fc5abd`）。
 
 ## 作者与贡献（CRediT）
 
@@ -23,4 +23,4 @@
 
 ## 数据/代码可用性声明（草稿）
 
-代码、审计结果、数据卡、冻结结果文件与（许可允许的）划分清单/哈希以 GPL-3.0-only 发布于 https://github.com/AFewMoon/AI-Enhanced-Welding ，并归档于 Zenodo：版本 DOI https://doi.org/10.5281/zenodo.25683211 （v1.0.0，2026-12-27；概念 DOI https://doi.org/10.5281/zenodo.25683210）；RIAWELC 仅发布文件哈希与划分 ID；原始数据获取链接见各数据卡。论文有英文母版（`paper/main.pdf`，29 页）与同步中文翻译版（`paper/main_zh.pdf`，25 页），另有独立数据卡 PDF 与 arXiv 源码包。
+代码、审计结果、数据卡、冻结结果文件与（许可允许的）划分清单/哈希以 GPL-3.0-only 发布于 https://github.com/AFewMoon/AI-Enhanced-Welding ；修复后的证据包以 `main` 内容提交 `2fc54a2`（或之后）为准。较早的 Zenodo v1.0.0 快照归档于 https://doi.org/10.5281/zenodo.25683211 （2026-12-27；概念 DOI https://doi.org/10.5281/zenodo.25683210），不包含 Round 2/3 的修正；2026-12-27 复查 Zenodo 未登录且无 API token，未创建新版本/新 DOI。RIAWELC 仅发布文件哈希与划分 ID；原始数据获取链接见各数据卡。论文有英文母版（`paper/main.pdf`）与同步中文翻译版（`paper/main_zh.pdf`），另有独立数据卡 PDF 与 arXiv 源码包。

@@ -9,7 +9,10 @@ repository-code: "https://github.com/AFewMoon/AI-Enhanced-Welding"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25683211"
-    description: "Zenodo archive of version 1.0.0 (concept DOI 10.5281/zenodo.25683210)"
+    description: "Zenodo archive of the earlier version 1.0.0 snapshot (concept DOI 10.5281/zenodo.25683210); predates the Round 2-3 corrections on GitHub main"
+  - type: other
+    value: "https://github.com/AFewMoon/AI-Enhanced-Welding/commit/2fc54a2"
+    description: "Corrected main-branch snapshot (Round 2-3 documentation and result fixes); no separate Zenodo DOI"
 authors:
   - family-names: Zeng
     given-names: Zirui

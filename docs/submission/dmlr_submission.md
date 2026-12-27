@@ -1,6 +1,6 @@
 # DMLR / OpenReview Submission Sheet
 
-> Prepared 2026-12-27. Rolling deadline: 2027-02-05. Submission portal: OpenReview (DMLR; single-blind review). **Submitted 2026-12-27 19:00 CST**: OpenReview Paper #371, forum https://openreview.net/forum?id=SZsX2Ftqvr. The submission form was filled and submitted by the author; OpenReview Author Console confirms the entry under DMLR Authors (0 reviews, No Recommendation).
+> Prepared 2026-12-27. Rolling deadline: 2027-02-05. Submission portal: OpenReview (DMLR; single-blind review). **Submitted 2026-12-27 19:00 CST**: OpenReview Paper #371, forum https://openreview.net/forum?id=SZsX2Ftqvr. The submission form was filled and submitted by the author; OpenReview Author Console confirms the entry under DMLR Authors (0 reviews, No Recommendation). **Revision 1 (Round 2) submitted around 21:50 CST** with the Round 2 corrected `paper/main.pdf`. **Revision 2 (Round 3) submitted 2026-12-27 around 22:35 CST**: uploaded rebuilt `paper/main.pdf` (29 pages; SHA-256 `9d7ee5014bd6234b95ab04ba9aaafcfb1992a701faf737e2f919b4e4a3fc5abd`), updated `Changes Since Last Submission` with R3-01–R3-11 corrections; the PDF downloaded from OpenReview matches the local file byte-for-byte. Title, abstract, competing-interests and human-subjects fields were left unchanged.
 
 ## 1. Core metadata
 
@@ -13,14 +13,15 @@
 | OpenReview profile | `Zeng_Zirui1` |
 | Corresponding author | Zeng Zirui |
 | Conflicts / funding | No external funding; no competing interests; no collaboration, funding or competing relationship with the authors/maintainers of the four audited datasets (author-confirmed 2026-12-27) |
-| Code | https://github.com/AFewMoon/AI-Enhanced-Welding (release `v1.0.0`: https://github.com/AFewMoon/AI-Enhanced-Welding/releases/tag/v1.0.0) |
-| Code DOI | Zenodo version DOI https://doi.org/10.5281/zenodo.25683211 (v1.0.0; concept DOI https://doi.org/10.5281/zenodo.25683210; record https://zenodo.org/records/25683211) |
+| Code | https://github.com/AFewMoon/AI-Enhanced-Welding （修复后的证据包以 `main` 内容提交 `2fc54a2` 为准；早期快照 Release `v1.0.0`: https://github.com/AFewMoon/AI-Enhanced-Welding/releases/tag/v1.0.0） |
+| Code DOI | Zenodo v1.0.0 较早快照：https://doi.org/10.5281/zenodo.25683211 （concept DOI https://doi.org/10.5281/zenodo.25683210；record https://zenodo.org/records/25683211）。该快照不含 Round 2/3 修正；因 Zenodo 未登录且无 API token，未创建 v1.0.1、无新 DOI；修复后版本以 GitHub `main` 内容提交 `2fc54a2` 为准 |
 | Manuscript | `paper/main.pdf` (29 pages, DMLR preprint style) |
 | Chinese translation | `paper/main_zh.pdf` (25 pages, not for submission; internal reference) |
 | Data cards | `paper/data_cards_en.pdf` (6 pages; standalone English data cards) |
 | arXiv | Confirmed by author; ready package `paper/arxiv_submission_source.zip`, metadata `paper/arxiv_submission_metadata.md` |
 | Keywords | data leakage, dataset auditing, evaluation methodology, welding defect detection, radiographic testing, process quality, counterfactual benchmarking |
-| OpenReview submission | Paper #371, forum https://openreview.net/forum?id=SZsX2Ftqvr (submitted 2026-12-27; status: under review) |
+| OpenReview submission | Paper #371, forum https://openreview.net/forum?id=SZsX2Ftqvr (submitted 2026-12-27 19:00 CST; Revision 1 Round 2 ~21:50 CST; Revision 2 Round 3 ~22:35 CST; status: under review) |
+| OpenReview Revision PDF | `paper/main.pdf` (29 pages; SHA-256 `9d7ee5014bd6234b95ab04ba9aaafcfb1992a701faf737e2f919b4e4a3fc5abd`; downloaded OpenReview PDF matches local byte-for-byte) |
 
 ## 2. Abstract (plain text for the form)
 
@@ -46,7 +47,7 @@ Public welding and non-destructive-testing (NDT) datasets are increasingly used 
 
 - **Data-centric contribution:** introduces a split-leakage audit protocol and counterfactual re-splitting benchmarks for four welding/NDT datasets; releases hashes, split definitions, data cards and frozen results without redistributing restricted raw images.
 - **Ethics / COI:** author-confirmed no external funding, no competing interests, and no collaboration/funding/competing relationship with the authors or maintainers of the four audited datasets.
-- **Data and code availability:** code and audit artifacts at https://github.com/AFewMoon/AI-Enhanced-Welding (release `v1.0.0`, GPL-3.0-only), archived on Zenodo under version DOI https://doi.org/10.5281/zenodo.25683211 (concept DOI https://doi.org/10.5281/zenodo.25683210); raw datasets only from original sources listed in the data cards; RIAWELC hash/ID-only.
+- **Data and code availability:** code and audit artifacts at https://github.com/AFewMoon/AI-Enhanced-Welding (corrected package at `main` content commit `2fc54a2` or later, GPL-3.0-only); the earlier Zenodo v1.0.0 snapshot (version DOI https://doi.org/10.5281/zenodo.25683211; concept DOI https://doi.org/10.5281/zenodo.25683210) predates the Round 2/3 corrections and has no replacement DOI; raw datasets only from original sources listed in the data cards; RIAWELC hash/ID-only.
 - **Reproducibility:** ML Reproducibility Checklist fully satisfied (`docs/submission/ml_reproducibility_checklist.md`); hardware, seeds, runtimes, model parameter counts and commands are in `paper/main.pdf` Appendix D and `docs/reproducibility.md`.
 - **Suggested reviewers / AC:** none specified by the author; assign from the pool if the form requires or permits.
 - **Licence:** code GPL-3.0-only; data cards and manuscript text are provided by the author for submission; dataset licences are listed per card.
@@ -59,8 +60,8 @@ Public welding and non-destructive-testing (NDT) datasets are increasingly used 
 - [x] Standalone data cards PDF (6 pages, clean compile)
 - [x] ML Reproducibility Checklist all items satisfied
 - [x] Broader Impact Statement aligned with final numbers
-- [x] GitHub repository pushed, tag `v1.0.0`, GitHub Release created
-- [x] Zenodo DOI archived and written back: https://doi.org/10.5281/zenodo.25683211 (concept DOI https://doi.org/10.5281/zenodo.25683210; GPL-3.0-only; ORCID verified on record)
-- [x] arXiv source package built and verified (29 pages, no warnings)
-- [ ] arXiv upload/submission: `afewmoon@163.com` is not registered with arXiv (reset e-mail invalid); registration page currently returns “410 Registration is blocked temporarily until Dec 28th”; create account via https://arxiv.org/user/edit after Dec 28, then upload `paper/arxiv_submission_source.zip`
-- [x] DMLR OpenReview form filled and submitted (2026-12-27; Paper #371, https://openreview.net/forum?id=SZsX2Ftqvr)
+- [x] GitHub repository pushed; corrected main content commit `2fc54a2` (metadata/docs follow-up commits on main); tag `v1.0.0` and GitHub Release remain on the earlier snapshot
+- [x] Zenodo v1.0.0 archived: https://doi.org/10.5281/zenodo.25683211 (concept DOI https://doi.org/10.5281/zenodo.25683210; GPL-3.0-only; ORCID verified on record); re-checked 2026-12-27: not logged in and no API token, so no v1.0.1/new DOI — paper and docs state that the corrected package is GitHub `main` commit `2fc54a2` or later and Zenodo v1.0.0 is an earlier snapshot without the Round 2/3 fixes
+- [x] arXiv source package rebuilt from the Round 3 manuscript and verified (29 pages, 12 tables, 6 figures; no warnings)
+- [ ] arXiv upload/submission: `afewmoon@163.com` is not registered with arXiv (reset e-mail invalid); registration page rechecked 2026-12-27 22:35 CST still returns “410 Registration is blocked temporarily until Dec 28th”; `/submit` and `/user/edit` redirect to login; create account via https://arxiv.org/user/edit after Dec 28, then upload `paper/arxiv_submission_source.zip`
+- [x] DMLR OpenReview form filled and submitted (2026-12-27 19:00 CST; Paper #371, https://openreview.net/forum?id=SZsX2Ftqvr); Revision 2 (Round 3) submitted around 22:35 CST
