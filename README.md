@@ -1,6 +1,6 @@
 # Split-Leakage Audits and Counterfactual Benchmarks for Welding ML Datasets
 
-**Author:** Zeng Zirui · **License:** GPL-3.0-only (code) · **Status:** research code accompanying a manuscript in preparation (target venue: *Journal of Data-centric Machine Learning Research*, DMLR).
+**Author:** Zeng Zirui · **License:** GPL-3.0-only (code) · **Archive:** Zenodo `v1.0.0`, DOI [10.5281/zenodo.25683211](https://doi.org/10.5281/zenodo.25683211) (concept DOI [10.5281/zenodo.25683210](https://doi.org/10.5281/zenodo.25683210)) · **Status:** research code accompanying a manuscript (target venue: *Journal of Data-centric Machine Learning Research*, DMLR).
 
 This repository is the code-and-evidence package for a data-centric measurement study of **split leakage in public welding / NDT datasets**. It contains (i) a dataset-agnostic audit toolkit (`leakbench`), (ii) audits of four public datasets across three modalities (image detection, radiographic classification, tabular/time-series process quality), (iii) counterfactual re-splitting benchmarks on three of them, and (iv) a validation study of the audit instrument itself. **No raw dataset images are redistributed here** — see [Data licensing](#data-licensing--red-lines).
 
@@ -134,12 +134,15 @@ The blind-annotation thumbnails under `experiments/leakbench/annotation/pairs/` 
 ## Citation
 
 ```bibtex
-@misc{zeng2026leakage,
+@misc{zeng2026repo,
   author       = {Zeng, Zirui},
-  title        = {Split-Leakage Audits and Counterfactual Benchmarks for Welding ML Datasets},
+  title        = {Split-Leakage Audits and Counterfactual Benchmarks for Welding ML Datasets: Code and Evidence Package},
   year         = {2026},
-  howpublished = {\url{https://github.com/AFewMoon/AI-Enhanced-Welding}},
-  note         = {Code and evidence package; manuscript in preparation}
+  publisher    = {Zenodo},
+  version      = {v1.0.0},
+  doi          = {10.5281/zenodo.25683211},
+  url          = {https://github.com/AFewMoon/AI-Enhanced-Welding},
+  note         = {GPL-3.0-only; archived on Zenodo}
 }
 ```
 

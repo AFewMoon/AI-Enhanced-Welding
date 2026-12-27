@@ -1,6 +1,6 @@
 # ML Reproducibility Checklist（DMLR / NeurIPS 风格草稿）
 
-> 填表人：主 Agent 草稿，2026-12-27。状态列：✅ 已满足 / 🟡 发布前需补 / ⬜ 写稿阶段补；当前清单项全部 ✅，仅余外部归档/提交动作。
+> 填表人：主 Agent 草稿，2026-12-27。状态列：✅ 已满足 / 🟡 发布前需补 / ⬜ 写稿阶段补；当前清单项全部 ✅；GitHub Release `v1.0.0` 与 Zenodo DOI `10.5281/zenodo.25683211` 已归档并回写，仅余 arXiv/DMLR 外部提交。
 > 对应证据文件（数字逐项可追）：`experiments/*/results/*.json|csv`、`docs/datacards/*.md`、`docs/reproducibility.md`、`requirements-lock.txt`。
 
 ## 1. General
@@ -8,7 +8,7 @@
 | 项 | 状态 | 说明 / 证据 |
 |---|---|---|
 | 论文包含理论结果并给出证明？ | NA | 纯实证/测量学研究 |
-| 代码、数据、补充材料可访问，且含复现全部结果的脚本与文档？ | ✅ | 代码/结果/数据卡已以 GPL-3.0-only 发布于 https://github.com/AFewMoon/AI-Enhanced-Welding ；Zenodo DOI 与 release tag 待补；`docs/reproducibility.md` 逐实验给命令；不重分发原始数据（仅哈希/划分 ID） |
+| 代码、数据、补充材料可访问，且含复现全部结果的脚本与文档？ | ✅ | 代码/结果/数据卡已以 GPL-3.0-only 发布于 https://github.com/AFewMoon/AI-Enhanced-Welding （Release `v1.0.0`），并归档于 Zenodo DOI https://doi.org/10.5281/zenodo.25683211 （v1.0.0；概念 DOI https://doi.org/10.5281/zenodo.25683210）；`docs/reproducibility.md` 逐实验给命令；不重分发原始数据（仅哈希/划分 ID） |
 | 说明复现全部结果所需的总计算量与时间？ | ✅ | `docs/reproducibility.md` §5 与论文 Appendix D：E3 约 20+ GPU·h；E4 特征 148 s + 探针 5 min；E5 约 50 min；E1 3 min |
 | 给出复现的许可证？ | ✅ | 代码/结果/文档：GPL-3.0-only（仓库根 `LICENSE`）；数据依原许可，见 `DATA_LICENSE.md` 与 `docs/datacards/README.md` |
 | 提交次优结果/失败案例？ | ✅ | weld-surface 单划分如实列 audit-only；RIAWELC dHash 人工盲评失败（76% "?"）如实写 limitation；MAW 官方 A 偏乐观如实报 |
@@ -46,6 +46,6 @@
 
 ## 5. 待办汇总（投稿前清）
 
-1. GitHub release tag `v1.0` + Zenodo DOI，并把 DOI 写回 README/论文。
+1. ~~GitHub release tag `v1.0.0` + Zenodo DOI，并把 DOI 写回 README/论文。~~ 已完成（2026-12-27）：GitHub Release `v1.0.0`；Zenodo DOI `10.5281/zenodo.25683211`（概念 DOI `10.5281/zenodo.25683210`）已回写 README、数据卡、论文与 CITATION.cff。
 2. 作者信息已定稿为独立研究者 Zeng Zirui（公开邮箱 AFewMoon@163.com；ORCID `0009-0000-8803-9345`；OpenReview `Zeng_Zirui1`）；COI、无外部资助、无竞争利益及与数据集作者无合作关系已于 2026-12-27 由作者确认（见 `coi.md` 与 `paper/submission_todo.md`）。
 3. 论文正文已补超参与算力/模型参数量说明（§5、Appendix D）；独立数据卡 PDF 已生成（`paper/data_cards_en.pdf`，源 `paper/data_cards_en.tex`）。

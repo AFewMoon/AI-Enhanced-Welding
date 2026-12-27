@@ -2,10 +2,14 @@ cff-version: 1.2.0
 message: "If you use this code or the audit results, please cite this repository."
 type: software
 title: "Split-Leakage Audits and Counterfactual Benchmarks for Welding ML Datasets"
-version: 0.1.0
+version: 1.0.0
 date-released: "2026-12-27"
 license: GPL-3.0-only
 repository-code: "https://github.com/AFewMoon/AI-Enhanced-Welding"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25683211"
+    description: "Zenodo archive of version 1.0.0 (concept DOI 10.5281/zenodo.25683210)"
 authors:
   - family-names: Zeng
     given-names: Zirui

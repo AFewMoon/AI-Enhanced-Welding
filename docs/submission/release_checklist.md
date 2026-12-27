@@ -22,7 +22,8 @@
 
 - [x] 仓库根 `LICENSE`（GPL-3.0-only）+ `DATA_LICENSE.md` + `.gitignore`（原始数据、权重、runs、annotation/pairs 缩略图均已排除）。
 - [x] 公开仓库已创建并推送 main：https://github.com/AFewMoon/AI-Enhanced-Welding （2026-12-27，SHA-256 object format）。
-- [ ] 打 tag `v1.0` 并创建 GitHub Release；关联 Zenodo → 触发归档 → 得 DOI；把 DOI 写进 `README.md`、数据卡、论文 Data/Code Availability。
+- [x] 打 tag `v1.0.0` 并创建 GitHub Release：https://github.com/AFewMoon/AI-Enhanced-Welding/releases/tag/v1.0.0 （2026-12-27，main 已推送至 `c5975fb`）。
+- [x] Zenodo 归档得 DOI（2026-12-27）：版本 DOI https://doi.org/10.5281/zenodo.25683211 （v1.0.0，记录 https://zenodo.org/records/25683211 ，GPL-3.0-only，ORCID 已写入）；概念 DOI https://doi.org/10.5281/zenodo.25683210 ；已写回 `README.md`、数据卡、论文 Data/Code Availability、`CITATION.cff` 与投稿文档。
 - [ ] 在干净目录按 `docs/reproducibility.md` §4 重跑主表/主图（或 `run_all --smoke`）留证据。
 - [x] 提交前许可复核（2026-12-27）：`git ls-files` 116 个跟踪文件，图像/数据文件仅为图表与 `file_hashes.json`（4.3 MB 哈希表），无原始数据集图像、无 `.pt/.pth/.onnx` 权重；新增数据卡为 PDF/TeX；`LICENSE`（GPL-3.0-only）与 `DATA_LICENSE.md` 保持一致。
 
@@ -31,7 +32,7 @@
 - [x] 正文初稿 PDF：`paper/main.pdf`（DMLR LaTeX 模板，29 页，single-blind；署名 Zeng Zirui，独立研究者 Independent Researcher，邮箱 AFewMoon@163.com）
 - [x] 中文翻译版 PDF：`paper/main_zh.pdf`（25 页，与英文母版同步；改动英文后需同步更新 `main_zh.tex` 并重编译）
 - [x] 数据卡英文版：`paper/data_cards_en.pdf`（6 页，源 `paper/data_cards_en.tex`；亦在 `release/AI-Enhanced-Welding/docs/datacards/`）
-- [ ] 数据/代码访问 URL（GitHub + Zenodo DOI）+ 许可 + 托管与维护计划
+- [x] 数据/代码访问 URL（GitHub：https://github.com/AFewMoon/AI-Enhanced-Welding ；Release `v1.0.0`）+ 许可 + 托管与维护计划；Zenodo DOI https://doi.org/10.5281/zenodo.25683211 （概念 DOI https://doi.org/10.5281/zenodo.25683210）已写回
 - [x] 复现材料：`requirements-lock.txt`、`docs/reproducibility.md`、结果 JSON/CSV、图脚本、冻结结果文件
 - [x] ML Reproducibility Checklist（`docs/submission/ml_reproducibility_checklist.md` 全部 ✅；论文 Appendix D 已补模型参数量）
 - [x] Broader Impact Statement（`docs/submission/broader_impact.md` 已按最终数字重写并与论文 §7 对齐）
